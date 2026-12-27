@@ -1,0 +1,67 @@
+name: 发布 Dayling
+
+on:
+  push:
+    branches: ['**']
+  workflow_dispatch:
+  workflow_call:
+    inputs:
+      lesson_sha:
+        description: '每日任务提交的新版本'
+        type: string
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ inputs.lesson_sha || github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: npm ci
+      - run: npm test
+      - run: python -m unittest discover -s tests -p 'test_*.py'
+      - run: npm run build
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: ./dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency:
+      group: dayling-pages-production
+      cancel-in-progress: false
+    steps:
+      - name: 检查是否为最新提交
+        id: branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TARGET: ${{ inputs.lesson_sha || github.sha }}
+        run: |
+          head_sha=$(gh api "repos/$GITHUB_REPOSITORY/commits/$GITHUB_REF_NAME" --jq .sha)
+          if [ "$head_sha" = "$TARGET" ]; then echo "publish=yes" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/deploy-pages@v4
+        id: deployment
+        if: steps.branch.outputs.publish == 'yes'

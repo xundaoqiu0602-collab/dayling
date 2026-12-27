@@ -1,0 +1,3 @@
+1
+00:00:00,100 --> 00:00:08,880
+Although the chatbot offered what looked like a convincing reference, none of us could trace the original source until a librarian showed us how to search the journal's archives.

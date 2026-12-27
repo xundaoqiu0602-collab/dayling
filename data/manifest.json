@@ -1,0 +1,86 @@
+[
+  {
+    "date": "2026-12-20",
+    "title": "A Park Nearby",
+    "theme": "城市公园",
+    "recommendedLevel": "L1"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Learning Online",
+    "theme": "线上课程",
+    "recommendedLevel": "L2"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Sharing a Flat",
+    "theme": "合租生活",
+    "recommendedLevel": "L3"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Helping Out Locally",
+    "theme": "社区志愿服务",
+    "recommendedLevel": "L2"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Finding Your Focus",
+    "theme": "专注学习",
+    "recommendedLevel": "L1"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Cutting Food Waste",
+    "theme": "减少食物浪费",
+    "recommendedLevel": "L3"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "The Daily Commute",
+    "theme": "城市通勤",
+    "recommendedLevel": "L2"
+  },
+  {
+    "date": "2026-12-27",
+    "title": "Checking AI Answers",
+    "theme": "核查 AI 答案",
+    "recommendedLevel": "L2"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Flexible Work Hours",
+    "theme": "协商弹性工时",
+    "recommendedLevel": "L2"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "A Screen-Free Bedtime",
+    "theme": "睡前屏幕管理",
+    "recommendedLevel": "L1"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "News Photos in Context",
+    "theme": "辨别新闻图片",
+    "recommendedLevel": "L2"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Finding Survey Participants",
+    "theme": "招募研究样本",
+    "recommendedLevel": "L1"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "Repair or Replace",
+    "theme": "维修还是换新",
+    "recommendedLevel": "L2"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Digital Help for Seniors",
+    "theme": "数字适老服务",
+    "recommendedLevel": "L3"
+  }
+]

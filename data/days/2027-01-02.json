@@ -1,0 +1,593 @@
+{
+  "theme": "数字适老服务",
+  "title": "Digital Help for Seniors",
+  "recommendedLevel": "L3",
+  "phrases": [
+    {
+      "phrase": "adjust the font size",
+      "meaning": "调整字号",
+      "tip": "adjust 作及物动词时不加 to",
+      "soundTip": "非重读的 the 可弱读为 /ðə/。慢放时先听清它，再连读整组。",
+      "example": "Shall we adjust the font size?",
+      "exampleZh": "我们要不要调整字号？",
+      "upgrade": {
+        "basic": "change the text size",
+        "advanced": "adjust the font size"
+      },
+      "kind": "搭配"
+    },
+    {
+      "phrase": "walk through the steps",
+      "meaning": "逐步演示操作",
+      "tip": "也可说 walk someone through the steps",
+      "soundTip": "非重读的 the 可弱读为 /ðə/。慢放时先听清它，再连读整组。",
+      "example": "Let me walk through the steps on your screen.",
+      "exampleZh": "让我在你的屏幕上逐步演示操作。",
+      "upgrade": {
+        "basic": "show each step",
+        "advanced": "walk through the steps"
+      },
+      "kind": "短语动词"
+    },
+    {
+      "phrase": "encourage independent use",
+      "meaning": "鼓励独立使用",
+      "tip": "independent 是形容词，independence 是名词",
+      "soundTip": "试把 independent 的尾辅音接到 use 的起始元音上，听辨 independent‿use 的边界。",
+      "example": "Simple instructions can encourage independent use of a smartphone, especially among first-time users.",
+      "exampleZh": "简明的说明有助于鼓励用户独立使用智能手机，尤其是初次接触的人。",
+      "upgrade": {
+        "basic": "help people use it alone",
+        "advanced": "encourage independent use"
+      },
+      "kind": "搭配"
+    },
+    {
+      "phrase": "gain access to",
+      "meaning": "获得使用……的机会",
+      "example": "A library card helped us gain access to digital archives.",
+      "exampleZh": "有了借书证，我们得以使用数字档案。",
+      "upgrade": {
+        "basic": "get into the archives",
+        "advanced": "gain access to the archives"
+      },
+      "tip": "access 表示使用权时通常不可数，不说 gain an access。",
+      "soundTip": "gain 末尾的 /n/ 连到 access 的首元音，to 在辅音前常弱读。",
+      "kind": "搭配"
+    },
+    {
+      "phrase": "have a say in",
+      "meaning": "在……方面有发言权",
+      "example": "Young people should have a say in local spending decisions.",
+      "exampleZh": "年轻人对地方开支决策也应有发言权。",
+      "upgrade": {
+        "basic": "help decide how money is spent",
+        "advanced": "have a say in how funds are allocated"
+      },
+      "tip": "say 在这里作名词，需要冠词 a，in 后也可接动名词。",
+      "soundTip": "have a 中 /v/ 与 /ə/ 相连，say 与 in 之间有轻微的 /j/ 滑音。",
+      "kind": "搭配"
+    },
+    {
+      "phrase": "miss a connection",
+      "meaning": "错过换乘班次",
+      "example": "A short delay could make us miss a connection in York.",
+      "exampleZh": "稍微晚点就可能让我们错过在约克换乘的车。",
+      "upgrade": {
+        "basic": "miss the next train",
+        "advanced": "miss a connecting train"
+      },
+      "tip": "connection 作换乘班次时可数，特指某班车可用 our connection。",
+      "soundTip": "miss a 会连成 /mɪs ə/，重读 connection 的第二音节。",
+      "kind": "搭配"
+    },
+    {
+      "phrase": "get around",
+      "meaning": "出行；在某地往来",
+      "example": "Visitors can get around the island by bike.",
+      "exampleZh": "游客骑车就能在岛上四处游览。",
+      "upgrade": {
+        "basic": "travel around the island",
+        "advanced": "get around the island by bicycle"
+      },
+      "tip": "表示交通方式用 by bike，无需冠词。",
+      "soundTip": "get 的 /t/ 可与 around 开头的弱元音 /ə/ 连起来。",
+      "kind": "短语动词"
+    },
+    {
+      "phrase": "take action on",
+      "meaning": "就…采取行动",
+      "example": "Local leaders must take action on air pollution.",
+      "exampleZh": "当地领导者必须采取行动治理空气污染。",
+      "upgrade": {
+        "basic": "do something about",
+        "advanced": "take decisive action on"
+      },
+      "tip": "action 在此一般不可数。",
+      "soundTip": "take 的 /k/ 连到 action。",
+      "kind": "搭配"
+    }
+  ],
+  "listening": [
+    {
+      "level": "L1",
+      "text": "Shall we adjust the font size?",
+      "zh": "我们要不要调整字号？",
+      "keywords": [
+        "adjust the font size"
+      ],
+      "audio": "./data/days/2027-01-02/audio/L1.mp3",
+      "structure": "shall 引导的提议",
+      "newWords": [],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 3.2374999,
+          "text": "Shall we adjust the font size?"
+        }
+      ]
+    },
+    {
+      "level": "L2",
+      "text": "Let me walk through the steps on your screen.",
+      "zh": "让我在你的屏幕上逐步演示操作。",
+      "keywords": [
+        "walk through the steps"
+      ],
+      "audio": "./data/days/2027-01-02/audio/L2.mp3",
+      "structure": "使役结构与方位短语",
+      "newWords": [
+        "through"
+      ],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 3.2444445,
+          "text": "Let me walk through the steps on your screen."
+        }
+      ]
+    },
+    {
+      "level": "L3",
+      "text": "Simple instructions can encourage independent use of a smartphone, especially among first-time users.",
+      "zh": "简明的说明有助于鼓励用户独立使用智能手机，尤其是初次接触的人。",
+      "keywords": [
+        "encourage independent use"
+      ],
+      "audio": "./data/days/2027-01-02/audio/L3.mp3",
+      "structure": "情态动词与补充说明",
+      "newWords": [
+        "instructions",
+        "independent"
+      ],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 6.65,
+          "text": "Simple instructions can encourage independent use of a smartphone, especially among first-time users."
+        }
+      ]
+    },
+    {
+      "level": "L4",
+      "text": "Once my grandfather learned how to adjust the font size, he could read his messages without asking me for help.",
+      "zh": "爷爷学会如何调整字号后，就能自己看消息，不必找我帮忙。",
+      "keywords": [
+        "adjust the font size"
+      ],
+      "audio": "./data/days/2027-01-02/audio/L4.mp3",
+      "structure": "时间状语与介词后动名词",
+      "newWords": [
+        "grandfather",
+        "messages",
+        "learned"
+      ],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 6.3000002,
+          "text": "Once my grandfather learned how to adjust the font size, he could read his messages without asking me for help."
+        }
+      ]
+    },
+    {
+      "level": "L5",
+      "text": "Rather than taking the phone out of someone's hands, volunteers should walk through the steps slowly enough for each person to try the same task on their own device.",
+      "zh": "志愿者应当放慢速度逐步演示操作，让每个人都能用自己的设备尝试同一项任务，而不是直接接过别人的手机。",
+      "keywords": [
+        "walk through the steps"
+      ],
+      "audio": "./data/days/2027-01-02/audio/L5.mp3",
+      "structure": "对比结构与程度补语",
+      "newWords": [
+        "volunteers",
+        "someone",
+        "through",
+        "rather"
+      ],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 8.4022725,
+          "text": "Rather than taking the phone out of someone's hands, volunteers should walk through the steps slowly enough for each person to try the same task on their own device."
+        }
+      ]
+    }
+  ],
+  "speaking": {
+    "part": 1,
+    "topic": "How do you help older relatives learn to use a new app?",
+    "points": [
+      "说清帮长辈使用应用的背景",
+      "解释为什么要调整字号并逐步演示操作",
+      "举例说明怎样鼓励独立使用"
+    ],
+    "chunks": [
+      "adjust the font size",
+      "walk through the steps",
+      "encourage independent use"
+    ],
+    "sample": "I usually adjust the font size so they can see the buttons clearly. Then I walk through the steps while they hold the phone. To encourage independent use, I ask them to show me how to do it afterwards."
+  },
+  "writing": {
+    "task": "CET-6 中译英 · 译出「为了鼓励长辈独立使用新应用，志愿者可以先调整字号。然后，他们应该慢慢地逐步演示操作，让每个人都有机会练习。」",
+    "targets": [
+      "adjust the font size",
+      "walk through the steps",
+      "encourage independent use"
+    ],
+    "sample": "To encourage independent use of a new app among older adults, volunteers can first adjust the font size. They should then walk through the steps slowly so that everyone has a chance to practise.",
+    "checklist": [
+      "完整回应任务并交代具体情境",
+      "用连接词交代步骤、对比或原因",
+      "三个目标词块都自然融入句子",
+      "核对主谓一致、时态与单复数"
+    ]
+  },
+  "date": "2027-01-02",
+  "sceneId": "society01",
+  "category": "society",
+  "vocab": [
+    {
+      "word": "encourage",
+      "phonetic": "/ɪnˈkʌrɪdʒ/",
+      "meaning": "v. 鼓励；给予信心；促进；鼓励发展",
+      "example": "We encourage first-time users to practise with a volunteer.",
+      "collocations": [
+        "encourage someone to try",
+        "encourage someone to do something",
+        "strongly encourage"
+      ],
+      "source": "CET-6",
+      "family": [
+        "encouragement",
+        "encouraging",
+        "encouraged"
+      ],
+      "contrast": "反义对照 encourage ↔ discourage。用encourage sb to do sth表示鼓励某人做某事。"
+    },
+    {
+      "word": "communicate",
+      "phonetic": "/kəˈmjuːnɪkeɪt/",
+      "meaning": "v. 交流；沟通；传达；表达",
+      "example": "Some residents prefer to communicate with the council by phone.",
+      "collocations": [
+        "communicate with residents",
+        "communicate with",
+        "communicate effectively"
+      ],
+      "source": "CET-6",
+      "family": [
+        "communication",
+        "communicative",
+        "communicator"
+      ],
+      "contrast": "近义对照 communicate / convey。与某人交流用with；向某人传达某事用某事＋to。"
+    },
+    {
+      "word": "visual",
+      "phonetic": "/ˈvɪʒuəl/",
+      "meaning": "adj. 视觉的；视力的 / n. 视觉材料；图片",
+      "example": "A simple visual guide shows new users where to tap.",
+      "collocations": [
+        "a visual guide",
+        "visual aids",
+        "visual effects"
+      ],
+      "source": "CET-6",
+      "family": [
+        "visually",
+        "visualise",
+        "visualisation"
+      ],
+      "contrast": "visual表示与视觉有关；“栩栩如生”通常用vivid。"
+    },
+    {
+      "word": "account",
+      "phonetic": "/əˈkaʊnt/",
+      "meaning": "n. 账户；账号；叙述；报告 / v. 解释；占（比例）",
+      "example": "I helped my grandfather set up an account on the library website.",
+      "collocations": [
+        "set up an account",
+        "open an account",
+        "give an account of"
+      ],
+      "source": "CET-6",
+      "family": [
+        "accountant",
+        "accounting",
+        "accountable"
+      ],
+      "contrast": "搭配拓展 account → open an account。account for可表示“解释原因”或“占某比例”。"
+    },
+    {
+      "word": "demonstrate",
+      "phonetic": "/ˈdemənstreɪt/",
+      "meaning": "v. 证明；表明；示范；演示；示威",
+      "example": "Could you demonstrate how to change the font size?",
+      "collocations": [
+        "demonstrate how to use a feature",
+        "demonstrate that",
+        "demonstrate how"
+      ],
+      "source": "CET-6",
+      "family": [
+        "demonstration",
+        "demonstrator",
+        "demonstrable"
+      ],
+      "contrast": "近义对照 demonstrate / show。证明某事常用demonstrate that从句。"
+    },
+    {
+      "word": "confidence",
+      "phonetic": "/ˈkɒnfɪdəns/",
+      "meaning": "n. 自信；信心；信任；信赖",
+      "example": "A practice session gave her the confidence to book tickets online.",
+      "collocations": [
+        "build confidence",
+        "confidence in someone",
+        "lack confidence"
+      ],
+      "source": "CET-6",
+      "family": [
+        "confident",
+        "confidently",
+        "self-confidence"
+      ],
+      "contrast": "反义对照 confidence ↔ doubt。对某人或某事有信心用confidence in。"
+    },
+    {
+      "word": "disabled",
+      "phonetic": "/dɪsˈeɪbəld/",
+      "meaning": "adj. 有残疾的",
+      "example": "The team invited disabled users to test the new voice controls.",
+      "collocations": [
+        "disabled users",
+        "disabled people",
+        "disabled access"
+      ],
+      "source": "IELTS",
+      "family": [
+        "disability",
+        "disable"
+      ],
+      "contrast": "搭配拓展 disabled → disabled people。可说disabled people或people with disabilities，尊重本人偏好。"
+    },
+    {
+      "word": "generation",
+      "phonetic": "/ˌdʒenəˈreɪʃən/",
+      "meaning": "n. 一代人；一代；产生；发电；产品的一代",
+      "example": "The younger generation can learn from older users when designing a service.",
+      "collocations": [
+        "the younger generation",
+        "generation gap",
+        "electricity generation"
+      ],
+      "source": "IELTS",
+      "family": [
+        "generate",
+        "generator",
+        "generational"
+      ],
+      "contrast": "表示“一代人”时可数；表示“产生”时通常不可数。"
+    },
+    {
+      "word": "trust",
+      "phonetic": "/trʌst/",
+      "meaning": "n. 信任；信赖；信托；信托机构 / v. 信任；相信",
+      "example": "A clear explanation of how data is stored can help build trust.",
+      "collocations": [
+        "build trust",
+        "trust someone to do something",
+        "mutual trust"
+      ],
+      "source": "IELTS",
+      "family": [
+        "trustworthy",
+        "trusting",
+        "distrust"
+      ],
+      "contrast": "建立信任用 build trust。作动词可说 trust someone to do something，即相信某人会做某事。"
+    },
+    {
+      "word": "respect",
+      "phonetic": "/rɪˈspekt/",
+      "meaning": "n. 尊重；敬佩；方面 / v. 尊重；遵守",
+      "example": "We should respect each user's choice of how to contact us.",
+      "collocations": [
+        "respect someone's choice",
+        "show respect for",
+        "mutual respect"
+      ],
+      "source": "IELTS",
+      "family": [
+        "respectful",
+        "respectfully",
+        "respectable"
+      ],
+      "contrast": "反义对照 respect ↔ disrespect。名词常接for；动词直接接宾语，不加for。"
+    },
+    {
+      "word": "assist",
+      "phonetic": "/əˈsɪst/",
+      "meaning": "v. 帮助；协助",
+      "example": "Volunteers assist older visitors with online forms.",
+      "collocations": [
+        "assist someone with a task",
+        "assist someone with something",
+        "assist in doing something"
+      ],
+      "source": "IELTS",
+      "family": [
+        "assistance",
+        "assistant"
+      ],
+      "contrast": "“帮某人处理某事”可将 help someone with something 换成 assist someone with something。"
+    },
+    {
+      "word": "ease",
+      "phonetic": "/iːz/",
+      "meaning": "v. 减轻；缓解；小心缓慢地移动 / n. 轻松；自在",
+      "example": "Larger buttons allow users to navigate the app with ease.",
+      "collocations": [
+        "with ease",
+        "ease the pain",
+        "ease congestion"
+      ],
+      "source": "IELTS",
+      "family": [
+        "easy",
+        "easily",
+        "uneasy"
+      ],
+      "contrast": "反义对照 ease ↔ aggravate。with ease指毫不费力；at ease指自在放松。"
+    }
+  ],
+  "extraPool": {
+    "listening": [
+      {
+        "level": "L3",
+        "text": "I open the back gate and step into the garden to get some fresh air.",
+        "zh": "我打开后门，走进花园透透气。",
+        "keywords": [
+          "get some fresh air"
+        ],
+        "audio": "./data/days/2027-01-02/audio/extra1.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 4.3875,
+            "text": "I open the back gate and step into the garden to get some fresh air."
+          }
+        ]
+      },
+      {
+        "level": "L2",
+        "text": "Our neighbours meet on Sundays to clear up litter around the lake.",
+        "zh": "邻居们每周日集合，清理湖边的垃圾。",
+        "keywords": [
+          "clear up"
+        ],
+        "audio": "./data/days/2027-01-02/audio/extra2.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 4.5083334,
+            "text": "Our neighbours meet on Sundays to clear up litter around the lake."
+          }
+        ]
+      },
+      {
+        "level": "L2",
+        "text": "We go for a walk by the river after dinner.",
+        "zh": "晚饭后我们沿着河边散步。",
+        "keywords": [
+          "go for a walk"
+        ],
+        "audio": "./data/days/2027-01-02/audio/extra3.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 3.6333334,
+            "text": "We go for a walk by the river after dinner."
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "get some fresh air",
+        "meaning": "出去透透气",
+        "example": "I open the back gate and step into the garden to get some fresh air.",
+        "tip": "air 表示空气时不可数，也可以说 get a bit of fresh air。",
+        "kind": "搭配",
+        "exampleZh": "我打开后门，走进花园透透气。",
+        "upgrade": {
+          "basic": "go outside for a while",
+          "advanced": "get some fresh air"
+        },
+        "soundTip": "some 非重读时常读 /səm/，fresh 尾音 /ʃ/ 直接连入 air。"
+      },
+      {
+        "phrase": "clear up",
+        "meaning": "清理，收拾干净",
+        "example": "Our neighbours meet on Sundays to clear up litter around the lake.",
+        "tip": "表示清理时可接名词，代词放中间，如 clear it up。",
+        "kind": "短语动词",
+        "exampleZh": "邻居们每周日集合，清理湖边的垃圾。",
+        "upgrade": {
+          "basic": "clean up the litter",
+          "advanced": "remove the litter"
+        },
+        "soundTip": "英音中 clear 的 r 在 up 前常连读，注意 /rʌp/。"
+      },
+      {
+        "phrase": "go for a walk",
+        "meaning": "去散步",
+        "example": "We go for a walk by the river after dinner.",
+        "tip": "表示一次散步用 a walk，散步一小时可说 go for an hour-long walk。",
+        "kind": "搭配",
+        "exampleZh": "晚饭后我们沿着河边散步。",
+        "upgrade": {
+          "basic": "take a short walk",
+          "advanced": "go for a leisurely stroll"
+        },
+        "soundTip": "for a 常连成 /fər ə/，把重音留给 walk。"
+      },
+      {
+        "phrase": "cut emissions",
+        "meaning": "减少排放",
+        "example": "Electric buses can help cities cut emissions.",
+        "exampleZh": "电动公交车能帮助城市减少排放。",
+        "upgrade": {
+          "basic": "cause less pollution",
+          "advanced": "reduce emissions"
+        },
+        "tip": "讨论排放量常用复数 emissions。",
+        "soundTip": "cut 的 /t/ 连到 emissions 的 /ɪ/。",
+        "kind": "搭配"
+      },
+      {
+        "phrase": "dispose of",
+        "meaning": "处理掉",
+        "example": "Residents can dispose of old batteries at the library.",
+        "exampleZh": "居民可以把废旧电池送到图书馆回收处理。",
+        "upgrade": {
+          "basic": "throw away",
+          "advanced": "dispose of safely"
+        },
+        "tip": "接宾语时不能省略 of。",
+        "soundTip": "dispose 重读第二音节，/z/ 与 of 连读。",
+        "kind": "短语动词"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Word Atlas · 词卡选编，节选例句、同根词及用法对照，调整字段并另行标注考试方向",
+      "url": "https://github.com/designfuchen/word-atlas",
+      "author": "Word Atlas contributors",
+      "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    }
+  ]
+}

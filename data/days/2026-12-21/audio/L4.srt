@@ -1,0 +1,3 @@
+1
+00:00:00,100 --> 00:00:07,169
+Students who rarely speak in a crowded classroom may find it easier to take part in discussions when they can type their questions.

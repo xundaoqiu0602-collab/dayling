@@ -1,0 +1,588 @@
+{
+  "theme": "核查 AI 答案",
+  "title": "Checking AI Answers",
+  "recommendedLevel": "L2",
+  "phrases": [
+    {
+      "phrase": "check the facts",
+      "meaning": "核实事实",
+      "tip": "核实多项信息用 facts",
+      "soundTip": "非重读的 the 可弱读为 /ðə/。慢放时先听清它，再连读整组。",
+      "example": "Always check the facts yourself.",
+      "exampleZh": "务必亲自核实事实。",
+      "upgrade": {
+        "basic": "see if it is true",
+        "advanced": "check the facts"
+      },
+      "kind": "搭配"
+    },
+    {
+      "phrase": "trace the original source",
+      "meaning": "追溯最初来源",
+      "tip": "source 指出处，resource 指资源",
+      "soundTip": "元音前的 the 常读 /ði/，注意它与 original 连在一起。",
+      "example": "Can you trace the original source of that quotation?",
+      "exampleZh": "你能追溯那条引文的最初来源吗？",
+      "upgrade": {
+        "basic": "find the first source",
+        "advanced": "trace the original source"
+      },
+      "kind": "搭配"
+    },
+    {
+      "phrase": "spot misleading claims",
+      "meaning": "识别误导性说法",
+      "tip": "用 misleading 修饰说法，misled 形容被误导的人",
+      "soundTip": "跟读 spot misleading claims 时先抓住 claims 的重读音节，回放确认没有在 spot 后插入额外元音。",
+      "example": "Comparing two independent reports made it easier for our class to spot misleading claims.",
+      "exampleZh": "对比两份独立报告后，我们班更容易识别误导性说法。",
+      "upgrade": {
+        "basic": "notice statements that mislead",
+        "advanced": "spot misleading claims"
+      },
+      "kind": "搭配"
+    },
+    {
+      "phrase": "keep up to date with",
+      "meaning": "及时了解",
+      "example": "I read a newsletter to keep up to date with new software.",
+      "exampleZh": "我通过阅读通讯及时了解新软件。",
+      "upgrade": {
+        "basic": "get the latest news about",
+        "advanced": "stay informed about"
+      },
+      "tip": "作表语时 up to date 一般不加连字符。",
+      "soundTip": "keep 的 /p/ 连到 up，to 可读 /tə/。",
+      "kind": "搭配"
+    },
+    {
+      "phrase": "back up",
+      "meaning": "备份",
+      "example": "I back up my files before every update.",
+      "exampleZh": "每次更新前我都会备份文件。",
+      "upgrade": {
+        "basic": "save another copy of",
+        "advanced": "back up important files"
+      },
+      "tip": "代词放中间，back them up。",
+      "soundTip": "back 的 /k/ 连到 up。",
+      "kind": "短语动词"
+    },
+    {
+      "phrase": "rule out",
+      "meaning": "排除",
+      "example": "We cannot rule out a fault in the sensor.",
+      "exampleZh": "我们不能排除传感器故障的可能。",
+      "upgrade": {
+        "basic": "say it is impossible",
+        "advanced": "rule out the possibility"
+      },
+      "tip": "代词置中，如 rule it out。",
+      "soundTip": "rule 的 /l/ 连到 out。",
+      "kind": "短语动词"
+    },
+    {
+      "phrase": "log out of",
+      "meaning": "退出登录",
+      "example": "Remember to log out of your account on shared computers.",
+      "exampleZh": "在公用电脑上别忘了退出账号。",
+      "upgrade": {
+        "basic": "leave an account",
+        "advanced": "sign out of an account"
+      },
+      "tip": "有宾语时勿漏 of。",
+      "soundTip": "log 的 /ɡ/ 连到 out，of 常弱读。",
+      "kind": "短语动词"
+    },
+    {
+      "phrase": "check out",
+      "meaning": "退房",
+      "example": "We need to check out before noon.",
+      "exampleZh": "我们需要在中午之前退房。",
+      "upgrade": {
+        "basic": "leave the hotel",
+        "advanced": "check out of the hotel"
+      },
+      "tip": "退房后接酒店名用 check out of，check out a hotel 常表示去看看酒店。",
+      "soundTip": "check 的 /k/ 与 out 开头的元音相连，注意 out 常重读。",
+      "kind": "短语动词"
+    }
+  ],
+  "listening": [
+    {
+      "level": "L1",
+      "text": "Always check the facts yourself.",
+      "zh": "务必亲自核实事实。",
+      "keywords": [
+        "check the facts"
+      ],
+      "audio": "./data/days/2026-12-27/audio/L1.mp3",
+      "structure": "祈使句和反身代词",
+      "newWords": [],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 3.4249999,
+          "text": "Always check the facts yourself."
+        }
+      ]
+    },
+    {
+      "level": "L2",
+      "text": "Can you trace the original source of that quotation?",
+      "zh": "你能追溯那条引文的最初来源吗？",
+      "keywords": [
+        "trace the original source"
+      ],
+      "audio": "./data/days/2026-12-27/audio/L2.mp3",
+      "structure": "一般疑问句与介词短语",
+      "newWords": [
+        "quotation"
+      ],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 3.7166667,
+          "text": "Can you trace the original source of that quotation?"
+        }
+      ]
+    },
+    {
+      "level": "L3",
+      "text": "Comparing two independent reports made it easier for our class to spot misleading claims.",
+      "zh": "对比两份独立报告后，我们班更容易识别误导性说法。",
+      "keywords": [
+        "spot misleading claims"
+      ],
+      "audio": "./data/days/2026-12-27/audio/L3.mp3",
+      "structure": "动名词主语和形式宾语",
+      "newWords": [
+        "independent",
+        "misleading"
+      ],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 5.6625,
+          "text": "Comparing two independent reports made it easier for our class to spot misleading claims."
+        }
+      ]
+    },
+    {
+      "level": "L4",
+      "text": "Our tutor asked us to check the facts behind a chart that an AI assistant had included in a presentation.",
+      "zh": "我们导师让我们核实一张图表背后的事实，那张图表是人工智能助手加进演示文稿的。",
+      "keywords": [
+        "check the facts"
+      ],
+      "audio": "./data/days/2026-12-27/audio/L4.mp3",
+      "structure": "不定式与过去完成时定语从句",
+      "newWords": [
+        "presentation",
+        "assistant",
+        "included"
+      ],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 6.3476193,
+          "text": "Our tutor asked us to check the facts behind a chart that an AI assistant had included in a presentation."
+        }
+      ]
+    },
+    {
+      "level": "L5",
+      "text": "Although the chatbot offered what looked like a convincing reference, none of us could trace the original source until a librarian showed us how to search the journal's archives.",
+      "zh": "虽然聊天机器人给出的参考资料看似可信，但直到图书管理员教我们如何检索期刊档案，我们才得以追溯最初来源。",
+      "keywords": [
+        "trace the original source"
+      ],
+      "audio": "./data/days/2026-12-27/audio/L5.mp3",
+      "structure": "让步状语、宾语从句与时间状语",
+      "newWords": [
+        "convincing",
+        "reference",
+        "librarian",
+        "although"
+      ],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 8.8795452,
+          "text": "Although the chatbot offered what looked like a convincing reference, none of us could trace the original source until a librarian showed us how to search the journal's archives."
+        }
+      ]
+    }
+  ],
+  "speaking": {
+    "part": 1,
+    "topic": "Do you trust the answers you get from AI tools?",
+    "points": [
+      "说清使用人工智能辅导工具的背景",
+      "解释为什么要核实事实并追溯最初来源",
+      "举例说明怎样识别误导性说法"
+    ],
+    "chunks": [
+      "check the facts",
+      "trace the original source",
+      "spot misleading claims"
+    ],
+    "sample": "I use them for ideas, but I always check the facts. Once, I tried to trace the original source of a quote and found that the book didn't even exist. That experience taught me how to spot misleading claims."
+  },
+  "writing": {
+    "task": "IELTS Task 2 微段落 · 用 60–120 词说明学生引用人工智能工具提供的信息前，学校应培养哪一种能力。给出一个课堂活动。",
+    "targets": [
+      "check the facts",
+      "trace the original source",
+      "spot misleading claims"
+    ],
+    "sample": "Students need to learn how to verify information before using it in assignments. For instance, a teacher could display an answer generated by a chatbot and ask pairs of students to trace the original source of each statistic. They could then check the facts against the published report. Comparing their findings would help students spot misleading claims even when the language sounds confident and precise.",
+    "checklist": [
+      "完整回应任务并交代具体情境",
+      "用连接词交代步骤、对比或原因",
+      "三个目标词块都自然融入句子",
+      "核对主谓一致、时态与单复数"
+    ]
+  },
+  "date": "2026-12-27",
+  "sceneId": "tech01",
+  "category": "tech",
+  "vocab": [
+    {
+      "word": "trace",
+      "phonetic": "/treɪs/",
+      "meaning": "v. 追查；追溯；描摹；沿轮廓描画 / n. 痕迹；微量",
+      "example": "I could trace every claim in the report back to a published study.",
+      "collocations": [
+        "trace a claim back to its source",
+        "trace the source",
+        "trace back to"
+      ],
+      "source": "CET-6",
+      "family": [
+        "traceable",
+        "tracing"
+      ],
+      "contrast": "表示“把 A 追溯至 B”用 trace A back to B，回到原始出处可说 trace a claim back to its source。"
+    },
+    {
+      "word": "original",
+      "phonetic": "/əˈrɪdʒənəl/",
+      "meaning": "adj. 最初的；原来的；独创的；新颖的 / n. 原件；原作",
+      "example": "The AI summary left out an important detail from the original report.",
+      "collocations": [
+        "the original report",
+        "original plan",
+        "original design"
+      ],
+      "source": "CET-6",
+      "family": [
+        "originally",
+        "originality",
+        "origin"
+      ],
+      "contrast": "可指最初的，也可指原创的；看语境区分。"
+    },
+    {
+      "word": "artificial",
+      "phonetic": "/ˌɑːtɪˈfɪʃəl/",
+      "meaning": "adj. 人造的；仿造的；不自然的；做作的",
+      "example": "We used artificial intelligence to turn our notes into practice questions.",
+      "collocations": [
+        "artificial intelligence",
+        "artificial lighting",
+        "artificial sweeteners"
+      ],
+      "source": "CET-6",
+      "family": [
+        "artificially",
+        "artificiality"
+      ],
+      "contrast": "artificial 表示人造的，artistic 表示艺术的。人工智能常缩写为 AI。"
+    },
+    {
+      "word": "evidence",
+      "phonetic": "/ˈevɪdəns/",
+      "meaning": "n. 证据；迹象 / v. 表明；证明",
+      "example": "The chatbot gave a date but offered no evidence to support it.",
+      "collocations": [
+        "provide evidence for a claim",
+        "strong evidence",
+        "scientific evidence"
+      ],
+      "source": "CET-6",
+      "family": [
+        "evident",
+        "evidently"
+      ],
+      "contrast": "搭配拓展 evidence → strong evidence。作名词通常不可数：一项证据用a piece of evidence。"
+    },
+    {
+      "word": "assess",
+      "phonetic": "/əˈses/",
+      "meaning": "v. 评估；评定；估价；核定金额",
+      "example": "How do you assess the quality of an online source?",
+      "collocations": [
+        "assess the quality of a source",
+        "assess the impact",
+        "assess the risk"
+      ],
+      "source": "CET-6",
+      "family": [
+        "assessment",
+        "assessor"
+      ],
+      "contrast": "近义对照 assess / evaluate。assess后直接接宾语；名词形式是assessment。"
+    },
+    {
+      "word": "relevant",
+      "phonetic": "/ˈreləvənt/",
+      "meaning": "adj. 相关的；切题的",
+      "example": "The link worked, but the paper was hardly relevant to my question.",
+      "collocations": [
+        "relevant to the question",
+        "relevant to",
+        "relevant experience"
+      ],
+      "source": "CET-6",
+      "family": [
+        "relevance",
+        "irrelevant"
+      ],
+      "contrast": "反义对照 relevant ↔ irrelevant。表示“与……相关”用relevant to，不用with。"
+    },
+    {
+      "word": "reliability",
+      "phonetic": "/rɪˌlaɪəˈbɪləti/",
+      "meaning": "n. 可靠性；可信度",
+      "example": "I checked the author's credentials to assess the reliability of the source.",
+      "collocations": [
+        "assess the reliability of a source",
+        "improve reliability",
+        "long-term reliability"
+      ],
+      "source": "IELTS",
+      "family": [
+        "reliable",
+        "reliably",
+        "unreliable"
+      ],
+      "contrast": "reliability 指稳定可靠的程度，validity 更侧重衡量方法是否有效。"
+    },
+    {
+      "word": "intelligence",
+      "phonetic": "/ɪnˈtelɪdʒəns/",
+      "meaning": "n. 智力；理解力；情报；情报工作",
+      "example": "Our class compared two answers generated by artificial intelligence.",
+      "collocations": [
+        "artificial intelligence",
+        "emotional intelligence",
+        "gather intelligence"
+      ],
+      "source": "IELTS",
+      "family": [
+        "intelligent",
+        "intelligently"
+      ],
+      "contrast": "近义对照 intelligence / intellect。通常不可数；intelligence agency指情报机构。"
+    },
+    {
+      "word": "explanation",
+      "phonetic": "/ˌekspləˈneɪʃən/",
+      "meaning": "n. 解释；说明；原因；解释理由",
+      "example": "I asked for a step-by-step explanation of the calculation.",
+      "collocations": [
+        "a clear explanation",
+        "an explanation for the error",
+        "clear explanation"
+      ],
+      "source": "IELTS",
+      "family": [
+        "explain",
+        "explanatory",
+        "explainable"
+      ],
+      "contrast": "近义对照 explanation / clarification。explanation of多说明内容，for多解释原因。"
+    },
+    {
+      "word": "logic",
+      "phonetic": "/ˈlɒdʒɪk/",
+      "meaning": "n. 逻辑；推理方式；逻辑学",
+      "example": "I checked the logic behind each step of the solution.",
+      "collocations": [
+        "the logic behind an argument",
+        "the logic behind something",
+        "sound logic"
+      ],
+      "source": "IELTS",
+      "family": [
+        "logical",
+        "logically",
+        "illogical"
+      ],
+      "contrast": "近义对照 logic / reasoning。通常不可数；the logic behind表示背后的道理。"
+    },
+    {
+      "word": "deception",
+      "phonetic": "/dɪˈsepʃən/",
+      "meaning": "n. 欺骗；欺诈手段",
+      "example": "An incorrect answer alone is no proof of deliberate deception.",
+      "collocations": [
+        "deliberate deception",
+        "practise deception",
+        "an act of deception"
+      ],
+      "source": "IELTS",
+      "family": [
+        "deceive",
+        "deceptive",
+        "deceptively"
+      ],
+      "contrast": "反义对照 deception ↔ honesty。deception强调故意使人信以为真，不是普通错误。"
+    },
+    {
+      "word": "factual",
+      "phonetic": "/ˈfæktʃuəl/",
+      "meaning": "adj. 基于事实的；事实性的",
+      "example": "We spotted three factual errors in the summary.",
+      "collocations": [
+        "a factual error",
+        "factual information",
+        "factual accuracy"
+      ],
+      "source": "IELTS",
+      "family": [
+        "fact",
+        "factually"
+      ],
+      "contrast": "反义对照 factual ↔ fictional。强调依据事实，不等于actual所指的实际存在。"
+    }
+  ],
+  "extraPool": {
+    "listening": [
+      {
+        "level": "L2",
+        "text": "These samples could shed light on how the lake formed.",
+        "zh": "这些样本可能有助于解释湖泊是如何形成的。",
+        "keywords": [
+          "shed light on"
+        ],
+        "audio": "./data/days/2026-12-27/audio/extra1.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 4.0222223,
+            "text": "These samples could shed light on how the lake formed."
+          }
+        ]
+      },
+      {
+        "level": "L2",
+        "text": "I record short voice messages to work on my pronunciation.",
+        "zh": "为了改善发音，我会录一些简短的语音消息。",
+        "keywords": [
+          "work on"
+        ],
+        "audio": "./data/days/2026-12-27/audio/extra2.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 4.6194445,
+            "text": "I record short voice messages to work on my pronunciation."
+          }
+        ]
+      },
+      {
+        "level": "L2",
+        "text": "Seasonal changes may account for the difference in water levels.",
+        "zh": "季节变化或许能解释水位的差异。",
+        "keywords": [
+          "account for"
+        ],
+        "audio": "./data/days/2026-12-27/audio/extra3.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 4.5916667,
+            "text": "Seasonal changes may account for the difference in water levels."
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "shed light on",
+        "meaning": "帮助阐明",
+        "example": "These samples could shed light on how the lake formed.",
+        "exampleZh": "这些样本可能有助于解释湖泊是如何形成的。",
+        "upgrade": {
+          "basic": "help explain the process",
+          "advanced": "shed light on the process"
+        },
+        "tip": "light 表示启示时通常不加冠词，on 后接要解释的问题。",
+        "soundTip": "light 的 /t/ 与 on 的元音紧密相连，别把 on 听漏。",
+        "kind": "搭配"
+      },
+      {
+        "phrase": "work on",
+        "meaning": "努力改善；致力于",
+        "example": "I record short voice messages to work on my pronunciation.",
+        "tip": "on 后接想改善的方面，也可以说 work on improving my fluency。",
+        "kind": "短语动词",
+        "exampleZh": "为了改善发音，我会录一些简短的语音消息。",
+        "upgrade": {
+          "basic": "try to improve",
+          "advanced": "work on improving"
+        },
+        "soundTip": "work 的 /k/ 和 on 的元音自然相连。"
+      },
+      {
+        "phrase": "account for",
+        "meaning": "解释；说明原因",
+        "example": "Seasonal changes may account for the difference in water levels.",
+        "exampleZh": "季节变化或许能解释水位的差异。",
+        "upgrade": {
+          "basic": "explain the difference",
+          "advanced": "account for the observed difference"
+        },
+        "tip": "表示解释原因时由可能的原因作主语，for 后接需要解释的现象。",
+        "soundTip": "account 开头弱读 /ə/，结尾的 /t/ 在 for 前可能不完全爆破。",
+        "kind": "短语动词"
+      },
+      {
+        "phrase": "out of context",
+        "meaning": "脱离语境",
+        "example": "A quote taken out of context may sound unfair.",
+        "exampleZh": "一句被断章取义的话听起来可能有失公允。",
+        "upgrade": {
+          "basic": "without the full story",
+          "advanced": "taken out of context"
+        },
+        "tip": "说引语被断章取义可用 take a quote out of context。",
+        "soundTip": "out 尾音与 of 的弱元音相连，of 常读 /əv/。",
+        "kind": "搭配"
+      },
+      {
+        "phrase": "cover a story",
+        "meaning": "报道一则新闻",
+        "example": "The local paper sent a reporter to cover a story about the flood.",
+        "exampleZh": "当地报社派记者报道这场洪水。",
+        "upgrade": {
+          "basic": "report on the flood",
+          "advanced": "cover the flood for a local newspaper"
+        },
+        "tip": "cover 本身表示报道，可直接接事件，不用再加 about。",
+        "soundTip": "cover a 连读时常听到 /ər ə/，重音落在 story。",
+        "kind": "搭配"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Word Atlas · 词卡选编，节选例句、同根词及用法对照，调整字段并另行标注考试方向",
+      "url": "https://github.com/designfuchen/word-atlas",
+      "author": "Word Atlas contributors",
+      "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    }
+  ]
+}

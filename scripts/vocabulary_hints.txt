@@ -1,0 +1,70 @@
+tech01 trace original evidence artificial relevant assess intelligence factual reliability logic deception explanation
+work01 remote efficiency schedule collaborate preference coordination staff agreement balance employer shared inform
+health01 electronic establish fatigue concentrate stress focus silence exhausted relaxation restless gentle disturb
+media01 caption verify confirm context manipulate claim image publication editor illustration journalist broadcast
+science01 define conduct bias representative random participant population sampling analyze distribute experiment variable
+life01 obtain quote budget guarantee replacement refund durable technician faulty damage payment investment
+society01 encourage account confidence demonstrate visual communicate ease assist respect generation disabled trust
+education01 draft logical identify academic submit illustrate argument revise comment introduction structure conclusion
+environment01 renewable generate financial forecast economic consumer sunlight installation supply weigh power reduce
+transport01 cycle transfer terminal intersection connection navigate secure locate prevent safety transportation congested
+tech02 privacy account access location prevent security identity authorize sensitive restrict contact limit install identify secure confidential optional protection code
+environment02 recycle donation donate affordable material economic limit condition benefit reduce environmental consumption
+education02 related apply application culture instructor discipline option select advantage credit challenge assignment expand academic theory
+work02 explanation confidence preparation employment application achievement weakness strength technique employer pressure feedback perform qualify volunteer respond express response employ
+health02 anxiety preparation pressure concentrate confidence breathing performance positive anxious depression stress
+transport02 connection terminal route location safety schedule alternative secure transfer prevent security delay
+media02 exhibition sculpture cultural explanation introduction illustration collection feature historical visual demonstrate represent investigate culture
+science02 comparison experiment treatment condition variable scientific distinguish effect random observe evidence identify objective valid observation measurement theory
+society02 access disabled location assistance announcement accessible route volunteer facility reserve organization individual participation
+life02 quantity discount package budget financial brand value label
+tech03 artificial generate image claim label illustration edit artistic original trust evidence communicate publish commercial honest recognize represent
+environment03 storage container supply pollution climate resource prevent reduce filter conservation household
+education03 assignment clarify academic proposal revise advisor contact schedule preparation draft argument progress specific feedback explanation revision identify
+work03 budget financial quote responsibility payment contract negotiation charge estimate revision expense proposal agreement workload schedule investment
+health03 independent encourage performance strength balance commitment progress benefit confidence routine shared individual fitness training responsibility
+transport03 congestion pedestrian safety prevent location route reduce pavement intersection policy
+media03 comprehension communication phrase explanation familiar concentrate
+science03 scientific evidence consistent measurement analysis experiment reliability reliable sample condition error accurate accuracy evaluate
+society03 trust safety schedule responsibility agreement contact communication reliable assist duty cooperation volunteer shared
+life03 essential limit forecast charge capacity safety select
+tech04 household privacy security safety sensitive access
+environment04 consumption sustainable power reduce generation awareness responsibility efficiency supply electrical emission
+education04 location schedule access reserve reservation confirm agreement facility
+work04 communication agreement assignment responsibility remote schedule propose confirm contribute progress organization
+health04 physical pressure performance posture movement balance concentration routine fatigue stress prevent relief benefit recovery
+transport04 shared congestion rental obstruction location cycle access safety management promote block route
+media04 cultural tradition performance character communication entertainment generation culture society
+science04 evidence rate determine comparison proportion analyze explanation interpret significance growth
+society04 communicate respect complaint solution understanding agreement privacy concern resident reduce proposal limit disturb consideration
+life04 subscription automatic charge account payment expense discount renew agreement budget access confirm process commercial consumer
+tech05 collaboration edit comment communication account privacy security responsibility publish evidence access approval
+environment05 conservation habitat observe preserve maintain disturb rare photography damage
+education05 assignment collaboration contribution responsibility divide schedule coordinate individual effort evaluate performance contact communicate
+work05 material budget production labor supply profit expense advertise value estimate competitive manufacture
+health05 anxiety communicate pressure limit stress benefit confidence fatigue individual comfort loneliness isolation
+transport05 safety pedestrian access pollution congested economic benefit
+media05 translation phrase explanation culture context character accurate image expression translate appropriate broadcast
+science05 climate consistent observation error condition instrument measurement variation
+society05 renovation benefit facility development investment construction value cultural access
+life05 tradition ingredient culture regional generation process preserve
+tech06 recommendation preference account privacy platform predict select
+environment06 deposit recycle reduce collection consumption responsible encourage pollution resource environmental generation
+education06 participation confidence argument evidence respond clarify interaction courage
+work06 employer introduction feedback responsibility training schedule communication workplace professional
+health06 communication pressure stress professional responsibility employer routine contact balance respond respect boundary agreement privacy
+transport06 pedestrian route identify locate location navigate prevent safety explore navigation transportation
+media06 broadcast listener feedback response journalist comment communication issue publish
+science06 measurement error estimate analysis sample observation bias accurate scientific specific conclusion
+society06 generation respect volunteer society confidence culture practical communication equal
+life06 medical routine contact responsibility trust schedule safety protection treatment communicate
+tech07 recognize error transcript context accurate identify revise edit factual
+environment07 charge pollution location storage fuel power supply renewable route sustainable investment efficiency emission
+education07 scholarship academic application submit achievement financial evidence preparation
+work07 feedback evidence investment profit estimate strategy respond commercial
+health07 fitness physical injury recovery strength routine benefit establish condition prevent
+transport07 location route transfer connection safety alternative accessible access resident
+media07 contact agreement identity society communication respect importance cultural privacy tradition preserve publish
+science07 effect evidence statistics conclusion observation claim direct assumption distinguish scientific variable theory connection
+society07 access location schedule resource resident volunteer region remote
+life07 deal condition damage payment value seller guarantee budget feature fault charge safety trust agreement confirm

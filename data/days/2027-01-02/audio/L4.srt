@@ -1,0 +1,3 @@
+1
+00:00:00,100 --> 00:00:06,300
+Once my grandfather learned how to adjust the font size, he could read his messages without asking me for help.

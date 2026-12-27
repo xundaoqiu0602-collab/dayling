@@ -1,0 +1,49 @@
+核查 AI 答案|Checking AI Answers|robot|using an AI tutor|使用人工智能辅导工具|a confident answer can hide a factual error|看起来很肯定的答案也可能有事实错误
+check the facts|核实事实|see if it is true|核实多项信息用 facts
+trace the original source|追溯最初来源|find the first source|source 指出处，resource 指资源
+spot misleading claims|识别误导性说法|notice statements that mislead|用 misleading 修饰说法，misled 形容被误导的人
+
+屋顶太阳能|Solar Panels at Home|electricity|installing solar panels|安装太阳能板|a shaded roof produces less electricity than expected|背阴的屋顶发电量会低于预期
+compare energy bills|对比能源账单|look at different bills|比较两项费用用 compare A with B
+estimate the installation cost|估算安装费用|guess how much fitting costs|installation 指安装，不要写成 insulation
+weigh up the savings|衡量能节省多少钱|think about the money saved|savings 表示节省的钱，通常用复数
+
+论文互评|Peer Feedback|essay|reviewing a classmate's essay|评阅同学的论文|a vague comment gives the writer little direction|笼统的评论很难给作者指明方向
+identify the main argument|找出核心论点|find the main idea|argument 在此指论点
+point out a logical gap|指出逻辑漏洞|show a missing step|代词置于中间，如 point it out
+suggest a concrete revision|提出具体修改建议|give an idea for a change|suggest 后可接名词，不接 to do
+
+协商弹性工时|Flexible Work Hours|office|negotiating flexible hours|协商弹性工时|a late start can delay a whole team's work|晚开始工作可能拖慢整个团队的进度
+list my priorities|列出我的优先事项|write down what matters|priority 变复数时把 y 改成 ies
+agree on core hours|商定共同在岗时段|choose shared work times|agree on 接议题，agree with 接人
+keep colleagues informed|让同事及时知情|tell coworkers what is happening|keep 后用 informed 表示知情状态
+
+睡前屏幕管理|A Screen-Free Bedtime|sleep|cutting screen time before bed|减少睡前屏幕时间|a single alert can interrupt a quiet evening|一条提醒就可能打断宁静的夜晚
+silence my phone|把手机调成静音|turn the sound off|silence 可直接作及物动词
+put away electronic devices|收起电子设备|stop using my gadgets|用代词时说 put them away
+establish a bedtime routine|建立睡前固定习惯|form a habit before bed|bedtime 作定语时写成一个词
+
+骑行换乘|Cycling to the Station|bicycle|cycling to a train station|骑车去火车站|a full bike rack can mean a missed train|车架停满就可能耽误乘车
+map out my route|规划我的路线|plan where to go|用代词时说 map it out
+allow time for parking|留出停车时间|save time to park|allow time for 后接名词
+locate secure bike parking|找到安全的自行车停车处|find a safe place to park|parking 通常不可数
+
+辨别新闻图片|News Photos in Context|photo|sharing a news photo|分享新闻照片|an old photograph can make a rumour seem credible|一张旧照片可能让谣言显得可信
+read the caption|阅读图片说明|read the words below|caption 指配图文字
+verify the publication date|核实发布日期|check when it appeared|verify 接可核实的信息
+put images in context|结合背景理解图像|explain the story behind photos|固定搭配 in context，不加 the
+
+招募研究样本|Finding Survey Participants|survey|recruiting people for a survey|招募问卷受访者|a small group of friends may share similar views|一小群朋友可能持相似观点
+define the population|界定研究总体|decide whom to study|population 在此指研究总体
+reach a wider audience|接触更广泛的人群|contact more people|reach 后直接接宾语
+reduce sampling bias|减少抽样偏差|make the sample fairer|sampling bias 指抽样偏差，不是抽样误差
+
+数字适老服务|Digital Help for Seniors|phone|helping an older relative use an app|帮长辈使用应用|an unfamiliar icon can make a simple task confusing|不熟悉的图标会让简单的任务变得难懂
+adjust the font size|调整字号|change the text size|adjust 作及物动词时不加 to
+walk through the steps|逐步演示操作|show each step|也可说 walk someone through the steps
+encourage independent use|鼓励独立使用|help people use it alone|independent 是形容词，independence 是名词
+
+维修还是换新|Repair or Replace|repair|deciding whether to repair a kettle|考虑是否修理水壶|a minor fault can be cheaper to fix than expected|修小故障的费用可能比预想的低
+check the warranty|查看保修条款|check the repair cover|在保修期内用 under warranty
+obtain a repair quote|获取维修报价|ask how much repairs cost|quote 在此作可数名词
+extend the product's lifespan|延长产品寿命|make the product last longer|lifespan 写成一个词

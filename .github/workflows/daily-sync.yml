@@ -1,0 +1,95 @@
+name: 生成每日课程
+
+on:
+  schedule:
+    - cron: '17 13 * * *' # 北京时间每天 21:17，准备次日
+  workflow_dispatch:
+    inputs:
+      date:
+        description: '课程日期 YYYY-MM-DD，留空生成北京时间次日'
+        type: string
+        required: false
+      no_tts:
+        description: '跳过在线语音合成'
+        type: boolean
+        default: false
+      inspiration:
+        description: '参考 BBC、VOA、学术词表和科普 RSS 词频'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: dayling-generate
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    permissions:
+      contents: write
+    outputs:
+      lesson_sha: ${{ steps.commit.outputs.lesson_sha }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+      - uses: actions/cache@v5
+        continue-on-error: true
+        with:
+          path: .cache/dayling
+          key: dayling-sources-v1-${{ github.run_id }}
+          restore-keys: dayling-sources-v1-
+      - name: 安装可选语音依赖
+        if: inputs.no_tts != true
+        continue-on-error: true
+        timeout-minutes: 3
+        run: python -m pip install --retries 1 --timeout 15 -r scripts/requirements.txt
+      - name: 生成课程
+        env:
+          COURSE_DATE: ${{ inputs.date }}
+          SKIP_TTS: ${{ inputs.no_tts }}
+          USE_INSPIRATION: ${{ inputs.inspiration || (github.event_name == 'schedule' && vars.DAYLING_INSPIRATION == 'true') }}
+        run: |
+          args=()
+          if [ -n "$COURSE_DATE" ]; then args+=(--date "$COURSE_DATE"); fi
+          if [ "$SKIP_TTS" = "true" ]; then args+=(--no-tts); fi
+          if [ "$USE_INSPIRATION" = "true" ]; then args+=(--inspiration); fi
+          python scripts/sync_daily.py "${args[@]}"
+      - name: 校验生成结果
+        run: |
+          npm ci
+          npm run check
+      - name: 仅提交公开课程
+        id: commit
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- data/
+          if ! git diff --cached --quiet; then
+            git commit -m "Add daily English lesson"
+            git push origin "HEAD:$GITHUB_REF_NAME"
+          fi
+          echo "lesson_sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  # A push made with GITHUB_TOKEN does not launch another push workflow.
+  publish:
+    needs: generate
+    uses: ./.github/workflows/deploy-pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    with:
+      lesson_sha: ${{ needs.generate.outputs.lesson_sha }}

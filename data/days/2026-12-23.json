@@ -1,0 +1,587 @@
+{
+  "date": "2026-12-23",
+  "title": "Helping Out Locally",
+  "theme": "社区志愿服务",
+  "recommendedLevel": "L2",
+  "vocab": [
+    {
+      "word": "volunteer",
+      "phonetic": "/ˌvɒlənˈtɪə/",
+      "meaning": "n. 志愿者；v. 自愿做",
+      "example": "I volunteer at a community centre twice a month.",
+      "collocations": [
+        "volunteer to help",
+        "a team of volunteers"
+      ],
+      "source": "CET-6",
+      "family": [
+        "voluntary",
+        "voluntarily",
+        "volunteering"
+      ],
+      "contrast": "volunteer to do 表示自愿做某事，voluntary work 表示志愿工作。"
+    },
+    {
+      "word": "charity",
+      "phonetic": "/ˈtʃærəti/",
+      "meaning": "n. 慈善机构；慈善事业",
+      "example": "Our class raised money for a charity that supports young readers.",
+      "collocations": [
+        "a local charity",
+        "give money to charity"
+      ],
+      "source": "CET-6",
+      "family": [
+        "charitable",
+        "charitably"
+      ],
+      "contrast": "charity 可指慈善机构；donation 是具体捐款或捐赠物。"
+    },
+    {
+      "word": "commitment",
+      "phonetic": "/kəˈmɪtmənt/",
+      "meaning": "n. 承诺；投入，责任",
+      "example": "Helping out every Saturday was a bigger commitment than I expected.",
+      "collocations": [
+        "a long-term commitment",
+        "make a commitment"
+      ],
+      "source": "IELTS",
+      "family": [
+        "commit",
+        "committed",
+        "recommit"
+      ],
+      "contrast": "commitment to doing 是做某事的承诺；commit 是动词。"
+    },
+    {
+      "word": "recruit",
+      "phonetic": "/rɪˈkruːt/",
+      "meaning": "v. 招募，吸收新成员",
+      "example": "The library hopes to recruit six volunteers for its summer reading club.",
+      "collocations": [
+        "recruit volunteers",
+        "recruit new members"
+      ],
+      "source": "CET-6",
+      "family": [
+        "recruitment",
+        "recruiter",
+        "recruiting"
+      ],
+      "contrast": "recruit 表示招募，hire 更强调正式雇用。"
+    },
+    {
+      "word": "contribute",
+      "phonetic": "/kənˈtrɪbjuːt/",
+      "meaning": "v. 贡献；捐助",
+      "example": "Even students with busy schedules can contribute an hour a month.",
+      "collocations": [
+        "contribute to a project",
+        "contribute time"
+      ],
+      "source": "CET-6",
+      "family": [
+        "contribution",
+        "contributor",
+        "contributory"
+      ],
+      "contrast": "contribute to 表示促成或贡献；attribute A to B 表示把 A 归因于 B。"
+    },
+    {
+      "word": "coordinate",
+      "phonetic": "/kəʊˈɔːdɪneɪt/",
+      "meaning": "v. 协调，统筹",
+      "example": "Two retired teachers coordinate the reading programme.",
+      "collocations": [
+        "coordinate activities",
+        "coordinate efforts"
+      ],
+      "source": "IELTS",
+      "family": [
+        "coordination",
+        "coordinator",
+        "coordinated"
+      ],
+      "contrast": "coordinate 指组织协调；cooperate 指配合彼此完成工作。"
+    },
+    {
+      "word": "initiative",
+      "phonetic": "/ɪˈnɪʃətɪv/",
+      "meaning": "n. 倡议，新举措；主动性",
+      "example": "The book exchange began as a student initiative.",
+      "collocations": [
+        "launch an initiative",
+        "take the initiative"
+      ],
+      "source": "IELTS",
+      "family": [
+        "initiate",
+        "initiation",
+        "initiator"
+      ],
+      "contrast": "take the initiative 表示带头行动；an initiative 可指一项新举措。"
+    },
+    {
+      "word": "training",
+      "phonetic": "/ˈtreɪnɪŋ/",
+      "meaning": "n. 培训，训练",
+      "example": "All new volunteers receive training before their first shift.",
+      "collocations": [
+        "provide training",
+        "a training session"
+      ],
+      "source": "CET-6",
+      "family": [
+        "train",
+        "trainer",
+        "trainee"
+      ],
+      "contrast": "trainer 是培训师，trainee 是受训者，training 是培训过程。"
+    },
+    {
+      "word": "awareness",
+      "phonetic": "/əˈweənəs/",
+      "meaning": "n. 认识，意识",
+      "example": "The school organised a talk to raise awareness of loneliness among older people.",
+      "collocations": [
+        "raise awareness of",
+        "public awareness"
+      ],
+      "source": "IELTS",
+      "family": [
+        "aware",
+        "unaware",
+        "self-awareness"
+      ],
+      "contrast": "raise awareness 是提高认识；raise funds 是募集资金。"
+    },
+    {
+      "word": "isolation",
+      "phonetic": "/ˌaɪsəˈleɪʃən/",
+      "meaning": "n. 孤立，隔绝",
+      "example": "A regular phone call can help reduce the sense of isolation some people feel.",
+      "collocations": [
+        "social isolation",
+        "a sense of isolation"
+      ],
+      "source": "IELTS",
+      "family": [
+        "isolate",
+        "isolated",
+        "isolating"
+      ],
+      "contrast": "isolation 是隔离或孤立的状态；loneliness 是主观孤独感。"
+    },
+    {
+      "word": "benefit",
+      "phonetic": "/ˈbenɪfɪt/",
+      "meaning": "v. 使受益，受益；n. 好处",
+      "example": "Both children and volunteers benefit from the reading club.",
+      "collocations": [
+        "benefit from experience",
+        "a lasting benefit"
+      ],
+      "source": "CET-6",
+      "family": [
+        "beneficial",
+        "beneficiary"
+      ],
+      "contrast": "benefit others 使别人受益；benefit from something 从某事获益。"
+    },
+    {
+      "word": "impact",
+      "phonetic": "/ˈɪmpækt/",
+      "meaning": "n. 影响，作用",
+      "example": "The project had a lasting impact on how I see my neighbourhood.",
+      "collocations": [
+        "have an impact on",
+        "a positive impact"
+      ],
+      "source": "IELTS",
+      "family": [
+        "impactful",
+        "impacted",
+        "high-impact"
+      ],
+      "contrast": "have an impact on 表示对某事有影响；affect 通常作及物动词。"
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "help out",
+      "meaning": "帮忙，搭把手",
+      "example": "I help out at the library whenever they need an extra pair of hands.",
+      "tip": "帮某人做某事可说 help someone out with something。",
+      "kind": "短语动词",
+      "upgrade": {
+        "basic": "help someone",
+        "advanced": "lend someone a hand"
+      },
+      "soundTip": "help 的 /p/ 连到 out，重音常落在 out。",
+      "exampleZh": "图书馆需要人手时，我就去帮忙。"
+    },
+    {
+      "phrase": "give back to the community",
+      "meaning": "回馈社区",
+      "example": "Tutoring local children is one way to give back to the community.",
+      "tip": "give back 表示回馈时可用 to 连接受益对象。",
+      "kind": "搭配",
+      "upgrade": {
+        "basic": "help local people",
+        "advanced": "give back to the community"
+      },
+      "soundTip": "to the 常连读成 /tə ðə/，community 重音在第二音节。",
+      "exampleZh": "辅导当地孩子是回馈社区的一种方式。"
+    },
+    {
+      "phrase": "raise funds",
+      "meaning": "筹集资金",
+      "example": "We held a book sale to raise funds for the youth centre.",
+      "tip": "为某个用途筹款用 raise funds for，也可以说 raise money for。",
+      "kind": "搭配",
+      "upgrade": {
+        "basic": "collect money",
+        "advanced": "raise funds"
+      },
+      "soundTip": "raise 结尾是 /z/，直接过渡到 funds 的 /f/。",
+      "exampleZh": "我们举办了一次图书义卖，为青少年中心筹款。"
+    },
+    {
+      "phrase": "reach out to",
+      "meaning": "主动联系；向……伸出援手",
+      "example": "Our group plans to reach out to older residents who live alone.",
+      "tip": "to 后接联系或帮助的对象，可用 contact 表示联系。",
+      "kind": "短语动词",
+      "upgrade": {
+        "basic": "contact",
+        "advanced": "reach out to"
+      },
+      "soundTip": "reach 的 /tʃ/ 连到 out，后接辅音时 to 常读 /tə/。",
+      "exampleZh": "我们小组计划主动联系独居的老年居民。"
+    },
+    {
+      "phrase": "make a difference",
+      "meaning": "产生积极影响，起作用",
+      "example": "A weekly visit can make a difference to someone who lives alone.",
+      "tip": "表示对某人有影响用 make a difference to someone。",
+      "kind": "搭配",
+      "upgrade": {
+        "basic": "help a lot",
+        "advanced": "make a real difference"
+      },
+      "soundTip": "make a 连成 /meɪkə/，difference 在快语中常只有两个音节。",
+      "exampleZh": "每周一次的探访能给独居者的生活带来改变。"
+    },
+    {
+      "phrase": "show up",
+      "meaning": "到场，出现",
+      "example": "We ask volunteers to show up ten minutes before their shift starts.",
+      "tip": "口语中常见，较正式的写法可用 arrive 或 attend。",
+      "kind": "短语动词",
+      "upgrade": {
+        "basic": "come",
+        "advanced": "arrive as scheduled"
+      },
+      "soundTip": "show 末尾与 up 之间可能有短促的 /w/ 过渡音。",
+      "exampleZh": "我们请志愿者在轮班开始前十分钟到场。"
+    },
+    {
+      "phrase": "take responsibility for",
+      "meaning": "承担……的责任",
+      "example": "Each student will take responsibility for one activity at the fair.",
+      "tip": "for 是介词，可接名词或动名词，如 organising a meeting。",
+      "kind": "搭配",
+      "upgrade": {
+        "basic": "be in charge of",
+        "advanced": "take responsibility for"
+      },
+      "soundTip": "responsibility 的主重音在 bil，for 一般轻读。",
+      "exampleZh": "每名学生将负责集市上的一项活动。"
+    },
+    {
+      "phrase": "build confidence",
+      "meaning": "培养自信心",
+      "example": "Reading aloud to a patient listener can help children build confidence.",
+      "tip": "confidence 表示自信时不可数，可用 gain confidence 表示增强自信。",
+      "kind": "搭配",
+      "upgrade": {
+        "basic": "become more confident",
+        "advanced": "build confidence"
+      },
+      "soundTip": "build 的 /d/ 在 confidence 的 /k/ 前常不完全爆破。",
+      "exampleZh": "向一位耐心的听众朗读有助于孩子建立自信。"
+    }
+  ],
+  "listening": [
+    {
+      "level": "L1",
+      "text": "I help out at the local library.",
+      "zh": "我在附近的图书馆帮忙。",
+      "keywords": [
+        "help out",
+        "local library"
+      ],
+      "audio": "./data/days/2026-12-23/audio/L1.mp3",
+      "newWords": [],
+      "structure": "简单陈述句",
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 3.2843749,
+          "text": "I help out at the local library."
+        }
+      ]
+    },
+    {
+      "level": "L2",
+      "text": "We sell second-hand books to raise funds for our reading club.",
+      "zh": "我们卖二手书，为读书会筹集资金。",
+      "keywords": [
+        "second-hand books",
+        "raise funds",
+        "reading club"
+      ],
+      "audio": "./data/days/2026-12-23/audio/L2.mp3",
+      "newWords": [
+        "funds"
+      ],
+      "structure": "不定式作目的状语",
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 4.4250001,
+          "text": "We sell second-hand books to raise funds for our reading club."
+        }
+      ]
+    },
+    {
+      "level": "L3",
+      "text": "When I started reading with local children, I realised how much a patient listener could help them build confidence.",
+      "zh": "开始陪附近的孩子读书后，我才意识到，耐心的听众能在多大程度上帮助他们建立自信。",
+      "keywords": [
+        "local children",
+        "patient listener",
+        "build confidence"
+      ],
+      "audio": "./data/days/2026-12-23/audio/L3.mp3",
+      "newWords": [
+        "patient",
+        "confidence"
+      ],
+      "structure": "时间状语从句与 how much 引导的宾语从句",
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 6.5,
+          "text": "When I started reading with local children, I realised how much a patient listener could help them build confidence."
+        }
+      ]
+    },
+    {
+      "level": "L4",
+      "text": "The charity is looking for volunteers who can reach out to older residents and arrange weekly visits for those who live alone.",
+      "zh": "这家慈善机构正在寻找志愿者，主动联系社区里的长者，并为独居者安排每周一次的探访。",
+      "keywords": [
+        "looking for volunteers",
+        "reach out to",
+        "weekly visits",
+        "live alone"
+      ],
+      "audio": "./data/days/2026-12-23/audio/L4.mp3",
+      "newWords": [
+        "charity",
+        "residents",
+        "arrange"
+      ],
+      "structure": "两个定语从句与并列动词短语",
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 6.7047622,
+          "text": "The charity is looking for volunteers who can reach out to older residents and arrange weekly visits for those who live alone."
+        }
+      ]
+    },
+    {
+      "level": "L5",
+      "text": "If universities want more students to give back to the community, they should offer flexible volunteering opportunities that allow participants to make a meaningful contribution without neglecting their academic commitments.",
+      "zh": "如果大学希望更多学生回馈社区，就应提供安排灵活的志愿服务机会，让参与者能在不耽误学业的同时作出有意义的贡献。",
+      "keywords": [
+        "give back to the community",
+        "volunteering opportunities",
+        "meaningful contribution",
+        "academic commitments"
+      ],
+      "audio": "./data/days/2026-12-23/audio/L5.mp3",
+      "newWords": [
+        "flexible",
+        "opportunities",
+        "participants",
+        "contribution",
+        "neglecting",
+        "commitments"
+      ],
+      "structure": "条件状语从句、定语从句与介词后接动名词",
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 11.0272724,
+          "text": "If universities want more students to give back to the community, they should offer flexible volunteering opportunities that allow participants to make a meaningful contribution without neglecting their academic commitments."
+        }
+      ]
+    }
+  ],
+  "speaking": {
+    "part": 2,
+    "topic": "Describe a time when you helped someone in your local community.",
+    "points": [
+      "说明事情发生的时间和地点",
+      "介绍对方需要什么帮助",
+      "讲述自己具体做了什么",
+      "说说对方的反应和你的感受"
+    ],
+    "chunks": [
+      "help out",
+      "a little nervous",
+      "take it one step at a time",
+      "make a difference"
+    ],
+    "sample": "Last winter I agreed to help out at a weekly phone workshop in our local library. I was a little nervous because I'd never taught anyone how to use a smartphone. A gentleman at my table wanted to send a photo to his daughter, but the row of tiny icons on his screen confused him. We decided to take it one step at a time. I showed him how to choose a photo, then asked him to try the whole thing himself. A minute later his daughter sent back a picture of her dog. He laughed and immediately took another photo to send her. That moment showed me that an hour of my time really could make a difference."
+  },
+  "writing": {
+    "task": "CET-6 议论文微段落 · 用 60–120 词说明大学生参加社区志愿服务对自己和社区各有何益处。用一次具体活动同时说明两方面的收获。",
+    "targets": [
+      "give back to the community",
+      "help out",
+      "build confidence"
+    ],
+    "sample": "Volunteering gives university students a chance to give back to the community while developing practical skills. Students who help out at a local reading club, for example, can learn to explain unfamiliar words in simple language. At the same time, children who are reluctant to read aloud in class can build confidence by practising with a friendly listener. A single weekly activity can therefore benefit both groups.",
+    "checklist": [
+      "同时写出学生与社区成员各自的收获",
+      "围绕同一活动展开，用 at the same time 等表达衔接",
+      "准确使用三个目标词块，confidence 不加不定冠词",
+      "检查两个 who 引导的从句和情态动词后的动词形式"
+    ]
+  },
+  "category": "society",
+  "extraPool": {
+    "listening": [
+      {
+        "level": "L2",
+        "text": "AI tools can raise concerns about privacy in schools.",
+        "zh": "人工智能工具可能引起人们对校园隐私的担忧。",
+        "keywords": [
+          "raise concerns about"
+        ],
+        "audio": "./data/days/2026-12-23/audio/extra1.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 4.6055556,
+            "text": "AI tools can raise concerns about privacy in schools."
+          }
+        ]
+      },
+      {
+        "level": "L2",
+        "text": "We need to draw up a budget before Friday.",
+        "zh": "我们需要在周五前拟好预算。",
+        "keywords": [
+          "draw up"
+        ],
+        "audio": "./data/days/2026-12-23/audio/extra2.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 3.425,
+            "text": "We need to draw up a budget before Friday."
+          }
+        ]
+      },
+      {
+        "level": "L2",
+        "text": "I look forward to hearing about your first week at university.",
+        "zh": "我很期待听你讲大学第一周的经历。",
+        "keywords": [
+          "look forward to"
+        ],
+        "audio": "./data/days/2026-12-23/audio/extra3.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 4.4944445,
+            "text": "I look forward to hearing about your first week at university."
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "raise concerns about",
+        "meaning": "引起对…的担忧",
+        "example": "AI tools can raise concerns about privacy in schools.",
+        "exampleZh": "人工智能工具可能引起人们对校园隐私的担忧。",
+        "upgrade": {
+          "basic": "make people worry about",
+          "advanced": "raise concerns about"
+        },
+        "tip": "表示多种隐忧时用复数 concerns。",
+        "soundTip": "concerns 的 /z/ 直接连入 about。",
+        "kind": "搭配"
+      },
+      {
+        "phrase": "draw up",
+        "meaning": "拟订",
+        "example": "We need to draw up a budget before Friday.",
+        "exampleZh": "我们需要在周五前拟好预算。",
+        "upgrade": {
+          "basic": "write a plan",
+          "advanced": "draw up a proposal"
+        },
+        "tip": "常搭配 plan、contract、budget，不是画画。",
+        "soundTip": "draw 和 up 两个元音之间自然过渡。",
+        "kind": "短语动词"
+      },
+      {
+        "phrase": "look forward to",
+        "meaning": "期待，盼望",
+        "example": "I look forward to hearing about your first week at university.",
+        "tip": "to 是介词，后接名词或动名词，如 hearing。",
+        "kind": "短语动词",
+        "exampleZh": "我很期待听你讲大学第一周的经历。",
+        "upgrade": {
+          "basic": "be excited about",
+          "advanced": "look forward to"
+        },
+        "soundTip": "forward 的第二音节和 to 常轻读，重音落在 for。"
+      },
+      {
+        "phrase": "work out",
+        "meaning": "找到解决办法；弄清楚",
+        "example": "We need to work out how to fit six desks into this small room.",
+        "tip": "可以接 how 或 why 引导的从句。代词宾语放中间，如 work it out。",
+        "kind": "短语动词",
+        "exampleZh": "我们需要想出办法，在小房间里放下六张课桌。",
+        "upgrade": {
+          "basic": "find a way",
+          "advanced": "work out a solution"
+        },
+        "soundTip": "work 尾音 /k/ 连到 out 的 /aʊ/。"
+      },
+      {
+        "phrase": "run a trial",
+        "meaning": "开展试用",
+        "example": "We plan to run a trial before buying the software.",
+        "exampleZh": "我们打算先试用再购买这款软件。",
+        "upgrade": {
+          "basic": "test something",
+          "advanced": "conduct a trial"
+        },
+        "tip": "trial 为可数名词，单次试验需 a。",
+        "soundTip": "run a 可连成 /rʌnə/。",
+        "kind": "搭配"
+      }
+    ]
+  }
+}

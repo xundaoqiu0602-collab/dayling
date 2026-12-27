@@ -1,0 +1,628 @@
+{
+  "date": "2026-12-24",
+  "title": "Finding Your Focus",
+  "theme": "专注学习",
+  "recommendedLevel": "L1",
+  "vocab": [
+    {
+      "word": "distraction",
+      "phonetic": "/dɪˈstrækʃən/",
+      "meaning": "n. 分散注意力的事物，干扰",
+      "example": "Even a silent phone can be a distraction if I can see the screen.",
+      "collocations": [
+        "a constant distraction",
+        "remove distractions"
+      ],
+      "source": "CET-6",
+      "family": [
+        "distract",
+        "distracted",
+        "distracting"
+      ],
+      "contrast": "令人分心的事物用 distracting，分心的人用 distracted。"
+    },
+    {
+      "word": "concentration",
+      "phonetic": "/ˌkɒnsənˈtreɪʃən/",
+      "meaning": "n. 专注，专注力",
+      "example": "A short walk often improves my concentration after lunch.",
+      "collocations": [
+        "lose concentration",
+        "improve concentration",
+        "a lapse in concentration"
+      ],
+      "source": "CET-6",
+      "family": [
+        "concentrate",
+        "concentrated",
+        "concentrating"
+      ],
+      "contrast": "concentration 指专注程度；attention 指注意力投向。"
+    },
+    {
+      "word": "productive",
+      "phonetic": "/prəˈdʌktɪv/",
+      "meaning": "adj. 高效的，富有成效的",
+      "example": "I am most productive in the first hour after breakfast.",
+      "collocations": [
+        "a productive morning",
+        "make productive use of time"
+      ],
+      "source": "IELTS",
+      "family": [
+        "productivity",
+        "produce",
+        "productively"
+      ],
+      "contrast": "productive 强调产出多，efficient 强调用时或投入少。"
+    },
+    {
+      "word": "priority",
+      "phonetic": "/praɪˈɒrəti/",
+      "meaning": "n. 优先事项；优先权",
+      "example": "Finishing my lab report is my top priority this morning.",
+      "collocations": [
+        "a top priority",
+        "give priority to"
+      ],
+      "source": "CET-6",
+      "family": [
+        "prior",
+        "prioritise",
+        "prioritisation"
+      ],
+      "contrast": "give priority to 意为优先考虑；prior to 意为在某时之前。"
+    },
+    {
+      "word": "allocate",
+      "phonetic": "/ˈæləkeɪt/",
+      "meaning": "v. 分配（时间、资金等）",
+      "example": "I allocate ten minutes to each question and save five minutes for checking.",
+      "collocations": [
+        "allocate time to",
+        "allocate resources"
+      ],
+      "source": "IELTS",
+      "family": [
+        "allocation",
+        "reallocate",
+        "allocated"
+      ],
+      "contrast": "allocate 强调分配，locate 强调定位。"
+    },
+    {
+      "word": "retain",
+      "phonetic": "/rɪˈteɪn/",
+      "meaning": "v. 记住；保留",
+      "example": "I retain more information when I explain it to a classmate.",
+      "collocations": [
+        "retain information",
+        "retain control"
+      ],
+      "source": "CET-6",
+      "family": [
+        "retention",
+        "retentive",
+        "retained"
+      ],
+      "contrast": "retain information 强调记住，recall information 强调回想起来。"
+    },
+    {
+      "word": "interrupt",
+      "phonetic": "/ˌɪntəˈrʌpt/",
+      "meaning": "v. 打断；中断",
+      "example": "Even a short call can interrupt my train of thought.",
+      "collocations": [
+        "interrupt a conversation",
+        "interrupt a lecture"
+      ],
+      "source": "CET-6",
+      "family": [
+        "interruption",
+        "uninterrupted",
+        "interrupted"
+      ],
+      "contrast": "interrupt 打断某人或某事；disrupt 扰乱正常进程。"
+    },
+    {
+      "word": "consistent",
+      "phonetic": "/kənˈsɪstənt/",
+      "meaning": "adj. 持续稳定的；一致的",
+      "example": "My scores have been more consistent since I started practising every day.",
+      "collocations": [
+        "consistent effort",
+        "be consistent with"
+      ],
+      "source": "IELTS",
+      "family": [
+        "consistency",
+        "consistently",
+        "inconsistent"
+      ],
+      "contrast": "consistent 表示前后一致；constant 表示持续不变或反复发生。"
+    },
+    {
+      "word": "routine",
+      "phonetic": "/ruːˈtiːn/",
+      "meaning": "n. 惯例，日常习惯；adj. 例行的",
+      "example": "Reading the news in English is part of my morning routine.",
+      "collocations": [
+        "a daily routine",
+        "break with routine"
+      ],
+      "source": "CET-6",
+      "family": [
+        "routinely",
+        "routinise",
+        "routinisation"
+      ],
+      "contrast": "routine 是一套惯常程序，habit 是经常或不自觉重复的习惯。"
+    },
+    {
+      "word": "motivation",
+      "phonetic": "/ˌməʊtɪˈveɪʃən/",
+      "meaning": "n. 动力；动机",
+      "example": "Hearing my old recordings gave me the motivation to keep practising.",
+      "collocations": [
+        "lack motivation",
+        "a source of motivation"
+      ],
+      "source": "IELTS",
+      "family": [
+        "motivate",
+        "motivated",
+        "motivational"
+      ],
+      "contrast": "motivation 是动力或动机；motive 多指某一行为背后的原因。"
+    },
+    {
+      "word": "estimate",
+      "phonetic": "/ˈestɪmeɪt/",
+      "meaning": "v. 估计，估算",
+      "example": "Before I open my planner, I estimate how long each task will take.",
+      "collocations": [
+        "estimate the cost",
+        "estimate the time required"
+      ],
+      "source": "CET-6",
+      "family": [
+        "estimation",
+        "estimated",
+        "underestimate"
+      ],
+      "contrast": "estimate 是根据线索估算，calculate 更强调准确计算。"
+    },
+    {
+      "word": "revision",
+      "phonetic": "/rɪˈvɪʒən/",
+      "meaning": "n. 考前复习（英）；修改",
+      "example": "I do most of my revision in a quiet corner of the library.",
+      "collocations": [
+        "a revision timetable",
+        "make a revision"
+      ],
+      "source": "IELTS",
+      "family": [
+        "revise",
+        "revised",
+        "reviser"
+      ],
+      "contrast": "英式英语中 revision 可指考前复习，美式英语多用 review。"
+    },
+    {
+      "word": "sustain",
+      "phonetic": "/səˈsteɪn/",
+      "meaning": "v. 维持；使持续",
+      "example": "A short break helps me sustain my attention during a long lecture.",
+      "collocations": [
+        "sustain interest",
+        "sustain attention"
+      ],
+      "source": "IELTS",
+      "family": [
+        "sustainable",
+        "sustainability",
+        "sustained"
+      ],
+      "contrast": "sustain 表示使持续，support 也可以只表示支持。"
+    },
+    {
+      "word": "recall",
+      "phonetic": "/rɪˈkɔːl/",
+      "meaning": "v. 回想起，记起",
+      "example": "I closed the book and tried to recall the three main arguments.",
+      "collocations": [
+        "recall a detail",
+        "recall doing something"
+      ],
+      "source": "CET-6",
+      "family": [
+        "recalling",
+        "recalled",
+        "recallable"
+      ],
+      "contrast": "recall doing 回忆起做过的事；remember to do 记得去做。"
+    },
+    {
+      "word": "efficient",
+      "phonetic": "/ɪˈfɪʃənt/",
+      "meaning": "adj. 效率高的，省时省力的",
+      "example": "Sorting my notes by topic makes revision more efficient.",
+      "collocations": [
+        "an efficient method",
+        "make efficient use of time"
+      ],
+      "source": "CET-6",
+      "family": [
+        "efficiency",
+        "efficiently",
+        "inefficient"
+      ],
+      "contrast": "efficient 强调投入少，effective 强调达到预期效果。"
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "put away",
+      "meaning": "把物品收起来",
+      "example": "I put away my phone before I start reading.",
+      "tip": "宾语是代词时要放在中间，如 put it away。",
+      "kind": "短语动词",
+      "upgrade": {
+        "basic": "put my phone somewhere else",
+        "advanced": "put my phone away"
+      },
+      "soundTip": "put 的 /t/ 与 away 开头的 /ə/ 相连，主要听 way。",
+      "exampleZh": "开始阅读之前我会把手机收起来。"
+    },
+    {
+      "phrase": "set aside",
+      "meaning": "专门留出（时间或钱）",
+      "example": "I set aside twenty minutes for English every morning.",
+      "tip": "可用 set aside time for something，也可说 set aside time to do something。",
+      "kind": "短语动词",
+      "upgrade": {
+        "basic": "save time for",
+        "advanced": "set aside time for"
+      },
+      "soundTip": "set 末尾 /t/ 连入 aside 的 /ə/，重读 side。",
+      "exampleZh": "每天早上我都会留出二十分钟学英语。"
+    },
+    {
+      "phrase": "go over",
+      "meaning": "复习，仔细检查",
+      "example": "We go over our mistakes together after each practice test.",
+      "tip": "复习笔记可以说 go over my notes，也可用 review my notes。",
+      "kind": "短语动词",
+      "upgrade": {
+        "basic": "look at again",
+        "advanced": "review in detail"
+      },
+      "soundTip": "go 和 over 都以元音相接，中间可听见很轻的 /w/。",
+      "exampleZh": "每次模拟考试后我们都会一起复盘错误。"
+    },
+    {
+      "phrase": "stay on track",
+      "meaning": "按计划推进，不偏离目标",
+      "example": "A short checklist helps me stay on track during revision.",
+      "tip": "重新回到正轨用 get back on track，track 前不加 the。",
+      "kind": "搭配",
+      "upgrade": {
+        "basic": "follow my plan",
+        "advanced": "stay on track"
+      },
+      "soundTip": "stay 和 on 间常有 /j/ 过渡音，重读 track。",
+      "exampleZh": "一张简短的检查表能帮我按计划复习。"
+    },
+    {
+      "phrase": "make progress",
+      "meaning": "取得进步",
+      "example": "You can make progress in listening even with ten minutes of daily practice.",
+      "tip": "progress 在这里不可数。说 make steady progress，不加 a。",
+      "kind": "搭配",
+      "upgrade": {
+        "basic": "get better",
+        "advanced": "make steady progress"
+      },
+      "soundTip": "make 末尾 /k/ 常不完全爆破，名词 progress 重读第一音节。",
+      "exampleZh": "即使每天只练十分钟，你的听力也能取得进步。"
+    },
+    {
+      "phrase": "meet a deadline",
+      "meaning": "赶在截止日期前完成",
+      "example": "I work in the library whenever I have to meet a deadline.",
+      "tip": "错过截止日期用 miss a deadline，延长时限用 extend a deadline。",
+      "kind": "搭配",
+      "upgrade": {
+        "basic": "finish on time",
+        "advanced": "meet a deadline"
+      },
+      "soundTip": "meet a 连成 /miːtə/，美音中 /t/ 有时会轻弹。",
+      "exampleZh": "每当要赶截止日期，我都会去图书馆学习。"
+    },
+    {
+      "phrase": "put off",
+      "meaning": "推迟，拖延",
+      "example": "I tend to put off writing the introduction until I have a clear outline.",
+      "tip": "后接动名词，用 put off doing，不用 put off to do。",
+      "kind": "短语动词",
+      "upgrade": {
+        "basic": "do it later",
+        "advanced": "postpone the task"
+      },
+      "soundTip": "put 末尾 /t/ 与 off 连读，听清 off 的 /f/。",
+      "exampleZh": "我通常要等到有了清晰提纲才肯动笔写引言。"
+    },
+    {
+      "phrase": "break down",
+      "meaning": "把复杂任务分解成小部分",
+      "example": "I break down each chapter into three questions I can answer from memory.",
+      "tip": "分成若干部分用 break something down into parts，代词放中间。",
+      "kind": "短语动词",
+      "upgrade": {
+        "basic": "divide into parts",
+        "advanced": "break down into stages"
+      },
+      "soundTip": "break 的 /k/ 在 down 前可能不完全爆破，down 仍有明显重音。",
+      "exampleZh": "我把每章分解成三个可以凭记忆回答的问题。"
+    },
+    {
+      "phrase": "take notes",
+      "meaning": "记笔记",
+      "example": "I take notes in my own words instead of copying every slide.",
+      "tip": "记某一课的笔记可用 take notes on a lecture。",
+      "kind": "搭配",
+      "upgrade": {
+        "basic": "write things down",
+        "advanced": "take structured notes"
+      },
+      "soundTip": "take 与 notes 之间没有多余元音，留意 notes 结尾的 /ts/。",
+      "exampleZh": "我用自己的话记笔记，不逐张抄写幻灯片。"
+    },
+    {
+      "phrase": "keep up with",
+      "meaning": "跟上进度",
+      "example": "Weekly review sessions help me keep up with the reading for my history class.",
+      "tip": "跟上进度用 keep up with，落后后再赶上用 catch up with。",
+      "kind": "短语动词",
+      "upgrade": {
+        "basic": "not fall behind",
+        "advanced": "keep pace with"
+      },
+      "soundTip": "keep 的 /p/ 连到 up，with 多半较轻。",
+      "exampleZh": "每周的复习能让我跟上历史课的阅读进度。"
+    }
+  ],
+  "listening": [
+    {
+      "level": "L1",
+      "text": "I put away my phone after dinner.",
+      "zh": "晚饭后，我把手机收起来。",
+      "keywords": [
+        "put away",
+        "after dinner"
+      ],
+      "audio": "./data/days/2026-12-24/audio/L1.mp3",
+      "newWords": [],
+      "structure": "简单陈述句"
+    },
+    {
+      "level": "L2",
+      "text": "I set aside ten minutes to go over my notes before bed.",
+      "zh": "我睡前会专门留出十分钟复习笔记。",
+      "keywords": [
+        "set aside",
+        "go over"
+      ],
+      "audio": "./data/days/2026-12-24/audio/L2.mp3",
+      "newWords": [
+        "aside"
+      ],
+      "structure": "两个短语动词与目的状语"
+    },
+    {
+      "level": "L3",
+      "text": "Whenever I lose concentration, I take a short walk and come back with a clear head.",
+      "zh": "每当我无法集中注意力时，我就出去走一小会儿，回来后头脑就清醒了。",
+      "keywords": [
+        "lose concentration",
+        "a short walk",
+        "a clear head"
+      ],
+      "audio": "./data/days/2026-12-24/audio/L3.mp3",
+      "newWords": [
+        "whenever",
+        "concentration"
+      ],
+      "structure": "时间状语从句与并列谓语"
+    },
+    {
+      "level": "L4",
+      "text": "What helps me stay on track is writing down a single question that I want to answer by the end of each study session.",
+      "zh": "每次学习时，我都会写下一个希望在结束前能回答的问题，这能帮我专注于目标。",
+      "keywords": [
+        "stay on track",
+        "writing down",
+        "by the end of"
+      ],
+      "audio": "./data/days/2026-12-24/audio/L4.mp3",
+      "newWords": [
+        "track",
+        "session",
+        "single"
+      ],
+      "structure": "主语从句与定语从句"
+    },
+    {
+      "level": "L5",
+      "text": "Students who frequently switch between lectures and group chats may underestimate how much time it takes to regain their focus, particularly when the material requires sustained attention and careful reasoning.",
+      "zh": "经常在听课和群聊之间切换的学生，可能会低估重新集中注意力所需的时间，尤其是当学习内容需要持续专注和缜密推理时。",
+      "keywords": [
+        "switch between",
+        "underestimate",
+        "regain their focus",
+        "sustained attention"
+      ],
+      "audio": "./data/days/2026-12-24/audio/L5.mp3",
+      "newWords": [
+        "lectures",
+        "underestimate",
+        "regain",
+        "sustained",
+        "reasoning"
+      ],
+      "structure": "定语从句、宾语从句与时间状语从句"
+    }
+  ],
+  "speaking": {
+    "part": 1,
+    "topic": "Where do you find it easiest to concentrate on your studies?",
+    "points": [
+      "说出一个经常学习的地方",
+      "描述有助于专注的环境细节",
+      "补充自己的一个学习习惯"
+    ],
+    "chunks": [
+      "a seat by the window",
+      "out of sight",
+      "get into a routine",
+      "go over my notes"
+    ],
+    "sample": "I usually grab a seat by the window in the library. There's plenty of light, and once my phone is out of sight, it's easy to get into a routine. I go over my notes for ten minutes and then tackle the harder questions."
+  },
+  "writing": {
+    "task": "CET-6 中译英 · 用一两句英文表达「为了让英语学习按计划推进，我每天早上都专门留出二十分钟复习前一天的笔记。」试着用目的状语开头。",
+    "targets": [
+      "stay on track",
+      "set aside",
+      "go over"
+    ],
+    "sample": "To stay on track with my English studies, I set aside twenty minutes every morning to go over my notes from the day before.",
+    "checklist": [
+      "译出学习目的、每天早上、二十分钟和前一天的笔记",
+      "句首的不定式清楚地表达目的",
+      "留出时间用 set aside，复习笔记用 go over",
+      "描述日常习惯用一般现在时，检查 minutes 的复数形式"
+    ]
+  },
+  "category": "education",
+  "extraPool": {
+    "listening": [
+      {
+        "level": "L1",
+        "text": "Strong essays draw on evidence from several sources.",
+        "zh": "优秀的文章会借鉴多个来源的证据。",
+        "keywords": [
+          "draw on"
+        ],
+        "audio": "./data/days/2026-12-24/audio/extra1.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 4.7999999,
+            "text": "Strong essays draw on evidence from several sources."
+          }
+        ]
+      },
+      {
+        "level": "L1",
+        "text": "We work through two practice papers every weekend.",
+        "zh": "我们每个周末都会从头到尾做两套模拟卷。",
+        "keywords": [
+          "work through"
+        ],
+        "audio": "./data/days/2026-12-24/audio/extra2.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 4.4093749,
+            "text": "We work through two practice papers every weekend."
+          }
+        ]
+      },
+      {
+        "level": "L2",
+        "text": "This is a useful technique we can put into practice today.",
+        "zh": "这是一项今天就能用起来的实用技巧。",
+        "keywords": [
+          "put into practice"
+        ],
+        "audio": "./data/days/2026-12-24/audio/extra3.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 4.3555556,
+            "text": "This is a useful technique we can put into practice today."
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "draw on",
+        "meaning": "借鉴，利用",
+        "example": "Strong essays draw on evidence from several sources.",
+        "exampleZh": "优秀的文章会借鉴多个来源的证据。",
+        "upgrade": {
+          "basic": "use evidence from",
+          "advanced": "draw on evidence from"
+        },
+        "tip": "接知识、经验、材料等，不加 from 替换 on。",
+        "soundTip": "draw 与 on 的元音衔接时不要停顿。",
+        "kind": "短语动词"
+      },
+      {
+        "phrase": "work through",
+        "meaning": "逐步完成",
+        "example": "We work through two practice papers every weekend.",
+        "exampleZh": "我们每个周末都会从头到尾做两套模拟卷。",
+        "upgrade": {
+          "basic": "do step by step",
+          "advanced": "work through systematically"
+        },
+        "tip": "强调一步步处理，不等于快速浏览。",
+        "soundTip": "work 的 /k/ 在 through 的 /θ/ 前可能很轻。",
+        "kind": "短语动词"
+      },
+      {
+        "phrase": "put into practice",
+        "meaning": "付诸实践",
+        "example": "This is a useful technique we can put into practice today.",
+        "exampleZh": "这是一项今天就能用起来的实用技巧。",
+        "upgrade": {
+          "basic": "use in real life",
+          "advanced": "put into practice"
+        },
+        "tip": "常用 put an idea into practice。",
+        "soundTip": "put 的 /t/ 连入 into。",
+        "kind": "搭配"
+      },
+      {
+        "phrase": "switch to",
+        "meaning": "改用",
+        "example": "Our team will switch to a simpler app next month.",
+        "exampleZh": "我们团队下个月将改用更简单的应用。",
+        "upgrade": {
+          "basic": "start using",
+          "advanced": "make the transition to"
+        },
+        "tip": "从甲换成乙用 switch from A to B。",
+        "soundTip": "switch 尾音 /tʃ/ 后的 to 一般轻读。",
+        "kind": "短语动词"
+      },
+      {
+        "phrase": "recover from",
+        "meaning": "从…恢复",
+        "example": "I needed a week to recover from the flu.",
+        "exampleZh": "我花了一周才从流感中康复。",
+        "upgrade": {
+          "basic": "get better after",
+          "advanced": "recover from"
+        },
+        "tip": "病后恢复用 recover from an illness。",
+        "soundTip": "recover 重音在第二音节，from 常弱读。",
+        "kind": "短语动词"
+      }
+    ]
+  }
+}

@@ -1,0 +1,3 @@
+1
+00:00:00,100 --> 00:00:07,502
+I find it easier to list my priorities before the morning meeting, when everyone is still deciding which tasks to tackle first.

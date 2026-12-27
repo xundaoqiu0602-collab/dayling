@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.tools/
+.tmp-audio/
+npm-local.tgz
+*.local
+*.zip
+test-results/
+.DS_Store
+.cache/
+__pycache__/
+.env
+.env.*
+*.pyc
+dayling-*.json

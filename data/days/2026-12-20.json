@@ -1,0 +1,585 @@
+{
+  "date": "2026-12-20",
+  "title": "A Park Nearby",
+  "theme": "城市公园",
+  "recommendedLevel": "L1",
+  "vocab": [
+    {
+      "word": "resident",
+      "phonetic": "/ˈrezɪdənt/",
+      "meaning": "n. 居民，住户",
+      "example": "Every resident of our street received a map of the new park.",
+      "collocations": [
+        "local residents",
+        "a permanent resident"
+      ],
+      "source": "CET-6",
+      "family": [
+        "reside",
+        "residence",
+        "residential"
+      ],
+      "contrast": "resident 指居民，residential 表示住宅区的。当地居民可说 local residents。"
+    },
+    {
+      "word": "accessible",
+      "phonetic": "/əkˈsesəbl/",
+      "meaning": "adj. 可到达的，便于使用的",
+      "example": "The wider entrance makes the garden accessible to wheelchair users.",
+      "collocations": [
+        "easily accessible",
+        "accessible to everyone"
+      ],
+      "source": "IELTS",
+      "family": [
+        "access",
+        "accessibility",
+        "inaccessible"
+      ],
+      "contrast": "accessible to 表示可以使用或理解；available 指有空或可取得。"
+    },
+    {
+      "word": "facility",
+      "phonetic": "/fəˈsɪləti/",
+      "meaning": "n. 设施，场所",
+      "example": "The outdoor gym is the most popular facility in our park.",
+      "collocations": [
+        "sports facilities",
+        "a public facility"
+      ],
+      "source": "CET-6",
+      "family": [
+        "facilitate",
+        "facilitation",
+        "facilitator"
+      ],
+      "contrast": "facility 可指一项设施；equipment 指设备总称，不加复数 s。"
+    },
+    {
+      "word": "shade",
+      "phonetic": "/ʃeɪd/",
+      "meaning": "n. 阴凉处，树荫",
+      "example": "We sat in the shade of a tall tree to eat our lunch.",
+      "collocations": [
+        "in the shade",
+        "provide shade"
+      ],
+      "source": "CET-6",
+      "family": [
+        "shady",
+        "shaded",
+        "shading"
+      ],
+      "contrast": "树下的阴凉处是 shade；物体投下的影子是 shadow。"
+    },
+    {
+      "word": "maintain",
+      "phonetic": "/meɪnˈteɪn/",
+      "meaning": "v. 养护，使保持良好状态",
+      "example": "The council pays a local team to maintain the paths.",
+      "collocations": [
+        "maintain public spaces",
+        "maintain high standards"
+      ],
+      "source": "CET-6",
+      "family": [
+        "maintenance",
+        "maintainable",
+        "maintainability"
+      ],
+      "contrast": "maintain 保持已有状态，repair 修复已损坏的东西。"
+    },
+    {
+      "word": "habitat",
+      "phonetic": "/ˈhæbɪtæt/",
+      "meaning": "n. 栖息地，生境",
+      "example": "The reeds along the bank provide a habitat for small birds.",
+      "collocations": [
+        "a natural habitat",
+        "habitat loss"
+      ],
+      "source": "IELTS",
+      "family": [
+        "inhabit",
+        "inhabitant",
+        "habitation"
+      ],
+      "contrast": "habitat 指生物的栖息地，不是习惯 habit。"
+    },
+    {
+      "word": "diversity",
+      "phonetic": "/daɪˈvɜːsəti/",
+      "meaning": "n. 多样性，差异性",
+      "example": "I was surprised by the diversity of plants growing beside the pond.",
+      "collocations": [
+        "species diversity",
+        "a diversity of views"
+      ],
+      "source": "IELTS",
+      "family": [
+        "diverse",
+        "diversify",
+        "diversification"
+      ],
+      "contrast": "diversity 强调多样性；variety 也能指某一具体品种。"
+    },
+    {
+      "word": "urban",
+      "phonetic": "/ˈɜːbən/",
+      "meaning": "adj. 城市的，市区的",
+      "example": "Small gardens can bring colour to an urban street.",
+      "collocations": [
+        "urban planning",
+        "urban development"
+      ],
+      "source": "IELTS",
+      "family": [
+        "urbanisation",
+        "urbanise",
+        "suburban"
+      ],
+      "contrast": "urban 与乡村的 rural 相对；suburban 指城郊的。"
+    },
+    {
+      "word": "restore",
+      "phonetic": "/rɪˈstɔː/",
+      "meaning": "v. 修复，使恢复",
+      "example": "Volunteers helped restore an old fountain near the park gates.",
+      "collocations": [
+        "restore a building",
+        "restore a wetland"
+      ],
+      "source": "CET-6",
+      "family": [
+        "restoration",
+        "restorative",
+        "restorer"
+      ],
+      "contrast": "restore 强调恢复原状，renovate 强调翻新。"
+    },
+    {
+      "word": "leisure",
+      "phonetic": "/ˈleʒə/",
+      "meaning": "n. 闲暇，休闲",
+      "example": "Walking is one of the few leisure activities my whole family enjoys.",
+      "collocations": [
+        "leisure time",
+        "leisure facilities"
+      ],
+      "source": "CET-6",
+      "family": [
+        "leisurely",
+        "leisurewear"
+      ],
+      "contrast": "闲暇时间用 leisure time；日程里的休息时段用 a break。"
+    },
+    {
+      "word": "proximity",
+      "phonetic": "/prɒkˈsɪməti/",
+      "meaning": "n. 邻近，接近",
+      "example": "We chose the flat because of its proximity to the river.",
+      "collocations": [
+        "close proximity to",
+        "geographical proximity"
+      ],
+      "source": "IELTS",
+      "family": [
+        "proximate",
+        "approximately",
+        "approximate"
+      ],
+      "contrast": "proximity to 指空间或时间上的接近；approximate 指数值大致相当。"
+    },
+    {
+      "word": "convert",
+      "phonetic": "/kənˈvɜːt/",
+      "meaning": "v. 改建，改造",
+      "example": "The city plans to convert a disused car park into a garden.",
+      "collocations": [
+        "convert land into a park",
+        "convert a warehouse"
+      ],
+      "source": "IELTS",
+      "family": [
+        "conversion",
+        "converter",
+        "convertible"
+      ],
+      "contrast": "convert A into B 常用于改变用途；translate 用于语言转换。"
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "go for a walk",
+      "meaning": "去散步",
+      "example": "We go for a walk by the river after dinner.",
+      "tip": "表示一次散步用 a walk，散步一小时可说 go for an hour-long walk。",
+      "kind": "搭配",
+      "upgrade": {
+        "basic": "take a short walk",
+        "advanced": "go for a leisurely stroll"
+      },
+      "soundTip": "for a 常连成 /fər ə/，把重音留给 walk。",
+      "exampleZh": "晚饭后我们沿着河边散步。"
+    },
+    {
+      "phrase": "wind down",
+      "meaning": "放松下来",
+      "example": "A few minutes on a park bench help me wind down after work.",
+      "tip": "表示放松时可单独使用。这里的 wind 读作 /waɪnd/。",
+      "kind": "短语动词",
+      "upgrade": {
+        "basic": "relax",
+        "advanced": "unwind after work"
+      },
+      "soundTip": "wind 在这里读 /waɪnd/，与 down 相邻的两个 /d/ 常只释放一次。",
+      "exampleZh": "下班后在公园长椅上坐几分钟能让我放松下来。"
+    },
+    {
+      "phrase": "get some fresh air",
+      "meaning": "出去透透气",
+      "example": "I open the back gate and step into the garden to get some fresh air.",
+      "tip": "air 表示空气时不可数，也可以说 get a bit of fresh air。",
+      "kind": "搭配",
+      "upgrade": {
+        "basic": "go outside for a while",
+        "advanced": "get some fresh air"
+      },
+      "soundTip": "some 非重读时常读 /səm/，fresh 尾音 /ʃ/ 直接连入 air。",
+      "exampleZh": "我打开后门，走进花园透透气。"
+    },
+    {
+      "phrase": "within walking distance",
+      "meaning": "在步行可达的范围内",
+      "example": "We are lucky to have a playground within walking distance of our flat.",
+      "tip": "接参照地点时用 of，例如 within walking distance of the station。",
+      "kind": "搭配",
+      "upgrade": {
+        "basic": "close enough to walk to",
+        "advanced": "within walking distance"
+      },
+      "soundTip": "within 重音在第二音节，walking 的 l 不发音。",
+      "exampleZh": "我们很幸运，从公寓步行就能到一处游乐场。"
+    },
+    {
+      "phrase": "turn into",
+      "meaning": "变成，转变为",
+      "example": "An empty square can turn into a lively meeting place on a sunny day.",
+      "tip": "主语发生变化用 A turns into B，主动改造用 turn A into B。",
+      "kind": "短语动词",
+      "upgrade": {
+        "basic": "become",
+        "advanced": "develop into"
+      },
+      "soundTip": "turn 的 /n/ 接上 into 的元音，听起来像一个词。",
+      "exampleZh": "天气晴朗时，一处空广场就能变成热闹的聚会场所。"
+    },
+    {
+      "phrase": "clear up",
+      "meaning": "清理，收拾干净",
+      "example": "Our neighbours meet on Sundays to clear up litter around the lake.",
+      "tip": "表示清理时可接名词，代词放中间，如 clear it up。",
+      "kind": "短语动词",
+      "upgrade": {
+        "basic": "clean up the litter",
+        "advanced": "remove the litter"
+      },
+      "soundTip": "英音中 clear 的 r 在 up 前常连读，注意 /rʌp/。",
+      "exampleZh": "邻居们每周日集合，清理湖边的垃圾。"
+    },
+    {
+      "phrase": "make room for",
+      "meaning": "给……腾出空间",
+      "example": "The planners moved a fence to make room for a wider footpath.",
+      "tip": "room 表示空间时不可数，不说 make a room for。",
+      "kind": "搭配",
+      "upgrade": {
+        "basic": "leave space for",
+        "advanced": "make room for"
+      },
+      "soundTip": "room 重读，for 在辅音前可弱读成 /fə/ 或 /fər/。",
+      "exampleZh": "规划人员挪动了围栏，为更宽的人行道腾出空间。"
+    },
+    {
+      "phrase": "improve air quality",
+      "meaning": "改善空气质量",
+      "example": "The council wants to improve air quality near the park by limiting through traffic.",
+      "tip": "quality 前用 air 作定语，具体地点常接 in 或 near。",
+      "kind": "搭配",
+      "upgrade": {
+        "basic": "make the air cleaner",
+        "advanced": "improve air quality"
+      },
+      "soundTip": "improve 末尾的 /v/ 向后连到 air，quality 的重音在首音节。",
+      "exampleZh": "市政会希望通过限制过境车辆来改善公园附近的空气质量。"
+    }
+  ],
+  "listening": [
+    {
+      "level": "L1",
+      "text": "Let's go for a walk today.",
+      "zh": "我们今天去散步吧。",
+      "keywords": [
+        "go for a walk",
+        "today"
+      ],
+      "audio": "./data/days/2026-12-20/audio/L1.mp3",
+      "newWords": [],
+      "structure": "祈使句",
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 2.9562499,
+          "text": "Let's go for a walk today."
+        }
+      ]
+    },
+    {
+      "level": "L2",
+      "text": "I often sit by the pond to wind down after work.",
+      "zh": "下班后，我常坐在池塘边放松。",
+      "keywords": [
+        "by the pond",
+        "wind down"
+      ],
+      "audio": "./data/days/2026-12-20/audio/L2.mp3",
+      "newWords": [
+        "pond"
+      ],
+      "structure": "不定式作目的状语",
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 4.0222223,
+          "text": "I often sit by the pond to wind down after work."
+        }
+      ]
+    },
+    {
+      "level": "L3",
+      "text": "Since the park is within walking distance, I can get some fresh air during my lunch break.",
+      "zh": "公园走路就能到，所以我午休时能出去透透气。",
+      "keywords": [
+        "within walking distance",
+        "get some fresh air",
+        "lunch break"
+      ],
+      "audio": "./data/days/2026-12-20/audio/L3.mp3",
+      "newWords": [
+        "distance",
+        "fresh"
+      ],
+      "structure": "原因状语从句与情态动词",
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 5.65,
+          "text": "Since the park is within walking distance, I can get some fresh air during my lunch break."
+        }
+      ]
+    },
+    {
+      "level": "L4",
+      "text": "The council agreed to move the fence to make room for a path that would be accessible to people using wheelchairs.",
+      "zh": "市政委员会同意移动围栏，腾出地方修一条方便轮椅使用者通行的小路。",
+      "keywords": [
+        "move the fence",
+        "make room for",
+        "accessible to"
+      ],
+      "audio": "./data/days/2026-12-20/audio/L4.mp3",
+      "newWords": [
+        "council",
+        "fence",
+        "accessible"
+      ],
+      "structure": "目的状语、定语从句与现在分词短语",
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 6.0857145,
+          "text": "The council agreed to move the fence to make room for a path that would be accessible to people using wheelchairs."
+        }
+      ]
+    },
+    {
+      "level": "L5",
+      "text": "Although the proposal to restore the wetland has attracted considerable support, some residents are concerned that the new paths may disturb birds that nest close to the water.",
+      "zh": "虽然恢复湿地的提案得到了广泛支持，一些居民仍担心新建的小路会惊扰在水边筑巢的鸟类。",
+      "keywords": [
+        "restore the wetland",
+        "considerable support",
+        "disturb birds",
+        "close to the water"
+      ],
+      "audio": "./data/days/2026-12-20/audio/L5.mp3",
+      "newWords": [
+        "proposal",
+        "restore",
+        "wetland",
+        "considerable",
+        "residents",
+        "disturb"
+      ],
+      "structure": "让步状语从句、宾语从句与定语从句",
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 8.9249998,
+          "text": "Although the proposal to restore the wetland has attracted considerable support, some residents are concerned that the new paths may disturb birds that nest close to the water."
+        }
+      ]
+    }
+  ],
+  "speaking": {
+    "part": 1,
+    "topic": "How often do you visit a park near your home?",
+    "points": [
+      "说明去公园的频率",
+      "用距离或交通解释原因",
+      "补充一个你常做的小活动"
+    ],
+    "chunks": [
+      "within walking distance",
+      "a couple of times a week",
+      "go for a walk",
+      "wind down"
+    ],
+    "sample": "There's a small park within walking distance of my flat, so I go there a couple of times a week. I usually go for a walk around the pond after dinner. Watching the ducks for a few minutes is a lovely way to wind down."
+  },
+  "writing": {
+    "task": "IELTS Task 2 微段落 · 用 60–120 词解释为什么在居民区附近建设小公园可能比在远郊建设大型公园更实用。用一类人群的日常生活举例。",
+    "targets": [
+      "within walking distance",
+      "go for a walk",
+      "get some fresh air"
+    ],
+    "sample": "Small parks within walking distance of people's homes can fit into daily routines more easily than large parks on the outskirts of a city. For example, parents with young children can go for a walk before dinner without having to drive or wait for a bus. A nearby park therefore gives families a chance to get some fresh air even when they have only half an hour to spare.",
+    "checklist": [
+      "比较两种选址并提出明确理由",
+      "用家庭场景支持观点，再用结果句收束",
+      "三个目标词块都已使用，注意 distance 后的 of",
+      "检查比较级、情态动词后的原形及时间状语从句"
+    ]
+  },
+  "category": "environment",
+  "extraPool": {
+    "listening": [
+      {
+        "level": "L2",
+        "text": "Our school can make use of rainwater in the garden.",
+        "zh": "我们学校可以利用雨水浇花园。",
+        "keywords": [
+          "make use of"
+        ],
+        "audio": "./data/days/2026-12-20/audio/extra1.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 3.7027778,
+            "text": "Our school can make use of rainwater in the garden."
+          }
+        ]
+      },
+      {
+        "level": "L1",
+        "text": "Local leaders must take action on air pollution.",
+        "zh": "当地领导者必须采取行动治理空气污染。",
+        "keywords": [
+          "take action on"
+        ],
+        "audio": "./data/days/2026-12-20/audio/extra2.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 4.3624999,
+            "text": "Local leaders must take action on air pollution."
+          }
+        ]
+      },
+      {
+        "level": "L2",
+        "text": "Residents can dispose of old batteries at the library.",
+        "zh": "居民可以把废旧电池送到图书馆回收处理。",
+        "keywords": [
+          "dispose of"
+        ],
+        "audio": "./data/days/2026-12-20/audio/extra3.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 4.0916667,
+            "text": "Residents can dispose of old batteries at the library."
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "make use of",
+        "meaning": "利用",
+        "example": "Our school can make use of rainwater in the garden.",
+        "exampleZh": "我们学校可以利用雨水浇花园。",
+        "upgrade": {
+          "basic": "use",
+          "advanced": "make effective use of"
+        },
+        "tip": "use 是名词，不要写成 make used of。",
+        "soundTip": "名词 use 读 /juːs/，/s/ 接 of。",
+        "kind": "搭配"
+      },
+      {
+        "phrase": "take action on",
+        "meaning": "就…采取行动",
+        "example": "Local leaders must take action on air pollution.",
+        "exampleZh": "当地领导者必须采取行动治理空气污染。",
+        "upgrade": {
+          "basic": "do something about",
+          "advanced": "take decisive action on"
+        },
+        "tip": "action 在此一般不可数。",
+        "soundTip": "take 的 /k/ 连到 action。",
+        "kind": "搭配"
+      },
+      {
+        "phrase": "dispose of",
+        "meaning": "处理掉",
+        "example": "Residents can dispose of old batteries at the library.",
+        "exampleZh": "居民可以把废旧电池送到图书馆回收处理。",
+        "upgrade": {
+          "basic": "throw away",
+          "advanced": "dispose of safely"
+        },
+        "tip": "接宾语时不能省略 of。",
+        "soundTip": "dispose 重读第二音节，/z/ 与 of 连读。",
+        "kind": "短语动词"
+      },
+      {
+        "phrase": "cut emissions",
+        "meaning": "减少排放",
+        "example": "Electric buses can help cities cut emissions.",
+        "exampleZh": "电动公交车能帮助城市减少排放。",
+        "upgrade": {
+          "basic": "cause less pollution",
+          "advanced": "reduce emissions"
+        },
+        "tip": "讨论排放量常用复数 emissions。",
+        "soundTip": "cut 的 /t/ 连到 emissions 的 /ɪ/。",
+        "kind": "搭配"
+      },
+      {
+        "phrase": "phase out",
+        "meaning": "逐步淘汰",
+        "example": "The shop will phase out plastic bags over six months.",
+        "exampleZh": "这家商店将在半年内逐步淘汰塑料袋。",
+        "upgrade": {
+          "basic": "stop using gradually",
+          "advanced": "phase out"
+        },
+        "tip": "不是立即禁止，常与 over several years 搭配。",
+        "soundTip": "phase 尾音是 /z/，与 out 连在一起。",
+        "kind": "短语动词"
+      }
+    ]
+  }
+}

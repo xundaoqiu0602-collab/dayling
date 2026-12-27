@@ -1,0 +1,399 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Dayling · 每日课程",
+  "definitions": {
+    "text": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "level": {
+      "type": "string",
+      "enum": [
+        "L1",
+        "L2",
+        "L3",
+        "L4",
+        "L5"
+      ]
+    },
+    "phrase": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "phrase",
+        "meaning",
+        "example",
+        "tip",
+        "kind"
+      ],
+      "properties": {
+        "phrase": {
+          "$ref": "#/definitions/text"
+        },
+        "meaning": {
+          "$ref": "#/definitions/text"
+        },
+        "example": {
+          "$ref": "#/definitions/text"
+        },
+        "tip": {
+          "$ref": "#/definitions/text"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "搭配",
+            "短语动词"
+          ]
+        },
+        "upgrade": {
+          "type": "object",
+          "properties": {
+            "basic": {
+              "$ref": "#/definitions/text"
+            },
+            "advanced": {
+              "$ref": "#/definitions/text"
+            }
+          },
+          "required": [
+            "basic",
+            "advanced"
+          ],
+          "additionalProperties": false
+        },
+        "soundTip": {
+          "$ref": "#/definitions/text"
+        },
+        "exampleZh": {
+          "$ref": "#/definitions/text"
+        }
+      }
+    },
+    "sentence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "level",
+        "text",
+        "zh",
+        "keywords",
+        "audio"
+      ],
+      "properties": {
+        "level": {
+          "$ref": "#/definitions/level"
+        },
+        "text": {
+          "$ref": "#/definitions/text"
+        },
+        "zh": {
+          "$ref": "#/definitions/text"
+        },
+        "keywords": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/text"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "audio": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "pattern": "^(?:https://audio\\.tatoeba\\.org/sentences/\\w+/\\d+\\.mp3|(?:\\./)?data/days/\\d{4}-\\d{2}-\\d{2}/audio/[\\w.-]+)$"
+            }
+          ]
+        },
+        "subtitles": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "start",
+              "end",
+              "text"
+            ],
+            "properties": {
+              "start": {
+                "type": "number",
+                "minimum": 0
+              },
+              "end": {
+                "type": "number",
+                "minimum": 0
+              },
+              "text": {
+                "$ref": "#/definitions/text"
+              }
+            }
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "newWords": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/text"
+          },
+          "uniqueItems": true
+        },
+        "structure": {
+          "$ref": "#/definitions/text"
+        }
+      }
+    }
+  },
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "date",
+    "title",
+    "theme",
+    "recommendedLevel",
+    "vocab",
+    "phrases",
+    "listening",
+    "speaking",
+    "writing"
+  ],
+  "properties": {
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "title": {
+      "$ref": "#/definitions/text"
+    },
+    "theme": {
+      "$ref": "#/definitions/text"
+    },
+    "recommendedLevel": {
+      "$ref": "#/definitions/level"
+    },
+    "vocab": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "word",
+          "phonetic",
+          "meaning",
+          "example",
+          "collocations",
+          "source"
+        ],
+        "properties": {
+          "word": {
+            "$ref": "#/definitions/text"
+          },
+          "phonetic": {
+            "$ref": "#/definitions/text"
+          },
+          "meaning": {
+            "$ref": "#/definitions/text"
+          },
+          "example": {
+            "$ref": "#/definitions/text"
+          },
+          "collocations": {
+            "type": "array",
+            "items": {
+              "$ref": "#/definitions/text"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "source": {
+            "type": "string",
+            "enum": [
+              "CET-6",
+              "IELTS"
+            ]
+          },
+          "family": {
+            "type": "array",
+            "items": {
+              "$ref": "#/definitions/text"
+            },
+            "minItems": 1,
+            "maxItems": 3,
+            "uniqueItems": true
+          },
+          "contrast": {
+            "$ref": "#/definitions/text"
+          }
+        }
+      },
+      "minItems": 1,
+      "maxItems": 15,
+      "uniqueItems": true
+    },
+    "phrases": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/phrase"
+      },
+      "minItems": 1,
+      "maxItems": 10,
+      "uniqueItems": true
+    },
+    "listening": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/sentence"
+      },
+      "minItems": 5,
+      "uniqueItems": true,
+      "maxItems": 10
+    },
+    "speaking": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "part",
+        "topic",
+        "points",
+        "chunks",
+        "sample"
+      ],
+      "properties": {
+        "part": {
+          "type": "integer",
+          "enum": [
+            1,
+            2
+          ]
+        },
+        "topic": {
+          "$ref": "#/definitions/text"
+        },
+        "points": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/text"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "chunks": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/text"
+          },
+          "minItems": 3,
+          "maxItems": 5,
+          "uniqueItems": true
+        },
+        "sample": {
+          "$ref": "#/definitions/text"
+        }
+      }
+    },
+    "writing": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "task",
+        "targets",
+        "sample",
+        "checklist"
+      ],
+      "properties": {
+        "task": {
+          "$ref": "#/definitions/text"
+        },
+        "targets": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/text"
+          },
+          "minItems": 3,
+          "maxItems": 3,
+          "uniqueItems": true
+        },
+        "sample": {
+          "$ref": "#/definitions/text"
+        },
+        "checklist": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/text"
+          },
+          "minItems": 4,
+          "uniqueItems": true
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "url",
+          "license",
+          "author"
+        ],
+        "properties": {
+          "name": {
+            "$ref": "#/definitions/text"
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https://[^\\s]+$"
+          },
+          "license": {
+            "$ref": "#/definitions/text"
+          },
+          "author": {
+            "$ref": "#/definitions/text"
+          }
+        }
+      }
+    },
+    "sceneId": {
+      "$ref": "#/definitions/text"
+    },
+    "category": {
+      "$ref": "#/definitions/text"
+    },
+    "extraPool": {
+      "type": "object",
+      "required": [
+        "listening",
+        "phrases"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "listening": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/sentence"
+          },
+          "minItems": 3,
+          "uniqueItems": true,
+          "maxItems": 5
+        },
+        "phrases": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/phrase"
+          },
+          "minItems": 5,
+          "maxItems": 5,
+          "uniqueItems": true
+        }
+      }
+    }
+  }
+}

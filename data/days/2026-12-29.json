@@ -1,0 +1,588 @@
+{
+  "theme": "睡前屏幕管理",
+  "title": "A Screen-Free Bedtime",
+  "recommendedLevel": "L1",
+  "phrases": [
+    {
+      "phrase": "silence my phone",
+      "meaning": "把手机调成静音",
+      "tip": "silence 可直接作及物动词",
+      "soundTip": "非重读的 my 可弱读为 /mə/。慢放时先听清它，再连读整组。",
+      "example": "I silence my phone before bed.",
+      "exampleZh": "我睡前会把手机调成静音。",
+      "upgrade": {
+        "basic": "turn the sound off",
+        "advanced": "silence my phone"
+      },
+      "kind": "搭配"
+    },
+    {
+      "phrase": "put away electronic devices",
+      "meaning": "收起电子设备",
+      "tip": "用代词时说 put them away",
+      "soundTip": "试把 put 的尾辅音接到 away 的起始元音上，听辨 put‿away 的边界。",
+      "example": "At nine, we put away electronic devices and make tea.",
+      "exampleZh": "九点钟我们收起电子设备，开始泡茶。",
+      "upgrade": {
+        "basic": "stop using my gadgets",
+        "advanced": "put away electronic devices"
+      },
+      "kind": "短语动词"
+    },
+    {
+      "phrase": "establish a bedtime routine",
+      "meaning": "建立睡前固定习惯",
+      "tip": "bedtime 作定语时写成一个词",
+      "soundTip": "非重读的 a 可弱读为 /ə/。慢放时先听清它，再连读整组。",
+      "example": "Reading a few pages each night helped me establish a bedtime routine during the holidays.",
+      "exampleZh": "假期里，每晚读几页书帮助我建立了睡前固定习惯。",
+      "upgrade": {
+        "basic": "form a habit before bed",
+        "advanced": "establish a bedtime routine"
+      },
+      "kind": "搭配"
+    },
+    {
+      "phrase": "cope with",
+      "meaning": "应对",
+      "example": "Short breaks help me cope with exam stress.",
+      "exampleZh": "短暂休息能帮助我应对考试压力。",
+      "upgrade": {
+        "basic": "deal with",
+        "advanced": "manage stress effectively"
+      },
+      "tip": "必须保留 with，不能说 cope stress。",
+      "soundTip": "cope 的 /p/ 在 with 前常不完全爆破。",
+      "kind": "短语动词"
+    },
+    {
+      "phrase": "seek help",
+      "meaning": "寻求帮助",
+      "example": "Students can seek help from a campus adviser.",
+      "exampleZh": "学生可以向学校辅导员寻求帮助。",
+      "upgrade": {
+        "basic": "ask someone for help",
+        "advanced": "seek professional support"
+      },
+      "tip": "seek 后直接接 help，不用 seek for help。",
+      "soundTip": "seek 末尾的 /k/ 较短，help 的 /h/ 仍可辨。",
+      "kind": "搭配"
+    },
+    {
+      "phrase": "wear off",
+      "meaning": "逐渐消退",
+      "example": "The excitement began to wear off after a few days.",
+      "exampleZh": "过了几天，兴奋感开始逐渐消退。",
+      "upgrade": {
+        "basic": "go away slowly",
+        "advanced": "gradually fade"
+      },
+      "tip": "常用情绪或效果作主语，不接直接宾语。",
+      "soundTip": "wear 遇到 off 的元音，英音常出现 /r/ 连音。",
+      "kind": "短语动词"
+    },
+    {
+      "phrase": "open up to",
+      "meaning": "向…敞开心扉",
+      "example": "It took me months to open up to my classmates.",
+      "exampleZh": "我花了几个月才向同学们敞开心扉。",
+      "upgrade": {
+        "basic": "talk honestly to",
+        "advanced": "confide in"
+      },
+      "tip": "表示对某人倾诉，to 后接人。",
+      "soundTip": "open 的 /n/ 连到 up，to 轻读。",
+      "kind": "短语动词"
+    },
+    {
+      "phrase": "take a break",
+      "meaning": "休息一下",
+      "example": "We usually take a break after an hour of reading.",
+      "exampleZh": "我们通常读一小时书就休息一下。",
+      "upgrade": {
+        "basic": "rest",
+        "advanced": "take a short break"
+      },
+      "tip": "break 是一段休息时间，要加 a。",
+      "soundTip": "take a 连成 /teɪkə/。",
+      "kind": "搭配"
+    }
+  ],
+  "listening": [
+    {
+      "level": "L1",
+      "text": "I silence my phone before bed.",
+      "zh": "我睡前会把手机调成静音。",
+      "keywords": [
+        "silence my phone"
+      ],
+      "audio": "./data/days/2026-12-29/audio/L1.mp3",
+      "structure": "一般现在时和时间状语",
+      "newWords": [],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 3.4249999,
+          "text": "I silence my phone before bed."
+        }
+      ]
+    },
+    {
+      "level": "L2",
+      "text": "At nine, we put away electronic devices and make tea.",
+      "zh": "九点钟我们收起电子设备，开始泡茶。",
+      "keywords": [
+        "put away electronic devices"
+      ],
+      "audio": "./data/days/2026-12-29/audio/L2.mp3",
+      "structure": "并列谓语",
+      "newWords": [
+        "electronic"
+      ],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 4.8416667,
+          "text": "At nine, we put away electronic devices and make tea."
+        }
+      ]
+    },
+    {
+      "level": "L3",
+      "text": "Reading a few pages each night helped me establish a bedtime routine during the holidays.",
+      "zh": "假期里，每晚读几页书帮助我建立了睡前固定习惯。",
+      "keywords": [
+        "establish a bedtime routine"
+      ],
+      "audio": "./data/days/2026-12-29/audio/L3.mp3",
+      "structure": "动名词主语",
+      "newWords": [
+        "establish",
+        "holidays"
+      ],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 5.65,
+          "text": "Reading a few pages each night helped me establish a bedtime routine during the holidays."
+        }
+      ]
+    },
+    {
+      "level": "L4",
+      "text": "Even after I silence my phone, the light from the screen sometimes catches my eye and tempts me to check my messages.",
+      "zh": "即使把手机调成静音，屏幕的亮光有时仍会吸引我的目光，让我忍不住查看消息。",
+      "keywords": [
+        "silence my phone"
+      ],
+      "audio": "./data/days/2026-12-29/audio/L4.mp3",
+      "structure": "让步状语与并列动作",
+      "newWords": [
+        "sometimes",
+        "messages",
+        "silence"
+      ],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 6.7880955,
+          "text": "Even after I silence my phone, the light from the screen sometimes catches my eye and tempts me to check my messages."
+        }
+      ]
+    },
+    {
+      "level": "L5",
+      "text": "The hardest part of trying to establish a bedtime routine was finding something I enjoyed enough to replace the habit of scrolling through videos while lying in bed.",
+      "zh": "尝试建立睡前固定习惯最难的部分，是找到一件我足够喜欢的事，替代躺在床上刷视频的习惯。",
+      "keywords": [
+        "establish a bedtime routine"
+      ],
+      "audio": "./data/days/2026-12-29/audio/L5.mp3",
+      "structure": "动名词表语、定语从句和时间状语",
+      "newWords": [
+        "establish",
+        "something",
+        "scrolling",
+        "hardest"
+      ],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 8.1636361,
+          "text": "The hardest part of trying to establish a bedtime routine was finding something I enjoyed enough to replace the habit of scrolling through videos while lying in bed."
+        }
+      ]
+    }
+  ],
+  "speaking": {
+    "part": 2,
+    "topic": "Describe a small change you made to your evening routine.",
+    "points": [
+      "说清减少睡前屏幕时间的背景",
+      "解释为什么要把手机调成静音并收起电子设备",
+      "举例说明怎样建立睡前固定习惯"
+    ],
+    "chunks": [
+      "silence my phone",
+      "put away electronic devices",
+      "establish a bedtime routine"
+    ],
+    "sample": "I used to watch videos in bed until well after midnight. Last autumn I decided to establish a bedtime routine that I could actually stick to. At ten I silence my phone and put away electronic devices in a drawer across the room. Then I read a detective novel for a while. It felt strange for the first few nights, but these days I look forward to finding out what happens in the next chapter."
+  },
+  "writing": {
+    "task": "IELTS Task 2 微段落 · 用 60–120 词说明大学生怎样减少睡前刷屏。以自己的计划为例，说明为什么替代活动很重要。",
+    "targets": [
+      "silence my phone",
+      "put away electronic devices",
+      "establish a bedtime routine"
+    ],
+    "sample": "One practical way to reduce evening screen time is to replace scrolling with an enjoyable activity. To establish a bedtime routine, I would set aside a few minutes for reading each night. Before opening a book, I would silence my phone and put away electronic devices. Having something else to look forward to would make it easier to resist the temptation to check messages.",
+    "checklist": [
+      "完整回应任务并交代具体情境",
+      "用连接词交代步骤、对比或原因",
+      "三个目标词块都自然融入句子",
+      "核对主谓一致、时态与单复数"
+    ]
+  },
+  "date": "2026-12-29",
+  "sceneId": "health01",
+  "category": "health",
+  "vocab": [
+    {
+      "word": "electronic",
+      "phonetic": "/ɪˌlekˈtrɒnɪk/",
+      "meaning": "adj. 电子的；电子设备的；电子形式的；数字化的",
+      "example": "I leave my electronic devices outside the bedroom at night.",
+      "collocations": [
+        "electronic devices",
+        "electronic records",
+        "electronic payment"
+      ],
+      "source": "CET-6",
+      "family": [
+        "electron",
+        "electronics",
+        "electronically"
+      ],
+      "contrast": "electronic devices 通常指手机等电子设备，electric 侧重由电力驱动，如 electric fan。"
+    },
+    {
+      "word": "establish",
+      "phonetic": "/ɪˈstæblɪʃ/",
+      "meaning": "v. 建立；创立；确立；使获认可；查明；证实",
+      "example": "It took me a month to establish a regular bedtime routine.",
+      "collocations": [
+        "establish a routine",
+        "establish a business",
+        "establish a reputation"
+      ],
+      "source": "CET-6",
+      "family": [
+        "establishment",
+        "established"
+      ],
+      "contrast": "近义对照 establish / found。establish是及物动词，后接机构、制度或事实等。"
+    },
+    {
+      "word": "fatigue",
+      "phonetic": "/fəˈtiːɡ/",
+      "meaning": "n. 疲劳；疲乏；材料疲劳",
+      "example": "After a week of late nights, I began to notice signs of fatigue.",
+      "collocations": [
+        "mental fatigue",
+        "chronic fatigue",
+        "muscle fatigue"
+      ],
+      "source": "CET-6",
+      "family": [
+        "fatigued",
+        "fatiguing"
+      ],
+      "contrast": "近义对照 fatigue / exhaustion。通常为不可数名词，比tiredness更正式。"
+    },
+    {
+      "word": "stress",
+      "phonetic": "/stres/",
+      "meaning": "n. 精神压力；紧张；重音 / v. 强调",
+      "example": "Writing down tomorrow's tasks helps me manage stress before bed.",
+      "collocations": [
+        "manage stress",
+        "under stress",
+        "reduce stress"
+      ],
+      "source": "CET-6",
+      "family": [
+        "stressful",
+        "stressed"
+      ],
+      "contrast": "近义对照 stress / strain。人感到压力用stressed；事情令人紧张用stressful。"
+    },
+    {
+      "word": "concentrate",
+      "phonetic": "/ˈkɒnsntreɪt/",
+      "meaning": "v. 集中注意力；集中；聚集 / n. 浓缩物；浓缩液",
+      "example": "After a restless night, I found it hard to concentrate on my reading.",
+      "collocations": [
+        "concentrate on a task",
+        "concentrate resources on",
+        "fruit juice concentrate"
+      ],
+      "source": "CET-6",
+      "family": [
+        "concentration",
+        "concentrated"
+      ],
+      "contrast": "近义对照 concentrate / focus。concentrate on后接名词或动名词，表示专注于。"
+    },
+    {
+      "word": "focus",
+      "phonetic": "/ˈfəʊkəs/",
+      "meaning": "v. 集中注意力；聚焦 / n. 重点；关注中心；清晰度；焦点",
+      "example": "My main focus this week is to stop scrolling in bed.",
+      "collocations": [
+        "the main focus",
+        "focus on",
+        "in focus"
+      ],
+      "source": "CET-6",
+      "family": [
+        "focused",
+        "unfocused",
+        "refocus"
+      ],
+      "contrast": "近义对照 focus / concentrate。focus on后接名词或动名词；不要说focus in。"
+    },
+    {
+      "word": "silence",
+      "phonetic": "/ˈsaɪləns/",
+      "meaning": "n. 寂静；沉默 / v. 使安静；压制言论",
+      "example": "I silence my phone an hour before bed.",
+      "collocations": [
+        "silence notifications",
+        "in silence",
+        "break the silence"
+      ],
+      "source": "IELTS",
+      "family": [
+        "silent",
+        "silently"
+      ],
+      "contrast": "silence 作动词可指给设备静音。表示“默默地”可用 in silence。"
+    },
+    {
+      "word": "restless",
+      "phonetic": "/ˈrestləs/",
+      "meaning": "adj. 坐立不安的；难以休息的；不满足现状的",
+      "example": "I had a restless night after checking work emails in bed.",
+      "collocations": [
+        "a restless night",
+        "restless sleep",
+        "feel restless"
+      ],
+      "source": "IELTS",
+      "family": [
+        "rest",
+        "restlessness",
+        "restlessly"
+      ],
+      "contrast": "反义对照 restless ↔ calm。restless指难以安静；restful指令人放松的。"
+    },
+    {
+      "word": "relaxation",
+      "phonetic": "/ˌriːlækˈseɪʃən/",
+      "meaning": "n. 放松；休息；肌肉松弛；规定的放宽",
+      "example": "I switched from evening games to reading for relaxation.",
+      "collocations": [
+        "read for relaxation",
+        "relaxation techniques",
+        "muscle relaxation"
+      ],
+      "source": "IELTS",
+      "family": [
+        "relax",
+        "relaxed",
+        "relaxing"
+      ],
+      "contrast": "搭配拓展 relaxation → relaxation techniques。表示放松、休息时通常不可数：for relaxation。"
+    },
+    {
+      "word": "exhausted",
+      "phonetic": "/ɪɡˈzɔːstɪd/",
+      "meaning": "adj. 筋疲力尽的；耗尽的；枯竭的",
+      "example": "I stayed up watching short videos and felt exhausted the next morning.",
+      "collocations": [
+        "feel exhausted",
+        "physically exhausted",
+        "mentally exhausted"
+      ],
+      "source": "IELTS",
+      "family": [
+        "exhaust",
+        "exhaustion",
+        "exhausting"
+      ],
+      "contrast": "反义对照 exhausted ↔ energetic。人感到累用exhausted；事情令人累用exhausting。"
+    },
+    {
+      "word": "gentle",
+      "phonetic": "/ˈdʒentəl/",
+      "meaning": "adj. 温柔的；温和的；轻柔的；不强烈的；坡度平缓的",
+      "example": "I prefer gentle music to a bright screen at bedtime.",
+      "collocations": [
+        "gentle music",
+        "a gentle breeze",
+        "gentle exercise"
+      ],
+      "source": "IELTS",
+      "family": [
+        "gently",
+        "gentleness"
+      ],
+      "contrast": "反义对照 gentle ↔ rough。对人温柔用be gentle with sb。"
+    },
+    {
+      "word": "disturb",
+      "phonetic": "/dɪˈstɜːb/",
+      "meaning": "v. 打扰；妨碍；使不安；弄乱；扰动",
+      "example": "Even a short alert can disturb my sleep.",
+      "collocations": [
+        "disturb someone's sleep",
+        "disturb the peace"
+      ],
+      "source": "IELTS",
+      "family": [
+        "disturbance",
+        "disturbing",
+        "disturbed"
+      ],
+      "contrast": "近义对照 disturb / interrupt。disturb强调打扰或使不安；interrupt强调中断。"
+    }
+  ],
+  "extraPool": {
+    "listening": [
+      {
+        "level": "L2",
+        "text": "The campaign aims to raise awareness of online fraud.",
+        "zh": "这场活动旨在提高人们对网络诈骗的认识。",
+        "keywords": [
+          "raise awareness of"
+        ],
+        "audio": "./data/days/2026-12-29/audio/extra1.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 4.0916667,
+            "text": "The campaign aims to raise awareness of online fraud."
+          }
+        ]
+      },
+      {
+        "level": "L2",
+        "text": "Residents decided to stand up for their right to use the park.",
+        "zh": "居民们决定维护自己使用公园的权利。",
+        "keywords": [
+          "stand up for"
+        ],
+        "audio": "./data/days/2026-12-29/audio/extra2.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 4.6333334,
+            "text": "Residents decided to stand up for their right to use the park."
+          }
+        ]
+      },
+      {
+        "level": "L2",
+        "text": "The new express service could reduce travel time by a third.",
+        "zh": "新的快线有望将出行时间缩短三分之一。",
+        "keywords": [
+          "reduce travel time"
+        ],
+        "audio": "./data/days/2026-12-29/audio/extra3.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 4.3972223,
+            "text": "The new express service could reduce travel time by a third."
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "raise awareness of",
+        "meaning": "提高对……的认识",
+        "example": "The campaign aims to raise awareness of online fraud.",
+        "exampleZh": "这场活动旨在提高人们对网络诈骗的认识。",
+        "upgrade": {
+          "basic": "help people notice online fraud",
+          "advanced": "raise public awareness of online fraud"
+        },
+        "tip": "awareness 表示意识时通常不可数，一般无需冠词 a 或 an。",
+        "soundTip": "raise 末尾的 /z/ 连到 awareness 开头的 /ə/，of 常弱读。",
+        "kind": "搭配"
+      },
+      {
+        "phrase": "stand up for",
+        "meaning": "维护；为……挺身而出",
+        "example": "Residents decided to stand up for their right to use the park.",
+        "exampleZh": "居民们决定维护自己使用公园的权利。",
+        "upgrade": {
+          "basic": "defend our rights",
+          "advanced": "stand up for our rights"
+        },
+        "tip": "stand up for 是维护，stand for 可表示代表，注意 up。",
+        "soundTip": "stand 的 /d/ 和 up 连读，for 在 their 前常弱读。",
+        "kind": "短语动词"
+      },
+      {
+        "phrase": "reduce travel time",
+        "meaning": "缩短出行时间",
+        "example": "The new express service could reduce travel time by a third.",
+        "exampleZh": "新的快线有望将出行时间缩短三分之一。",
+        "upgrade": {
+          "basic": "make trips shorter",
+          "advanced": "reduce overall travel time"
+        },
+        "tip": "缩短了多少用 by，缩短至多少用 to。",
+        "soundTip": "reduce 结尾的 /s/ 紧接 travel 的 /tr/，留意辅音之间没有元音。",
+        "kind": "搭配"
+      },
+      {
+        "phrase": "return an item",
+        "meaning": "退货",
+        "example": "Do I need a receipt to return an item?",
+        "exampleZh": "退货需要出示小票吗？",
+        "upgrade": {
+          "basic": "take something back to the shop",
+          "advanced": "return an item for a refund"
+        },
+        "tip": "退回商品用 return，退款用 refund，不必说 return back。",
+        "soundTip": "return 结尾的 /n/ 和 an 相连，an 末尾的 /n/ 再连到 item。",
+        "kind": "搭配"
+      },
+      {
+        "phrase": "pay in advance",
+        "meaning": "提前付款",
+        "example": "Guests who pay in advance get a small discount.",
+        "exampleZh": "提前付款的客人可以享受小额折扣。",
+        "upgrade": {
+          "basic": "pay before arrival",
+          "advanced": "pay in advance of arrival"
+        },
+        "tip": "介词用 in；也可用名词短语 an advance payment。",
+        "soundTip": "pay 和 in 之间常有很轻的 /j/，in 与 advance 的首元音相连。",
+        "kind": "搭配"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Word Atlas · 词卡选编，节选例句、同根词及用法对照，调整字段并另行标注考试方向",
+      "url": "https://github.com/designfuchen/word-atlas",
+      "author": "Word Atlas contributors",
+      "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    }
+  ]
+}

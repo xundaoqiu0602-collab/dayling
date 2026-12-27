@@ -1,0 +1,592 @@
+{
+  "theme": "招募研究样本",
+  "title": "Finding Survey Participants",
+  "recommendedLevel": "L1",
+  "phrases": [
+    {
+      "phrase": "define the population",
+      "meaning": "界定研究总体",
+      "tip": "population 在此指研究总体",
+      "soundTip": "非重读的 the 可弱读为 /ðə/。慢放时先听清它，再连读整组。",
+      "example": "First, we define the population.",
+      "exampleZh": "第一步，我们界定研究总体。",
+      "upgrade": {
+        "basic": "decide whom to study",
+        "advanced": "define the population"
+      },
+      "kind": "搭配"
+    },
+    {
+      "phrase": "reach a wider audience",
+      "meaning": "接触更广泛的人群",
+      "tip": "reach 后直接接宾语",
+      "soundTip": "非重读的 a 可弱读为 /ə/。慢放时先听清它，再连读整组。",
+      "example": "An online survey could help us reach a wider audience.",
+      "exampleZh": "在线问卷能帮助我们接触更广泛的人群。",
+      "upgrade": {
+        "basic": "contact more people",
+        "advanced": "reach a wider audience"
+      },
+      "kind": "搭配"
+    },
+    {
+      "phrase": "reduce sampling bias",
+      "meaning": "减少抽样偏差",
+      "tip": "sampling bias 指抽样偏差，不是抽样误差",
+      "soundTip": "跟读 reduce sampling bias 时先抓住 bias 的重读音节，回放确认没有在 reduce 后插入额外元音。",
+      "example": "To reduce sampling bias, we interviewed people at different times of the day.",
+      "exampleZh": "为了减少抽样偏差，我们在一天中的不同时段采访了人们。",
+      "upgrade": {
+        "basic": "make the sample fairer",
+        "advanced": "reduce sampling bias"
+      },
+      "kind": "搭配"
+    },
+    {
+      "phrase": "draw a conclusion",
+      "meaning": "得出结论",
+      "example": "It is too early to draw a conclusion from one trial.",
+      "exampleZh": "只凭一次试验就得出结论还为时过早。",
+      "upgrade": {
+        "basic": "decide what the results mean",
+        "advanced": "draw a conclusion from the results"
+      },
+      "tip": "根据某项证据得出结论用 draw a conclusion from。",
+      "soundTip": "draw 与 a 之间常出现很轻的 /w/ 滑音。",
+      "kind": "搭配"
+    },
+    {
+      "phrase": "control for",
+      "meaning": "控制某个变量的影响",
+      "example": "We need to control for age when comparing the groups.",
+      "exampleZh": "比较两组人时，我们需要控制年龄的影响。",
+      "upgrade": {
+        "basic": "take age into account",
+        "advanced": "control for differences in age"
+      },
+      "tip": "统计分析里 control for 指控制变量影响，比简单的考虑更具体。",
+      "soundTip": "control 的首个音节和 for 都可弱读，留意中间重读的 trol。",
+      "kind": "搭配"
+    },
+    {
+      "phrase": "collect data",
+      "meaning": "收集数据",
+      "example": "We collect data on water quality at six sites.",
+      "exampleZh": "我们在六个地点收集水质数据。",
+      "upgrade": {
+        "basic": "get information about water quality",
+        "advanced": "collect data on water quality"
+      },
+      "tip": "主题用 on 或 about，数据来源用 from。",
+      "soundTip": "collect 的末尾 /t/ 接 data 的 /d/，常只能听到一次明显的释放。",
+      "kind": "搭配"
+    },
+    {
+      "phrase": "build on",
+      "meaning": "以……为基础进一步发展",
+      "example": "The next experiment will build on our earlier findings.",
+      "exampleZh": "下一项实验会在我们先前的发现上继续推进。",
+      "upgrade": {
+        "basic": "use earlier work",
+        "advanced": "build on previous findings"
+      },
+      "tip": "on 后接已有成果，常用 build on research 或 build on evidence。",
+      "soundTip": "build 的末尾 /d/ 和 on 连读，on 后接 our 时也会连读。",
+      "kind": "短语动词"
+    },
+    {
+      "phrase": "narrow down",
+      "meaning": "缩小范围",
+      "example": "We used a pilot study to narrow down the list of variables.",
+      "exampleZh": "我们通过一项初步研究缩小了变量清单的范围。",
+      "upgrade": {
+        "basic": "make the list shorter",
+        "advanced": "narrow down the list of variables"
+      },
+      "tip": "若用代词作宾语，放在两个词之间，例如 narrow it down。",
+      "soundTip": "narrow 结尾的双元音自然接到 down，注意 down 承担的重音。",
+      "kind": "短语动词"
+    }
+  ],
+  "listening": [
+    {
+      "level": "L1",
+      "text": "First, we define the population.",
+      "zh": "第一步，我们界定研究总体。",
+      "keywords": [
+        "define the population"
+      ],
+      "audio": "./data/days/2026-12-31/audio/L1.mp3",
+      "structure": "顺序副词与现在时",
+      "newWords": [],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 3.8156249,
+          "text": "First, we define the population."
+        }
+      ]
+    },
+    {
+      "level": "L2",
+      "text": "An online survey could help us reach a wider audience.",
+      "zh": "在线问卷能帮助我们接触更广泛的人群。",
+      "keywords": [
+        "reach a wider audience"
+      ],
+      "audio": "./data/days/2026-12-31/audio/L2.mp3",
+      "structure": "情态动词与不带 to 的不定式",
+      "newWords": [
+        "audience"
+      ],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 4.2444445,
+          "text": "An online survey could help us reach a wider audience."
+        }
+      ]
+    },
+    {
+      "level": "L3",
+      "text": "To reduce sampling bias, we interviewed people at different times of the day.",
+      "zh": "为了减少抽样偏差，我们在一天中的不同时段采访了人们。",
+      "keywords": [
+        "reduce sampling bias"
+      ],
+      "audio": "./data/days/2026-12-31/audio/L3.mp3",
+      "structure": "目的状语与时间介词",
+      "newWords": [
+        "interviewed",
+        "different"
+      ],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 5.0,
+          "text": "To reduce sampling bias, we interviewed people at different times of the day."
+        }
+      ]
+    },
+    {
+      "level": "L4",
+      "text": "The researchers needed to define the population more precisely before they could decide which groups to include in the survey.",
+      "zh": "研究人员必须更准确地界定研究总体，才能决定把哪些群体纳入调查。",
+      "keywords": [
+        "define the population"
+      ],
+      "audio": "./data/days/2026-12-31/audio/L4.mp3",
+      "structure": "时间状语从句与疑问词加不定式",
+      "newWords": [
+        "researchers",
+        "population",
+        "precisely"
+      ],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 6.8000003,
+          "text": "The researchers needed to define the population more precisely before they could decide which groups to include in the survey."
+        }
+      ]
+    },
+    {
+      "level": "L5",
+      "text": "Distributing questionnaires at several bus stops may help researchers reach a wider audience, but it still excludes residents who rarely use public transport or seldom leave their homes.",
+      "zh": "在多个公交车站发放问卷也许能帮助研究人员接触更广泛的人群，但仍会遗漏很少乘坐公交或很少出门的居民。",
+      "keywords": [
+        "reach a wider audience"
+      ],
+      "audio": "./data/days/2026-12-31/audio/L5.mp3",
+      "structure": "动名词主语、转折和定语从句",
+      "newWords": [
+        "questionnaires",
+        "distributing",
+        "researchers",
+        "residents"
+      ],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 9.6749997,
+          "text": "Distributing questionnaires at several bus stops may help researchers reach a wider audience, but it still excludes residents who rarely use public transport or seldom leave their homes."
+        }
+      ]
+    }
+  ],
+  "speaking": {
+    "part": 2,
+    "topic": "Describe a survey you would like to conduct in your neighbourhood.",
+    "points": [
+      "说清招募问卷受访者的背景",
+      "解释为什么要界定研究总体并接触更广泛的人群",
+      "举例说明怎样减少抽样偏差"
+    ],
+    "chunks": [
+      "define the population",
+      "reach a wider audience",
+      "reduce sampling bias"
+    ],
+    "sample": "I'd like to find out how people use our public library. First I'd define the population as everyone living in our neighbourhood, including people without a library card. I'd offer both paper and online questionnaires to reach a wider audience. To reduce sampling bias, I'd also visit local markets and sports clubs. Hearing from people who never go to the library might tell us what needs to change."
+  },
+  "writing": {
+    "task": "IELTS Task 2 微段落 · 用 60–120 词评估仅在校园食堂调查学生饮食习惯的局限，并提出改进方法。",
+    "targets": [
+      "define the population",
+      "reach a wider audience",
+      "reduce sampling bias"
+    ],
+    "sample": "A survey conducted solely in a university canteen may overlook students who cook at home. Researchers should first define the population as all students enrolled at the university. To reach a wider audience, they could send invitations through the student register. Selecting participants at random from different year groups would also help reduce sampling bias and give the university a clearer picture of student eating habits.",
+    "checklist": [
+      "完整回应任务并交代具体情境",
+      "用连接词交代步骤、对比或原因",
+      "三个目标词块都自然融入句子",
+      "核对主谓一致、时态与单复数"
+    ]
+  },
+  "date": "2026-12-31",
+  "sceneId": "science01",
+  "category": "science",
+  "vocab": [
+    {
+      "word": "define",
+      "phonetic": "/dɪˈfaɪn/",
+      "meaning": "v. 给…下定义；解释含义；明确规定；界定；构成…的特征",
+      "example": "We need to define the age range before we recruit volunteers.",
+      "collocations": [
+        "define the target population",
+        "define a term",
+        "clearly define"
+      ],
+      "source": "CET-6",
+      "family": [
+        "definition",
+        "definable",
+        "defining"
+      ],
+      "contrast": "近义对照 define / explain。define A as B表示“将A定义为B”。"
+    },
+    {
+      "word": "conduct",
+      "phonetic": "/kənˈdʌkt/",
+      "meaning": "v. 组织；实施；进行；传导热或电 / n. 行为；举止",
+      "example": "Our team plans to conduct interviews with commuters at several stations.",
+      "collocations": [
+        "conduct an interview",
+        "conduct research",
+        "conduct a survey"
+      ],
+      "source": "CET-6",
+      "family": [
+        "conductor",
+        "conductive",
+        "conductivity"
+      ],
+      "contrast": "动词重音在后；名词重音在前，英音/ˈkɒndʌkt/。"
+    },
+    {
+      "word": "random",
+      "phonetic": "/ˈrændəm/",
+      "meaning": "adj. 随机的；无规律的",
+      "example": "We selected a random sample of students from the university register.",
+      "collocations": [
+        "a random sample",
+        "random sample",
+        "random selection"
+      ],
+      "source": "CET-6",
+      "family": [
+        "randomly",
+        "randomness",
+        "randomise"
+      ],
+      "contrast": "random sampling 指随机抽样。a random sample 指随机抽取的样本。"
+    },
+    {
+      "word": "bias",
+      "phonetic": "/ˈbaɪəs/",
+      "meaning": "n. 偏见；偏向；偏差 / v. 使产生偏见；使偏向",
+      "example": "An online survey may introduce bias if some groups lack internet access.",
+      "collocations": [
+        "reduce selection bias",
+        "bias against",
+        "gender bias"
+      ],
+      "source": "CET-6",
+      "family": [
+        "biased",
+        "unbiased"
+      ],
+      "contrast": "反义对照 bias ↔ impartiality。bias against 指对……有偏见；in favour of 指偏袒。"
+    },
+    {
+      "word": "participant",
+      "phonetic": "/pɑːˈtɪsɪpənt/",
+      "meaning": "n. 参与者；参加者",
+      "example": "Each participant received a copy of the survey questions.",
+      "collocations": [
+        "a participant in a study",
+        "active participant",
+        "participant in a study"
+      ],
+      "source": "CET-6",
+      "family": [
+        "participate",
+        "participation",
+        "participatory"
+      ],
+      "contrast": "常作名词；表示某活动的参与者用participant in。"
+    },
+    {
+      "word": "representative",
+      "phonetic": "/ˌreprɪˈzentətɪv/",
+      "meaning": "n. 代表；代理人 / adj. 有代表性的；典型的",
+      "example": "Is a sample of university students representative of the whole city?",
+      "collocations": [
+        "a representative sample",
+        "a sales representative",
+        "representative of"
+      ],
+      "source": "CET-6",
+      "family": [
+        "represent",
+        "representation",
+        "unrepresentative"
+      ],
+      "contrast": "反义对照 representative ↔ unrepresentative。形容词常接of：representative of某群体。"
+    },
+    {
+      "word": "sampling",
+      "phonetic": "/ˈsɑːmplɪŋ/",
+      "meaning": "n. 抽样；取样；试吃；体验",
+      "example": "Recruiting only friends can introduce sampling bias into a study.",
+      "collocations": [
+        "sampling bias",
+        "random sampling",
+        "sampling method"
+      ],
+      "source": "IELTS",
+      "family": [
+        "sample",
+        "sampler"
+      ],
+      "contrast": "抽样过程用 sampling，具体样本用 sample。sampling bias 指抽样偏差。"
+    },
+    {
+      "word": "population",
+      "phonetic": "/ˌpɒpjuˈleɪʃən/",
+      "meaning": "n. 人口；全体居民；种群",
+      "example": "Our sample should reflect the age profile of the wider population.",
+      "collocations": [
+        "the target population",
+        "population growth",
+        "ageing population"
+      ],
+      "source": "IELTS",
+      "family": [
+        "populate",
+        "populated",
+        "overpopulation"
+      ],
+      "contrast": "统计中的 population 也可指研究总体。sample 则是从中选出的样本。"
+    },
+    {
+      "word": "experiment",
+      "phonetic": "/ɪkˈsperɪmənt/",
+      "meaning": "n. 实验；试验 / v. 做实验；尝试",
+      "example": "Before the experiment began, each volunteer received a written explanation.",
+      "collocations": [
+        "conduct an experiment",
+        "a controlled experiment",
+        "experiment with materials"
+      ],
+      "source": "IELTS",
+      "family": [
+        "experimental",
+        "experimentally",
+        "experimentation"
+      ],
+      "contrast": "近义对照 experiment / test。动词接with表示尝试；名词重音在第二音节。"
+    },
+    {
+      "word": "variable",
+      "phonetic": "/ˈveəriəbəl/",
+      "meaning": "adj. 多变的；可变的 / n. 变量；可变因素",
+      "example": "We included age as a variable in our analysis.",
+      "collocations": [
+        "a key variable",
+        "variable costs",
+        "variable weather"
+      ],
+      "source": "IELTS",
+      "family": [
+        "vary",
+        "variation",
+        "variability"
+      ],
+      "contrast": "反义对照 variable ↔ constant。作形容词指可变的；作可数名词指变量。"
+    },
+    {
+      "word": "distribute",
+      "phonetic": "/dɪˈstrɪbjuːt/",
+      "meaning": "v. 分发；分配；使分布；使散布",
+      "example": "Our team will distribute questionnaires at several bus stops.",
+      "collocations": [
+        "distribute questionnaires",
+        "distribute food",
+        "distribute resources"
+      ],
+      "source": "IELTS",
+      "family": [
+        "distribution",
+        "distributor"
+      ],
+      "contrast": "反义对照 distribute ↔ collect。distribute A to B 表示“把A分发给B”。"
+    },
+    {
+      "word": "analyze",
+      "phonetic": "/ˈænəlaɪz/",
+      "meaning": "v. 分析；仔细研究",
+      "example": "We plan to analyze the responses by age group.",
+      "collocations": [
+        "analyze survey responses",
+        "analyze data",
+        "analyze results"
+      ],
+      "source": "IELTS",
+      "family": [
+        "analysis",
+        "analyst",
+        "analytical"
+      ],
+      "contrast": "近义对照 analyze / examine。美式拼写为analyze，英式通常写analyse。"
+    }
+  ],
+  "extraPool": {
+    "listening": [
+      {
+        "level": "L2",
+        "text": "We had to take a detour because the bridge was closed.",
+        "zh": "大桥封闭，我们只好绕路。",
+        "keywords": [
+          "take a detour"
+        ],
+        "audio": "./data/days/2026-12-31/audio/extra1.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 4.0916667,
+            "text": "We had to take a detour because the bridge was closed."
+          }
+        ]
+      },
+      {
+        "level": "L2",
+        "text": "The council agreed to look into complaints about noise from the market.",
+        "zh": "市政会同意调查市场噪声引发的投诉。",
+        "keywords": [
+          "look into"
+        ],
+        "audio": "./data/days/2026-12-31/audio/extra2.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 4.813889,
+            "text": "The council agreed to look into complaints about noise from the market."
+          }
+        ]
+      },
+      {
+        "level": "L2",
+        "text": "Local shops play a role in bringing neighbours together.",
+        "zh": "社区小店在增进邻里交往方面发挥作用。",
+        "keywords": [
+          "play a role in"
+        ],
+        "audio": "./data/days/2026-12-31/audio/extra3.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 4.2444445,
+            "text": "Local shops play a role in bringing neighbours together."
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "take a detour",
+        "meaning": "绕路",
+        "example": "We had to take a detour because the bridge was closed.",
+        "exampleZh": "大桥封闭，我们只好绕路。",
+        "upgrade": {
+          "basic": "go the long way",
+          "advanced": "take a detour around the closure"
+        },
+        "tip": "绕开某处可接 around，避免直译成 walk a detour。",
+        "soundTip": "take 的 /k/ 与弱读的 a 相连，detour 常重读首音节。",
+        "kind": "搭配"
+      },
+      {
+        "phrase": "look into",
+        "meaning": "调查，仔细研究",
+        "example": "The council agreed to look into complaints about noise from the market.",
+        "tip": "后面直接接调查对象，正式表达可用 investigate。",
+        "kind": "短语动词",
+        "exampleZh": "市政会同意调查市场噪声引发的投诉。",
+        "upgrade": {
+          "basic": "check",
+          "advanced": "investigate"
+        },
+        "soundTip": "look 的 /k/ 和 into 的 /ɪ/ 连在一起。"
+      },
+      {
+        "phrase": "play a role in",
+        "meaning": "在……中发挥作用",
+        "example": "Local shops play a role in bringing neighbours together.",
+        "exampleZh": "社区小店在增进邻里交往方面发挥作用。",
+        "upgrade": {
+          "basic": "help bring people together",
+          "advanced": "play a role in strengthening local ties"
+        },
+        "tip": "in 是介词，后接动词时用动名词，如 in bringing。",
+        "soundTip": "play a 之间常有 /j/ 滑音，role 的 /l/ 和 in 也会连读。",
+        "kind": "搭配"
+      },
+      {
+        "phrase": "rely on",
+        "meaning": "依靠，依赖",
+        "example": "Many students rely on part-time work to cover their living costs.",
+        "tip": "依靠某人做某事可说 rely on someone to do something。",
+        "kind": "短语动词",
+        "exampleZh": "许多学生靠兼职来支付生活费。",
+        "upgrade": {
+          "basic": "need help from",
+          "advanced": "depend on"
+        },
+        "soundTip": "rely 重音在第二音节，接 on 时常有轻微的 /j/。"
+      },
+      {
+        "phrase": "get on",
+        "meaning": "上公交、火车等",
+        "example": "Please let people leave the train before you get on.",
+        "exampleZh": "请先让乘客下车再上车。",
+        "upgrade": {
+          "basic": "get on the train",
+          "advanced": "board the train"
+        },
+        "tip": "上公交或列车用 get on，上小汽车用 get in。",
+        "soundTip": "留意 get 末尾的 /t/ 与 on 开头的元音相接。",
+        "kind": "短语动词"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Word Atlas · 词卡选编，节选例句、同根词及用法对照，调整字段并另行标注考试方向",
+      "url": "https://github.com/designfuchen/word-atlas",
+      "author": "Word Atlas contributors",
+      "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    }
+  ]
+}

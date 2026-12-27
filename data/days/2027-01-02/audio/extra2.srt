@@ -1,0 +1,3 @@
+1
+00:00:00,100 --> 00:00:04,508
+Our neighbours meet on Sundays to clear up litter around the lake.

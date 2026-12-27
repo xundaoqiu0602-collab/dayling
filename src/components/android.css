@@ -1,0 +1,55 @@
+#root {
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+@media (pointer: coarse), (max-width: 760px) {
+  #root :is(button, .export, .link, .brand, .hero-date, .check, .solution summary) {
+    min-height: 44px;
+  }
+  #root .solution summary {
+    padding-block: 9px;
+  }
+  #root .hero-date {
+    margin-block: -11px;
+  }
+  #root .solution {
+    padding-block: 4px;
+  }
+  #root .seg {
+    flex-wrap: wrap;
+  }
+  #root .seg button {
+    min-width: 44px;
+  }
+  #root .seg:has(button:nth-child(6)) {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+  #root :is(input, textarea, button) {
+    scroll-margin-block: 14px 82px;
+  }
+  .dayling-keyboard body {
+    padding-bottom: calc(var(--keyboard-overlay, 0px) + 20px + env(safe-area-inset-bottom));
+  }
+  .dayling-keyboard #root textarea:focus {
+    min-height: 68px;
+    max-height: var(--field-height, 60dvh);
+  }
+}
+@media (max-width: 760px) {
+  .dayling-keyboard header nav {
+    display: none;
+  }
+  html:not(.dayling-keyboard) body {
+    padding-bottom: calc(66px + env(safe-area-inset-bottom));
+  }
+  #root {
+    min-height: calc(100dvh - 66px - env(safe-area-inset-bottom));
+  }
+}
+@media (max-width: 329px) {
+  #root .seg:has(> button:nth-child(6)) {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

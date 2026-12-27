@@ -1,0 +1,3 @@
+1
+00:00:00,100 --> 00:00:09,641
+Editors who want to put images in context should explain how the pictures were obtained, especially if the original photographer was unable to confirm exactly when the event took place.

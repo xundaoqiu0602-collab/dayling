@@ -1,0 +1,26 @@
+science01
+First, we define the population.|第一步，我们界定研究总体。|顺序副词与现在时
+An online survey could help us reach a wider audience.|在线问卷能帮助我们接触更广泛的人群。|情态动词与不带 to 的不定式
+To reduce sampling bias, we interviewed people at different times of the day.|为了减少抽样偏差，我们在一天中的不同时段采访了人们。|目的状语与时间介词
+The researchers needed to define the population more precisely before they could decide which groups to include in the survey.|研究人员必须更准确地界定研究总体，才能决定把哪些群体纳入调查。|时间状语从句与疑问词加不定式
+Distributing questionnaires at several bus stops may help researchers reach a wider audience, but it still excludes residents who rarely use public transport or seldom leave their homes.|在多个公交车站发放问卷也许能帮助研究人员接触更广泛的人群，但仍会遗漏很少乘坐公交或很少出门的居民。|动名词主语、转折和定语从句
+2|Describe a survey you would like to conduct in your neighbourhood.|I'd like to find out how people use our public library. First I'd define the population as everyone living in our neighbourhood, including people without a library card. I'd offer both paper and online questionnaires to reach a wider audience. To reduce sampling bias, I'd also visit local markets and sports clubs. Hearing from people who never go to the library might tell us what needs to change.
+IELTS Task 2 微段落 · 用 60–120 词评估仅在校园食堂调查学生饮食习惯的局限，并提出改进方法。|A survey conducted solely in a university canteen may overlook students who cook at home. Researchers should first define the population as all students enrolled at the university. To reach a wider audience, they could send invitations through the student register. Selecting participants at random from different year groups would also help reduce sampling bias and give the university a clearer picture of student eating habits.
+
+society01
+Shall we adjust the font size?|我们要不要调整字号？|shall 引导的提议
+Let me walk through the steps on your screen.|让我在你的屏幕上逐步演示操作。|使役结构与方位短语
+Simple instructions can encourage independent use of a smartphone, especially among first-time users.|简明的说明有助于鼓励用户独立使用智能手机，尤其是初次接触的人。|情态动词与补充说明
+Once my grandfather learned how to adjust the font size, he could read his messages without asking me for help.|爷爷学会如何调整字号后，就能自己看消息，不必找我帮忙。|时间状语与介词后动名词
+Rather than taking the phone out of someone's hands, volunteers should walk through the steps slowly enough for each person to try the same task on their own device.|志愿者应当放慢速度逐步演示操作，让每个人都能用自己的设备尝试同一项任务，而不是直接接过别人的手机。|对比结构与程度补语
+1|How do you help older relatives learn to use a new app?|I usually adjust the font size so they can see the buttons clearly. Then I walk through the steps while they hold the phone. To encourage independent use, I ask them to show me how to do it afterwards.
+CET-6 中译英 · 译出「为了鼓励长辈独立使用新应用，志愿者可以先调整字号。然后，他们应该慢慢地逐步演示操作，让每个人都有机会练习。」|To encourage independent use of a new app among older adults, volunteers can first adjust the font size. They should then walk through the steps slowly so that everyone has a chance to practise.
+
+life01
+You should check the warranty first.|你应该先查看保修条款。|情态动词表达建议
+How long does it take to obtain a repair quote?|获取维修报价需要多长时间？|特殊疑问句与形式主语
+Replacing a worn part can extend the product's lifespan by several years.|更换磨损的零件可以让产品寿命延长好几年。|动名词主语与 by 表示变化幅度
+By the time I thought to check the warranty, I had already paid a technician to repair my electric kettle.|等我想起查看保修条款时，我已经付钱请技术人员修好了电水壶。|时间状语和过去完成时
+Before deciding whether to replace a faulty appliance, it is worth taking a few minutes to obtain a repair quote from a technician who specialises in that particular brand.|在决定是否更换故障电器之前，值得花几分钟向专修该品牌的技术人员获取维修报价。|动名词、间接疑问和定语从句
+1|Do you usually repair household items or buy new ones?|I'd rather repair them if I can. I always check the warranty and, if it's expired, obtain a repair quote. Sometimes a simple fix can extend the product's lifespan by years, which saves money as well as materials.
+IELTS Task 2 微段落 · 用 60–120 词阐述商家可以怎样帮助消费者优先考虑维修，并举一个家用电器的例子。|Retailers could make repair a more attractive option by providing clear information after a sale. For example, a shop selling kettles could print a service number on every receipt. Customers could call to check the warranty and obtain a repair quote before buying a replacement. If a small repair could extend the product's lifespan by several years, many households would have a good reason to keep it.

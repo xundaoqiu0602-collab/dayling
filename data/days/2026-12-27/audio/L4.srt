@@ -1,0 +1,3 @@
+1
+00:00:00,100 --> 00:00:06,348
+Our tutor asked us to check the facts behind a chart that an AI assistant had included in a presentation.

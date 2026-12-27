@@ -1,0 +1,586 @@
+{
+  "theme": "辨别新闻图片",
+  "title": "News Photos in Context",
+  "recommendedLevel": "L2",
+  "phrases": [
+    {
+      "phrase": "read the caption",
+      "meaning": "阅读图片说明",
+      "tip": "caption 指配图文字",
+      "soundTip": "非重读的 the 可弱读为 /ðə/。慢放时先听清它，再连读整组。",
+      "example": "Please read the caption first.",
+      "exampleZh": "请先阅读图片说明。",
+      "upgrade": {
+        "basic": "read the words below",
+        "advanced": "read the caption"
+      },
+      "kind": "搭配"
+    },
+    {
+      "phrase": "verify the publication date",
+      "meaning": "核实发布日期",
+      "tip": "verify 接可核实的信息",
+      "soundTip": "非重读的 the 可弱读为 /ðə/。慢放时先听清它，再连读整组。",
+      "example": "Did anyone verify the publication date of this photograph?",
+      "exampleZh": "有人核实过这张照片的发布日期吗？",
+      "upgrade": {
+        "basic": "check when it appeared",
+        "advanced": "verify the publication date"
+      },
+      "kind": "搭配"
+    },
+    {
+      "phrase": "put images in context",
+      "meaning": "结合背景理解图像",
+      "tip": "固定搭配 in context，不加 the",
+      "soundTip": "试把 put 的尾辅音接到 images 的起始元音上，听辨 put‿images 的边界。",
+      "example": "A short explanation of where a photograph was taken can help put images in context.",
+      "exampleZh": "简短说明照片拍摄地点，有助于结合背景理解图像。",
+      "upgrade": {
+        "basic": "explain the story behind photos",
+        "advanced": "put images in context"
+      },
+      "kind": "搭配"
+    },
+    {
+      "phrase": "go viral",
+      "meaning": "在网上迅速走红",
+      "example": "Nobody expected a clip of the rehearsal to go viral.",
+      "exampleZh": "没人料到一段彩排视频会在网上迅速走红。",
+      "upgrade": {
+        "basic": "become popular online",
+        "advanced": "spread rapidly on social media"
+      },
+      "tip": "viral 是形容词，go 在这里接表语，过去式为 went viral。",
+      "soundTip": "go 之后直接接 /v/，viral 重读首音节。",
+      "kind": "搭配"
+    },
+    {
+      "phrase": "shape public opinion",
+      "meaning": "影响公众舆论",
+      "example": "Headlines can shape public opinion before readers see the full report.",
+      "exampleZh": "读者看完报道前，标题就可能影响他们的看法。",
+      "upgrade": {
+        "basic": "change what people think",
+        "advanced": "shape public opinion"
+      },
+      "tip": "表示总体舆论时 opinion 用单数，通常不用冠词。",
+      "soundTip": "public 的 /k/ 会连到 opinion 的首个弱元音。",
+      "kind": "搭配"
+    },
+    {
+      "phrase": "tune in to",
+      "meaning": "收听；收看",
+      "example": "My parents tune in to the local news every morning.",
+      "exampleZh": "我父母每天早上都收听本地新闻。",
+      "upgrade": {
+        "basic": "listen to the morning news",
+        "advanced": "tune in to the morning news"
+      },
+      "tip": "tune in 可单独使用，接具体节目时需再加 to。",
+      "soundTip": "tune 和 in 连成一组，to 在 the 之前通常弱读。",
+      "kind": "短语动词"
+    },
+    {
+      "phrase": "draw attention to",
+      "meaning": "引起人们对……的关注",
+      "example": "We used a short video to draw attention to food waste.",
+      "exampleZh": "我们用一段短视频引起大家对食物浪费的关注。",
+      "upgrade": {
+        "basic": "make people notice food waste",
+        "advanced": "draw public attention to food waste"
+      },
+      "tip": "attention 通常不可数，用 to 引出关注对象。",
+      "soundTip": "attention 首音节弱读 /ə/，词尾与 to 的 /t/ 紧接。",
+      "kind": "搭配"
+    },
+    {
+      "phrase": "carry out",
+      "meaning": "开展，执行",
+      "example": "The students plan to carry out a survey of local shopping habits.",
+      "tip": "常搭配调查、研究或计划，不能省略 out。",
+      "kind": "短语动词",
+      "exampleZh": "学生们计划开展一次当地购物习惯调查。",
+      "upgrade": {
+        "basic": "do a survey",
+        "advanced": "conduct a survey"
+      },
+      "soundTip": "carry 末尾 /i/ 与 out 之间会有轻微的 /j/。"
+    }
+  ],
+  "listening": [
+    {
+      "level": "L1",
+      "text": "Please read the caption first.",
+      "zh": "请先阅读图片说明。",
+      "keywords": [
+        "read the caption"
+      ],
+      "audio": "./data/days/2026-12-30/audio/L1.mp3",
+      "structure": "礼貌祈使句",
+      "newWords": [],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 3.1906249,
+          "text": "Please read the caption first."
+        }
+      ]
+    },
+    {
+      "level": "L2",
+      "text": "Did anyone verify the publication date of this photograph?",
+      "zh": "有人核实过这张照片的发布日期吗？",
+      "keywords": [
+        "verify the publication date"
+      ],
+      "audio": "./data/days/2026-12-30/audio/L2.mp3",
+      "structure": "一般过去时疑问句",
+      "newWords": [
+        "publication"
+      ],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 4.3972223,
+          "text": "Did anyone verify the publication date of this photograph?"
+        }
+      ]
+    },
+    {
+      "level": "L3",
+      "text": "A short explanation of where a photograph was taken can help put images in context.",
+      "zh": "简短说明照片拍摄地点，有助于结合背景理解图像。",
+      "keywords": [
+        "put images in context"
+      ],
+      "audio": "./data/days/2026-12-30/audio/L3.mp3",
+      "structure": "宾语从句和情态动词",
+      "newWords": [
+        "explanation",
+        "photograph"
+      ],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 5.525,
+          "text": "A short explanation of where a photograph was taken can help put images in context."
+        }
+      ]
+    },
+    {
+      "level": "L4",
+      "text": "Had I taken a moment to read the caption, I would have realised that the picture showed a completely different event.",
+      "zh": "如果我当时花点时间阅读图片说明，就会意识到照片展示的是完全不同的事件。",
+      "keywords": [
+        "read the caption"
+      ],
+      "audio": "./data/days/2026-12-30/audio/L4.mp3",
+      "structure": "过去虚拟语气与倒装",
+      "newWords": [
+        "completely",
+        "different",
+        "realised"
+      ],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 6.1214288,
+          "text": "Had I taken a moment to read the caption, I would have realised that the picture showed a completely different event."
+        }
+      ]
+    },
+    {
+      "level": "L5",
+      "text": "Editors who want to put images in context should explain how the pictures were obtained, especially if the original photographer was unable to confirm exactly when the event took place.",
+      "zh": "想要结合背景呈现图像的编辑应该说明图片来源，尤其是在原摄影者无法确认事件确切发生时间的情况下。",
+      "keywords": [
+        "put images in context"
+      ],
+      "audio": "./data/days/2026-12-30/audio/L5.mp3",
+      "structure": "定语、条件和被动结构",
+      "newWords": [
+        "photographer",
+        "especially",
+        "pictures",
+        "obtained"
+      ],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 9.6409088,
+          "text": "Editors who want to put images in context should explain how the pictures were obtained, especially if the original photographer was unable to confirm exactly when the event took place."
+        }
+      ]
+    }
+  ],
+  "speaking": {
+    "part": 2,
+    "topic": "Describe a news picture that you initially misunderstood.",
+    "points": [
+      "说清分享新闻照片的背景",
+      "解释为什么要阅读图片说明并核实发布日期",
+      "举例说明怎样结合背景理解图像"
+    ],
+    "chunks": [
+      "read the caption",
+      "verify the publication date",
+      "put images in context"
+    ],
+    "sample": "A few months ago, I saw a picture of a flooded street and thought it was near my old school. I almost sent it to a friend. Luckily I stopped to read the caption and verify the publication date. It turned out to be an old photo from another town. Since then, whenever I share a news story, I try to put images in context by explaining when and where they were taken."
+  },
+  "writing": {
+    "task": "IELTS Task 2 微段落 · 用 60–120 词分析学校怎样帮助学生判断网络图片是否具有误导性。以一张洪水照片为例。",
+    "targets": [
+      "read the caption",
+      "verify the publication date",
+      "put images in context"
+    ],
+    "sample": "Schools could use real examples to teach students how to put images in context. A teacher might show a photograph of a flood alongside a recent headline and ask the class to read the caption. Students could then search newspaper archives to verify the publication date. Discovering that the picture came from an earlier flood would demonstrate how an authentic image can create a false impression.",
+    "checklist": [
+      "完整回应任务并交代具体情境",
+      "用连接词交代步骤、对比或原因",
+      "三个目标词块都自然融入句子",
+      "核对主谓一致、时态与单复数"
+    ]
+  },
+  "date": "2026-12-30",
+  "sceneId": "media01",
+  "category": "media",
+  "vocab": [
+    {
+      "word": "caption",
+      "phonetic": "/ˈkæpʃən/",
+      "meaning": "n. 图片说明；字幕 / v. 为图片配说明；加字幕",
+      "example": "The caption gives the date and location of the photograph.",
+      "collocations": [
+        "a photo caption",
+        "write a caption"
+      ],
+      "source": "CET-6",
+      "family": [
+        "captioned",
+        "captioning"
+      ],
+      "contrast": "caption配图片或视频；新闻报道标题通常用headline。"
+    },
+    {
+      "word": "context",
+      "phonetic": "/ˈkɒntekst/",
+      "meaning": "n. 背景；具体环境；上下文；语境",
+      "example": "An old photograph can be misleading when shared out of context.",
+      "collocations": [
+        "out of context",
+        "in context",
+        "historical context"
+      ],
+      "source": "CET-6",
+      "family": [
+        "contextual",
+        "contextualise"
+      ],
+      "contrast": "out of context 指脱离原有背景。把图片放回语境可说 put the photo in context。"
+    },
+    {
+      "word": "confirm",
+      "phonetic": "/kənˈfɜːm/",
+      "meaning": "v. 证实；确认属实；确认安排；正式批准",
+      "example": "The photographer could confirm where the picture was taken.",
+      "collocations": [
+        "confirm a report",
+        "confirm a booking",
+        "confirm that"
+      ],
+      "source": "CET-6",
+      "family": [
+        "confirmation",
+        "confirmed"
+      ],
+      "contrast": "confirm that 后接完整从句。确认安排可用 confirm a booking。"
+    },
+    {
+      "word": "verify",
+      "phonetic": "/ˈverɪfaɪ/",
+      "meaning": "v. 核实；查证",
+      "example": "I called the photographer to verify the date of the image.",
+      "collocations": [
+        "verify the source",
+        "verify information",
+        "verify someone's identity"
+      ],
+      "source": "CET-6",
+      "family": [
+        "verification",
+        "verifiable"
+      ],
+      "contrast": "verify 强调主动查证信息真伪。confirm 更强调确认某事属实或确认安排。"
+    },
+    {
+      "word": "claim",
+      "phonetic": "/kleɪm/",
+      "meaning": "v. 声称；宣称；索取；认领 / n. 说法；索赔要求",
+      "example": "The claim that the photo was taken yesterday proved false.",
+      "collocations": [
+        "verify a claim",
+        "claim that",
+        "claim responsibility for"
+      ],
+      "source": "CET-6",
+      "family": [
+        "claimant",
+        "unclaimed"
+      ],
+      "contrast": "近义对照 claim / assert。claim强调某人的说法，不代表已得到证实。"
+    },
+    {
+      "word": "manipulate",
+      "phonetic": "/məˈnɪpjʊleɪt/",
+      "meaning": "v. 操纵；摆布；熟练操作；处理",
+      "example": "A designer can manipulate an image to change the apparent size of a crowd.",
+      "collocations": [
+        "manipulate an image",
+        "manipulate data",
+        "manipulate public opinion"
+      ],
+      "source": "CET-6",
+      "family": [
+        "manipulation",
+        "manipulative",
+        "manipulator"
+      ],
+      "contrast": "edit 是中性的编辑，manipulate an image 常暗示为了改变观感而调整图片。"
+    },
+    {
+      "word": "publication",
+      "phonetic": "/ˌpʌblɪˈkeɪʃən/",
+      "meaning": "n. 出版；发表；出版物",
+      "example": "The newspaper withdrew the photo shortly before publication.",
+      "collocations": [
+        "before publication",
+        "publication date",
+        "publication of findings"
+      ],
+      "source": "IELTS",
+      "family": [
+        "publish",
+        "publisher",
+        "published"
+      ],
+      "contrast": "指出版行为时不可数；指具体出版物时可数。"
+    },
+    {
+      "word": "editor",
+      "phonetic": "/ˈedɪtə/",
+      "meaning": "n. 编辑；主编；剪辑师；编辑程序",
+      "example": "The editor asked to see the uncropped photograph.",
+      "collocations": [
+        "a photo editor",
+        "chief editor",
+        "film editor"
+      ],
+      "source": "IELTS",
+      "family": [
+        "edit",
+        "editing",
+        "editorial"
+      ],
+      "contrast": "搭配拓展 editor → chief editor。editor可指编辑人员，也可指编辑软件。"
+    },
+    {
+      "word": "image",
+      "phonetic": "/ˈɪmɪdʒ/",
+      "meaning": "n. 图像；影像；公众形象；脑海中的形象",
+      "example": "A reverse image search led me to a much older news report.",
+      "collocations": [
+        "a reverse image search",
+        "digital image",
+        "public image"
+      ],
+      "source": "IELTS",
+      "family": [
+        "imagery",
+        "imaging"
+      ],
+      "contrast": "image 搜索结果可以是照片、图表或插图。photograph 更具体，指照片。"
+    },
+    {
+      "word": "illustration",
+      "phonetic": "/ˌɪləˈstreɪʃən/",
+      "meaning": "n. 插图；图解；例证；说明",
+      "example": "The newspaper labelled the image as an illustration to avoid confusion.",
+      "collocations": [
+        "a digital illustration",
+        "a clear illustration of",
+        "book illustration"
+      ],
+      "source": "IELTS",
+      "family": [
+        "illustrate",
+        "illustrator",
+        "illustrative"
+      ],
+      "contrast": "插图或例证可数；表示举例说明这一行为时常不可数。"
+    },
+    {
+      "word": "journalist",
+      "phonetic": "/ˈdʒɜːnəlɪst/",
+      "meaning": "n. 新闻记者；新闻工作者",
+      "example": "A local journalist tracked down the person who took the photo.",
+      "collocations": [
+        "a local journalist",
+        "investigative journalist",
+        "freelance journalist"
+      ],
+      "source": "IELTS",
+      "family": [
+        "journalism",
+        "journalistic"
+      ],
+      "contrast": "近义对照 journalist / reporter。journalist泛指新闻工作者，reporter更侧重采访报道。"
+    },
+    {
+      "word": "broadcast",
+      "phonetic": "/ˈbrɔːdkɑːst/",
+      "meaning": "v. 广播；播送 / n. 广播节目；播出",
+      "example": "The channel issued a correction during the evening news broadcast.",
+      "collocations": [
+        "a news broadcast",
+        "broadcast live",
+        "news broadcast"
+      ],
+      "source": "IELTS",
+      "family": [
+        "broadcaster",
+        "broadcasting"
+      ],
+      "contrast": "近义对照 broadcast / transmit。过去式和过去分词通常都为broadcast。"
+    }
+  ],
+  "extraPool": {
+    "listening": [
+      {
+        "level": "L2",
+        "text": "I usually run errands on my way home from work.",
+        "zh": "我通常在下班回家的路上顺便办些杂事。",
+        "keywords": [
+          "run errands"
+        ],
+        "audio": "./data/days/2026-12-30/audio/extra1.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 3.8416667,
+            "text": "I usually run errands on my way home from work."
+          }
+        ]
+      },
+      {
+        "level": "L2",
+        "text": "Local groups provide support for families who have just moved here.",
+        "zh": "本地团体为刚搬来的家庭提供支持。",
+        "keywords": [
+          "provide support for"
+        ],
+        "audio": "./data/days/2026-12-30/audio/extra2.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 4.7166667,
+            "text": "Local groups provide support for families who have just moved here."
+          }
+        ]
+      },
+      {
+        "level": "L2",
+        "text": "Our team had one afternoon to come up with a cheaper design.",
+        "zh": "我们小组只有一个下午想出成本更低的设计。",
+        "keywords": [
+          "come up with"
+        ],
+        "audio": "./data/days/2026-12-30/audio/extra3.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 4.313889,
+            "text": "Our team had one afternoon to come up with a cheaper design."
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "run errands",
+        "meaning": "办日常杂事",
+        "example": "I usually run errands on my way home from work.",
+        "exampleZh": "我通常在下班回家的路上顺便办些杂事。",
+        "upgrade": {
+          "basic": "do a few jobs in town",
+          "advanced": "run a few errands in town"
+        },
+        "tip": "多项小事用复数，单项可说 run an errand。",
+        "soundTip": "run 的 /n/ 与 errands 开头的元音连读，留意末尾的复数音。",
+        "kind": "搭配"
+      },
+      {
+        "phrase": "provide support for",
+        "meaning": "为……提供支持",
+        "example": "Local groups provide support for families who have just moved here.",
+        "exampleZh": "本地团体为刚搬来的家庭提供支持。",
+        "upgrade": {
+          "basic": "help new families",
+          "advanced": "provide support for newly arrived families"
+        },
+        "tip": "表示给某人提供帮助，也可以说 provide someone with support。",
+        "soundTip": "support 第一音节常弱读，for 在 families 前通常读 /fə/ 或 /fər/。",
+        "kind": "搭配"
+      },
+      {
+        "phrase": "come up with",
+        "meaning": "想出，提出（主意、办法）",
+        "example": "Our team had one afternoon to come up with a cheaper design.",
+        "tip": "主语通常是提出办法的人，with 后接 an idea、a solution 等。",
+        "kind": "短语动词",
+        "exampleZh": "我们小组只有一个下午想出成本更低的设计。",
+        "upgrade": {
+          "basic": "think of",
+          "advanced": "come up with an alternative"
+        },
+        "soundTip": "come 的 /m/ 与 up 连读，with 通常较轻。"
+      },
+      {
+        "phrase": "test a hypothesis",
+        "meaning": "检验假设",
+        "example": "Students used a simple experiment to test a hypothesis about light.",
+        "exampleZh": "学生通过一个简单实验检验有关光的假设。",
+        "upgrade": {
+          "basic": "check an idea",
+          "advanced": "test a scientific hypothesis"
+        },
+        "tip": "hypothesis 是单数，复数写作 hypotheses，结尾读音也有变化。",
+        "soundTip": "test 的 /t/ 常与弱读的 a 连起来，hypothesis 重读第二音节。",
+        "kind": "搭配"
+      },
+      {
+        "phrase": "bridge the gap",
+        "meaning": "缩小差距",
+        "example": "Free lessons can help bridge the gap between rich and poor students.",
+        "exampleZh": "免费课程能帮助缩小贫困学生与富裕学生的差距。",
+        "upgrade": {
+          "basic": "reduce the difference",
+          "advanced": "bridge the gap between the two groups"
+        },
+        "tip": "指出双方时用 between A and B，避免把 and 换成 to。",
+        "soundTip": "bridge 的 /dʒ/ 紧接 the 的 /ð/，the 通常弱读 /ðə/。",
+        "kind": "搭配"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Word Atlas · 词卡选编，节选例句、同根词及用法对照，调整字段并另行标注考试方向",
+      "url": "https://github.com/designfuchen/word-atlas",
+      "author": "Word Atlas contributors",
+      "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    }
+  ]
+}

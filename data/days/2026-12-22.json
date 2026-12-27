@@ -1,0 +1,585 @@
+{
+  "date": "2026-12-22",
+  "title": "Sharing a Flat",
+  "theme": "合租生活",
+  "recommendedLevel": "L3",
+  "vocab": [
+    {
+      "word": "rent",
+      "phonetic": "/rent/",
+      "meaning": "n. 房租；v. 租用，出租",
+      "example": "We pay the rent on the first day of each month.",
+      "collocations": [
+        "monthly rent",
+        "rent a flat"
+      ],
+      "source": "CET-6",
+      "family": [
+        "rental",
+        "renter",
+        "rented"
+      ],
+      "contrast": "rent a flat 表示租入，rent out a flat 表示出租。"
+    },
+    {
+      "word": "deposit",
+      "phonetic": "/dɪˈpɒzɪt/",
+      "meaning": "n. 押金；定金；存款",
+      "example": "I had to save enough for a deposit before I could move in.",
+      "collocations": [
+        "a security deposit",
+        "pay a deposit"
+      ],
+      "source": "CET-6",
+      "family": [
+        "depositor",
+        "deposited",
+        "redeposit"
+      ],
+      "contrast": "押金是 a security deposit；第一期租金是 the first month's rent。"
+    },
+    {
+      "word": "tenant",
+      "phonetic": "/ˈtenənt/",
+      "meaning": "n. 租户，房客",
+      "example": "Each tenant has a key to the shared front door.",
+      "collocations": [
+        "a new tenant",
+        "a prospective tenant"
+      ],
+      "source": "IELTS",
+      "family": [
+        "tenancy",
+        "subtenant",
+        "co-tenant"
+      ],
+      "contrast": "tenant 是租客，landlord 是房东。"
+    },
+    {
+      "word": "landlord",
+      "phonetic": "/ˈlændlɔːd/",
+      "meaning": "n. 房东，出租人",
+      "example": "Our landlord sent someone to fix the leaking tap.",
+      "collocations": [
+        "a private landlord",
+        "contact the landlord"
+      ],
+      "source": "CET-6",
+      "family": [
+        "landlady",
+        "landlordism",
+        "absentee landlord"
+      ],
+      "contrast": "landlord 是出租人，owner 是所有人，不一定对外出租。"
+    },
+    {
+      "word": "affordable",
+      "phonetic": "/əˈfɔːdəbl/",
+      "meaning": "adj. 负担得起的，价格适中的",
+      "example": "Sharing the flat makes the rent more affordable for both of us.",
+      "collocations": [
+        "affordable housing",
+        "at an affordable price"
+      ],
+      "source": "IELTS",
+      "family": [
+        "afford",
+        "affordability",
+        "unaffordable"
+      ],
+      "contrast": "affordable 表示负担得起，比 cheap 更少带质量低的暗示。"
+    },
+    {
+      "word": "expense",
+      "phonetic": "/ɪkˈspens/",
+      "meaning": "n. 开支，费用",
+      "example": "Rent is my biggest monthly expense.",
+      "collocations": [
+        "living expenses",
+        "share the expense"
+      ],
+      "source": "CET-6",
+      "family": [
+        "expensive",
+        "inexpensive",
+        "expenditure"
+      ],
+      "contrast": "expense 是开支，expensive 是形容价格高的词。"
+    },
+    {
+      "word": "privacy",
+      "phonetic": "/ˈprɪvəsi/",
+      "meaning": "n. 隐私；独处的空间",
+      "example": "I close my door when I need a little privacy.",
+      "collocations": [
+        "respect someone's privacy",
+        "a lack of privacy"
+      ],
+      "source": "CET-6",
+      "family": [
+        "private",
+        "privately",
+        "privatisation"
+      ],
+      "contrast": "privacy 是私人空间或隐私，secrecy 是保密。"
+    },
+    {
+      "word": "housework",
+      "phonetic": "/ˈhaʊswɜːk/",
+      "meaning": "n. 家务劳动",
+      "example": "We divide the housework according to our work schedules.",
+      "collocations": [
+        "do the housework",
+        "share the housework"
+      ],
+      "source": "CET-6",
+      "family": [
+        "household",
+        "housekeeping"
+      ],
+      "contrast": "housework 是家务，homework 是课后作业。两者一般均不可数。"
+    },
+    {
+      "word": "boundary",
+      "phonetic": "/ˈbaʊndəri/",
+      "meaning": "n. 界限，边界",
+      "example": "We agreed on a clear boundary between shared and private spaces.",
+      "collocations": [
+        "set boundaries",
+        "a clear boundary"
+      ],
+      "source": "IELTS",
+      "family": [
+        "bound",
+        "boundaries",
+        "boundaryless"
+      ],
+      "contrast": "boundary 强调界限，border 常指国界或地区边界。"
+    },
+    {
+      "word": "negotiate",
+      "phonetic": "/nɪˈɡəʊʃieɪt/",
+      "meaning": "v. 商议，协商",
+      "example": "We managed to negotiate a lower rent in return for a longer lease.",
+      "collocations": [
+        "negotiate a contract",
+        "negotiate with the owner"
+      ],
+      "source": "IELTS",
+      "family": [
+        "negotiation",
+        "negotiator",
+        "negotiable"
+      ],
+      "contrast": "与人协商说 negotiate with someone；着重讨价还价可用 bargain。"
+    },
+    {
+      "word": "accommodation",
+      "phonetic": "/əˌkɒməˈdeɪʃən/",
+      "meaning": "n. 住处，住宿",
+      "example": "Finding accommodation near the campus took longer than I expected.",
+      "collocations": [
+        "student accommodation",
+        "temporary accommodation"
+      ],
+      "source": "IELTS",
+      "family": [
+        "accommodate",
+        "accommodating",
+        "accommodated"
+      ],
+      "contrast": "英式英语中的 accommodation 泛指住处，单个房间用 a room。"
+    },
+    {
+      "word": "maintenance",
+      "phonetic": "/ˈmeɪntənəns/",
+      "meaning": "n. 维护，维修",
+      "example": "We report maintenance issues through a form on the building's website.",
+      "collocations": [
+        "routine maintenance",
+        "maintenance costs"
+      ],
+      "source": "IELTS",
+      "family": [
+        "maintain",
+        "maintainable",
+        "maintainability"
+      ],
+      "contrast": "routine maintenance 是日常保养，emergency repairs 是紧急抢修。"
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "move in",
+      "meaning": "搬入，迁入",
+      "example": "I had to buy a desk before I could move in.",
+      "tip": "搬进某个地点用 move into a flat，和某人同住用 move in with someone。",
+      "kind": "短语动词",
+      "upgrade": {
+        "basic": "start living there",
+        "advanced": "move into the flat"
+      },
+      "soundTip": "move 的 /v/ 连到 in，可听成 /muːvɪn/。",
+      "exampleZh": "搬进去之前我得先买一张书桌。"
+    },
+    {
+      "phrase": "move out",
+      "meaning": "搬出，迁走",
+      "example": "We need to empty the fridge before we move out.",
+      "tip": "说清搬离的地点时用 move out of the flat。",
+      "kind": "短语动词",
+      "upgrade": {
+        "basic": "leave the flat",
+        "advanced": "vacate the flat"
+      },
+      "soundTip": "move 的 /v/ 连到 out 的 /aʊ/，注意不要误听成 move in。",
+      "exampleZh": "搬走前我们得把冰箱清空。"
+    },
+    {
+      "phrase": "sort out",
+      "meaning": "解决，处理好",
+      "example": "We managed to sort out the problem with the electricity bill.",
+      "tip": "代词放中间，如 sort it out。正式表达可用 resolve the issue。",
+      "kind": "短语动词",
+      "upgrade": {
+        "basic": "fix the problem",
+        "advanced": "resolve the issue"
+      },
+      "soundTip": "sort 末尾 /t/ 连到 out，在部分美音里会变成轻弹音。",
+      "exampleZh": "我们设法解决了电费账单的问题。"
+    },
+    {
+      "phrase": "split the bill",
+      "meaning": "分摊账单",
+      "example": "We split the bill equally when we order dinner together.",
+      "tip": "均摊可加 equally 或说 split the bill three ways，表示三个人分摊。",
+      "kind": "搭配",
+      "upgrade": {
+        "basic": "pay equal shares",
+        "advanced": "split the bill equally"
+      },
+      "soundTip": "the 非重读时常读 /ðə/，重音落在 split 和 bill。",
+      "exampleZh": "一起点晚餐时，我们把账单平分。"
+    },
+    {
+      "phrase": "take turns",
+      "meaning": "轮流",
+      "example": "We take turns cleaning the bathroom each week.",
+      "tip": "可接动名词或 to do，如 take turns to cook。",
+      "kind": "搭配",
+      "upgrade": {
+        "basic": "do it one after another",
+        "advanced": "take turns doing it"
+      },
+      "soundTip": "take 尾音 /k/ 在 /t/ 前常不完全爆破，听清 turns 的 /z/。",
+      "exampleZh": "我们每周轮流打扫卫生间。"
+    },
+    {
+      "phrase": "set ground rules",
+      "meaning": "定下基本规则",
+      "example": "It helps to set ground rules before anyone moves in.",
+      "tip": "针对某一方面制定规则时可说 set ground rules for guests。",
+      "kind": "搭配",
+      "upgrade": {
+        "basic": "make some rules",
+        "advanced": "establish ground rules"
+      },
+      "soundTip": "ground 尾音 /d/ 在 rules 前可能很轻，注意 rules 的复数音。",
+      "exampleZh": "在有人搬进来之前先定下基本规则会很有帮助。"
+    },
+    {
+      "phrase": "cover the cost of",
+      "meaning": "支付……的费用",
+      "example": "I work on Saturdays to cover the cost of my share of the rent.",
+      "tip": "of 后接名词或动名词，可用 cover the costs of 表示多项费用。",
+      "kind": "搭配",
+      "upgrade": {
+        "basic": "pay for",
+        "advanced": "cover the cost of"
+      },
+      "soundTip": "the 和 of 分别常弱读 /ðə/ 和 /əv/。",
+      "exampleZh": "我周六打工，赚取自己应付的那份房租。"
+    },
+    {
+      "phrase": "get along with",
+      "meaning": "与……相处融洽",
+      "example": "I get along with both of my flatmates despite our different schedules.",
+      "tip": "英式口语也常用 get on with someone。",
+      "kind": "短语动词",
+      "upgrade": {
+        "basic": "be friendly with",
+        "advanced": "maintain a good relationship with"
+      },
+      "soundTip": "get 末尾的 /t/ 连入 along 的轻读音节，with 通常不重读。",
+      "exampleZh": "尽管作息不同，我和两位室友都相处得很好。"
+    }
+  ],
+  "listening": [
+    {
+      "level": "L1",
+      "text": "We take turns cooking dinner each night.",
+      "zh": "我们每天晚上轮流做饭。",
+      "keywords": [
+        "take turns",
+        "cooking dinner"
+      ],
+      "audio": "./data/days/2026-12-22/audio/L1.mp3",
+      "newWords": [],
+      "structure": "简单陈述句与动名词短语",
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 3.7687499,
+          "text": "We take turns cooking dinner each night."
+        }
+      ]
+    },
+    {
+      "level": "L2",
+      "text": "Our landlord gave us a spare key just before we moved in.",
+      "zh": "我们搬进去之前，房东给了我们一把备用钥匙。",
+      "keywords": [
+        "a spare key",
+        "moved in"
+      ],
+      "audio": "./data/days/2026-12-22/audio/L2.mp3",
+      "newWords": [
+        "landlord"
+      ],
+      "structure": "双宾语与时间状语从句",
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 4.5083334,
+          "text": "Our landlord gave us a spare key just before we moved in."
+        }
+      ]
+    },
+    {
+      "level": "L3",
+      "text": "When we order a meal together, we usually split the bill and take turns collecting the food.",
+      "zh": "我们一起点餐时，通常会均摊费用，轮流去取餐。",
+      "keywords": [
+        "split the bill",
+        "take turns",
+        "collecting the food"
+      ],
+      "audio": "./data/days/2026-12-22/audio/L3.mp3",
+      "newWords": [
+        "split",
+        "collecting"
+      ],
+      "structure": "时间状语从句与并列谓语",
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 5.6125,
+          "text": "When we order a meal together, we usually split the bill and take turns collecting the food."
+        }
+      ]
+    },
+    {
+      "level": "L4",
+      "text": "The first thing we did after signing the lease was to set ground rules for visitors so that everyone could enjoy some privacy.",
+      "zh": "签完租约后，我们做的第一件事就是给访客定下基本规则，让每个人都能有些私人空间。",
+      "keywords": [
+        "signing the lease",
+        "set ground rules",
+        "enjoy some privacy"
+      ],
+      "audio": "./data/days/2026-12-22/audio/L4.mp3",
+      "newWords": [
+        "lease",
+        "visitors",
+        "privacy"
+      ],
+      "structure": "省略关系代词的定语从句、不定式表语与目的状语从句",
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 6.8476193,
+          "text": "The first thing we did after signing the lease was to set ground rules for visitors so that everyone could enjoy some privacy."
+        }
+      ]
+    },
+    {
+      "level": "L5",
+      "text": "Although sharing accommodation can reduce living expenses, tenants who fail to agree on how to divide household chores may find that minor disagreements gradually develop into serious conflicts.",
+      "zh": "合租虽然能减少生活开支，但租户如果没能就如何分担家务达成一致，可能会发现小分歧逐渐演变成严重冲突。",
+      "keywords": [
+        "sharing accommodation",
+        "living expenses",
+        "household chores",
+        "serious conflicts"
+      ],
+      "audio": "./data/days/2026-12-22/audio/L5.mp3",
+      "newWords": [
+        "accommodation",
+        "expenses",
+        "tenants",
+        "chores",
+        "disagreements",
+        "conflicts"
+      ],
+      "structure": "让步状语从句、定语从句与宾语从句",
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 10.5045452,
+          "text": "Although sharing accommodation can reduce living expenses, tenants who fail to agree on how to divide household chores may find that minor disagreements gradually develop into serious conflicts."
+        }
+      ]
+    }
+  ],
+  "speaking": {
+    "part": 1,
+    "topic": "Would you prefer to live alone or share a flat with someone?",
+    "points": [
+      "直接说明偏好",
+      "给出一条经济或生活上的理由",
+      "说明让你住得舒心的条件"
+    ],
+    "chunks": [
+      "share a flat",
+      "get along with",
+      "take turns",
+      "a bit of privacy"
+    ],
+    "sample": "I'd prefer to share a flat with someone I get along with. We could take turns cooking, which would save us both a lot of time on busy evenings. I'd still want a room of my own, though, because I like a bit of privacy when I'm working."
+  },
+  "writing": {
+    "task": "IELTS Task 2 微段落 · 用 60–120 词说明合租大学生可以怎样避免家务分工引发的冲突。提出一个办法，解释作用，再举例。",
+    "targets": [
+      "set ground rules",
+      "move in",
+      "take turns"
+    ],
+    "sample": "Students who plan to share a flat should set ground rules for household chores before they move in. A clear arrangement helps prevent arguments because everyone knows what to expect. For instance, three flatmates could take turns cleaning the kitchen and agree to swap days during exam week. This would make it easier for busy students to meet their responsibilities without leaving all the work to one person.",
+    "checklist": [
+      "提出避免家务冲突的具体做法",
+      "用原因和例子解释分工怎样减少争执",
+      "三个词块都已使用，take turns 后动词形式正确",
+      "检查定语从句的主谓一致以及情态动词后的原形"
+    ]
+  },
+  "category": "life",
+  "extraPool": {
+    "listening": [
+      {
+        "level": "L2",
+        "text": "My neighbours look after my cat whenever I travel for work.",
+        "zh": "每次出差时，邻居都会帮我照顾猫。",
+        "keywords": [
+          "look after"
+        ],
+        "audio": "./data/days/2026-12-22/audio/extra1.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 4.4944445,
+            "text": "My neighbours look after my cat whenever I travel for work."
+          }
+        ]
+      },
+      {
+        "level": "L2",
+        "text": "I called the office to find out when the results would be available.",
+        "zh": "我给办公室打了电话，想知道什么时候能查成绩。",
+        "keywords": [
+          "find out"
+        ],
+        "audio": "./data/days/2026-12-22/audio/extra2.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 4.4666667,
+            "text": "I called the office to find out when the results would be available."
+          }
+        ]
+      },
+      {
+        "level": "L3",
+        "text": "I can put up with a little noise during the day, but not at midnight.",
+        "zh": "白天有点吵我能忍，但半夜就不行。",
+        "keywords": [
+          "put up with"
+        ],
+        "audio": "./data/days/2026-12-22/audio/extra3.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 4.425,
+            "text": "I can put up with a little noise during the day, but not at midnight."
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "look after",
+        "meaning": "照看，照料",
+        "example": "My neighbours look after my cat whenever I travel for work.",
+        "tip": "照料某人可换成 take care of someone，代词放在 after 之后。",
+        "kind": "短语动词",
+        "exampleZh": "每次出差时，邻居都会帮我照顾猫。",
+        "upgrade": {
+          "basic": "take care of",
+          "advanced": "look after"
+        },
+        "soundTip": "look 末尾 /k/ 连到 after 的元音。"
+      },
+      {
+        "phrase": "find out",
+        "meaning": "查明，得知",
+        "example": "I called the office to find out when the results would be available.",
+        "tip": "间接问句用陈述语序，例如 find out where the room is。",
+        "kind": "短语动词",
+        "exampleZh": "我给办公室打了电话，想知道什么时候能查成绩。",
+        "upgrade": {
+          "basic": "learn more",
+          "advanced": "obtain information"
+        },
+        "soundTip": "find 的 /d/ 连到 out，在快语中可能很轻。"
+      },
+      {
+        "phrase": "put up with",
+        "meaning": "忍受，容忍",
+        "example": "I can put up with a little noise during the day, but not at midnight.",
+        "tip": "后接名词或动名词，如 put up with waiting。正式表达可用 tolerate。",
+        "kind": "短语动词",
+        "exampleZh": "白天有点吵我能忍，但半夜就不行。",
+        "upgrade": {
+          "basic": "stand",
+          "advanced": "tolerate"
+        },
+        "soundTip": "put 的 /t/ 连到 up，with 通常轻读。"
+      },
+      {
+        "phrase": "run out of",
+        "meaning": "用完，耗尽",
+        "example": "We may run out of paper before we finish printing the reports.",
+        "tip": "人作主语用 run out of paper，物作主语可说 the paper runs out。",
+        "kind": "短语动词",
+        "exampleZh": "在报告全部打印完之前，我们可能就没纸了。",
+        "upgrade": {
+          "basic": "have no paper left",
+          "advanced": "run out of paper"
+        },
+        "soundTip": "run 的 /n/ 连到 out，of 常弱读成 /əv/。"
+      },
+      {
+        "phrase": "deal with",
+        "meaning": "处理，应对",
+        "example": "We take turns to deal with customer enquiries at the front desk.",
+        "tip": "处理某事用 deal with something，问处理方式常用 how。",
+        "kind": "短语动词",
+        "exampleZh": "我们轮流在前台处理顾客咨询。",
+        "upgrade": {
+          "basic": "handle a problem",
+          "advanced": "address an issue"
+        },
+        "soundTip": "deal 中的 /l/ 会滑向 with 的 /w/，中间不要添元音。"
+      }
+    ]
+  }
+}

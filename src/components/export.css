@@ -1,0 +1,107 @@
+.exports .practice {
+  gap: 14px;
+}
+.exports .export-panel h2 {
+  font-size: 19px;
+}
+.delivery {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr 1fr;
+  gap: 9px;
+}
+.delivery button {
+  padding-inline: 6px;
+  gap: 6px;
+  font-size: 15px;
+}
+.lesson-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 16px 18px;
+  color: var(--green);
+  border-radius: 14px;
+  background: #e8f4eb;
+}
+.lesson-link h3 {
+  font-size: 19px;
+  color: var(--ink);
+  margin-top: 2px;
+}
+.lesson-link:focus-within {
+  outline: 3px solid #51ab84;
+}
+.lesson-link span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 14px;
+}
+.lesson-link span:last-child {
+  flex-shrink: 0;
+  font-weight: 600;
+}
+.preview {
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+  color: var(--muted);
+}
+.preview summary {
+  padding-top: 14px;
+  min-height: 44px;
+}
+.preview pre {
+  margin-top: 10px;
+  max-height: 40dvh;
+  overflow: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font: inherit;
+  line-height: 1.7;
+}
+.missed,
+.file-feedback {
+  padding: 10px 13px;
+  color: #28634c;
+  background: #f2f7f1;
+  border-radius: 10px;
+  font-size: 14px;
+}
+.missed {
+  color: #805518;
+  background: #fff6e2;
+}
+.history-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  font-size: 13px;
+  text-align: center;
+  color: #587566;
+  margin: 10px 0;
+}
+.history-grid strong {
+  font-size: 19px;
+  color: var(--ink);
+  display: block;
+}
+@media (max-width: 370px) {
+  .delivery {
+    gap: 5px;
+  }
+  .delivery button {
+    font-size: 14px;
+    gap: 4px;
+    padding-inline: 3px;
+  }
+  .delivery button svg {
+    width: 15px;
+  }
+  .lesson-link {
+    padding: 12px;
+  }
+  .exports .practice {
+    gap: 11px;
+  }
+}

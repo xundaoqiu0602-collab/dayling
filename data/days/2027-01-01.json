@@ -1,0 +1,587 @@
+{
+  "theme": "维修还是换新",
+  "title": "Repair or Replace",
+  "recommendedLevel": "L2",
+  "phrases": [
+    {
+      "phrase": "check the warranty",
+      "meaning": "查看保修条款",
+      "tip": "在保修期内用 under warranty",
+      "soundTip": "非重读的 the 可弱读为 /ðə/。慢放时先听清它，再连读整组。",
+      "example": "You should check the warranty first.",
+      "exampleZh": "你应该先查看保修条款。",
+      "upgrade": {
+        "basic": "check the repair cover",
+        "advanced": "check the warranty"
+      },
+      "kind": "搭配"
+    },
+    {
+      "phrase": "obtain a repair quote",
+      "meaning": "获取维修报价",
+      "tip": "quote 在此作可数名词",
+      "soundTip": "非重读的 a 可弱读为 /ə/。慢放时先听清它，再连读整组。",
+      "example": "How long does it take to obtain a repair quote?",
+      "exampleZh": "获取维修报价需要多长时间？",
+      "upgrade": {
+        "basic": "ask how much repairs cost",
+        "advanced": "obtain a repair quote"
+      },
+      "kind": "搭配"
+    },
+    {
+      "phrase": "extend the product's lifespan",
+      "meaning": "延长产品寿命",
+      "tip": "lifespan 写成一个词",
+      "soundTip": "非重读的 the 可弱读为 /ðə/。慢放时先听清它，再连读整组。",
+      "example": "Replacing a worn part can extend the product's lifespan by several years.",
+      "exampleZh": "更换磨损的零件可以让产品寿命延长好几年。",
+      "upgrade": {
+        "basic": "make the product last longer",
+        "advanced": "extend the product's lifespan"
+      },
+      "kind": "搭配"
+    },
+    {
+      "phrase": "make up for",
+      "meaning": "弥补，补偿",
+      "example": "An extra day off would make up for the weekend we spent at work.",
+      "tip": "for 后接需要弥补的损失，如 make up for lost time。",
+      "kind": "短语动词",
+      "exampleZh": "多休息一天就能弥补我们周末加班的时间。",
+      "upgrade": {
+        "basic": "balance out",
+        "advanced": "compensate for"
+      },
+      "soundTip": "make 的 /k/ 连到 up，for 在辅音前多半轻读。"
+    },
+    {
+      "phrase": "set up",
+      "meaning": "建立，设立",
+      "example": "Two students decided to set up a reading group for new arrivals.",
+      "tip": "表示成立组织时可替换为 establish，代词用 set it up。",
+      "kind": "短语动词",
+      "exampleZh": "两名学生决定为新生组建一个读书小组。",
+      "upgrade": {
+        "basic": "start a group",
+        "advanced": "establish a group"
+      },
+      "soundTip": "set 的 /t/ 与 up 连读，接 a 时 /p/ 也会向后连。"
+    },
+    {
+      "phrase": "turn down",
+      "meaning": "拒绝（机会、请求）",
+      "example": "I had to turn down the offer because the hours clashed with my classes.",
+      "tip": "代词放中间，如 turn it down。正式写作中可用 decline an offer。",
+      "kind": "短语动词",
+      "exampleZh": "因为工作时间与课程冲突，我不得不拒绝这份工作邀请。",
+      "upgrade": {
+        "basic": "say no to",
+        "advanced": "decline an offer"
+      },
+      "soundTip": "turn 尾音 /n/ 直接过渡到 down 的 /d/。"
+    },
+    {
+      "phrase": "hand in",
+      "meaning": "提交，上交",
+      "example": "We have to hand in a short report by noon on Friday.",
+      "tip": "可说 hand it in，正式表达可用 submit。",
+      "kind": "短语动词",
+      "exampleZh": "我们周五中午前得交一份简短报告。",
+      "upgrade": {
+        "basic": "give in my work",
+        "advanced": "submit my report"
+      },
+      "soundTip": "hand 的 /d/ 与 in 的 /ɪ/ 相连。"
+    },
+    {
+      "phrase": "bring up",
+      "meaning": "提出（话题、问题）",
+      "example": "Could you bring up the cost of textbooks at the next meeting?",
+      "tip": "代词置中，如 bring it up。正式表达可用 raise an issue。",
+      "kind": "短语动词",
+      "exampleZh": "下次开会时，你能提一下教材费用的问题吗？",
+      "upgrade": {
+        "basic": "talk about",
+        "advanced": "raise an issue"
+      },
+      "soundTip": "bring 尾音是鼻音 /ŋ/，直接连入 up。"
+    }
+  ],
+  "listening": [
+    {
+      "level": "L1",
+      "text": "You should check the warranty first.",
+      "zh": "你应该先查看保修条款。",
+      "keywords": [
+        "check the warranty"
+      ],
+      "audio": "./data/days/2027-01-01/audio/L1.mp3",
+      "structure": "情态动词表达建议",
+      "newWords": [],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 3.3312499,
+          "text": "You should check the warranty first."
+        }
+      ]
+    },
+    {
+      "level": "L2",
+      "text": "How long does it take to obtain a repair quote?",
+      "zh": "获取维修报价需要多长时间？",
+      "keywords": [
+        "obtain a repair quote"
+      ],
+      "audio": "./data/days/2027-01-01/audio/L2.mp3",
+      "structure": "特殊疑问句与形式主语",
+      "newWords": [
+        "obtain"
+      ],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 3.5916667,
+          "text": "How long does it take to obtain a repair quote?"
+        }
+      ]
+    },
+    {
+      "level": "L3",
+      "text": "Replacing a worn part can extend the product's lifespan by several years.",
+      "zh": "更换磨损的零件可以让产品寿命延长好几年。",
+      "keywords": [
+        "extend the product's lifespan"
+      ],
+      "audio": "./data/days/2027-01-01/audio/L3.mp3",
+      "structure": "动名词主语与 by 表示变化幅度",
+      "newWords": [
+        "replacing",
+        "lifespan"
+      ],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 5.0,
+          "text": "Replacing a worn part can extend the product's lifespan by several years."
+        }
+      ]
+    },
+    {
+      "level": "L4",
+      "text": "By the time I thought to check the warranty, I had already paid a technician to repair my electric kettle.",
+      "zh": "等我想起查看保修条款时，我已经付钱请技术人员修好了电水壶。",
+      "keywords": [
+        "check the warranty"
+      ],
+      "audio": "./data/days/2027-01-01/audio/L4.mp3",
+      "structure": "时间状语和过去完成时",
+      "newWords": [
+        "technician",
+        "warranty",
+        "electric"
+      ],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 6.0976193,
+          "text": "By the time I thought to check the warranty, I had already paid a technician to repair my electric kettle."
+        }
+      ]
+    },
+    {
+      "level": "L5",
+      "text": "Before deciding whether to replace a faulty appliance, it is worth taking a few minutes to obtain a repair quote from a technician who specialises in that particular brand.",
+      "zh": "在决定是否更换故障电器之前，值得花几分钟向专修该品牌的技术人员获取维修报价。",
+      "keywords": [
+        "obtain a repair quote"
+      ],
+      "audio": "./data/days/2027-01-01/audio/L5.mp3",
+      "structure": "动名词、间接疑问和定语从句",
+      "newWords": [
+        "specialises",
+        "technician",
+        "particular",
+        "appliance"
+      ],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 9.0386361,
+          "text": "Before deciding whether to replace a faulty appliance, it is worth taking a few minutes to obtain a repair quote from a technician who specialises in that particular brand."
+        }
+      ]
+    }
+  ],
+  "speaking": {
+    "part": 1,
+    "topic": "Do you usually repair household items or buy new ones?",
+    "points": [
+      "说清考虑是否修理水壶的背景",
+      "解释为什么要查看保修条款并获取维修报价",
+      "举例说明怎样延长产品寿命"
+    ],
+    "chunks": [
+      "check the warranty",
+      "obtain a repair quote",
+      "extend the product's lifespan"
+    ],
+    "sample": "I'd rather repair them if I can. I always check the warranty and, if it's expired, obtain a repair quote. Sometimes a simple fix can extend the product's lifespan by years, which saves money as well as materials."
+  },
+  "writing": {
+    "task": "IELTS Task 2 微段落 · 用 60–120 词阐述商家可以怎样帮助消费者优先考虑维修，并举一个家用电器的例子。",
+    "targets": [
+      "check the warranty",
+      "obtain a repair quote",
+      "extend the product's lifespan"
+    ],
+    "sample": "Retailers could make repair a more attractive option by providing clear information after a sale. For example, a shop selling kettles could print a service number on every receipt. Customers could call to check the warranty and obtain a repair quote before buying a replacement. If a small repair could extend the product's lifespan by several years, many households would have a good reason to keep it.",
+    "checklist": [
+      "完整回应任务并交代具体情境",
+      "用连接词交代步骤、对比或原因",
+      "三个目标词块都自然融入句子",
+      "核对主谓一致、时态与单复数"
+    ]
+  },
+  "date": "2027-01-01",
+  "sceneId": "life01",
+  "category": "life",
+  "vocab": [
+    {
+      "word": "quote",
+      "phonetic": "/kwəʊt/",
+      "meaning": "v. 引用；引述；报价 / n. 引文；报价",
+      "example": "Could you give me a written quote for replacing the screen?",
+      "collocations": [
+        "get a repair quote",
+        "quote a source",
+        "quote someone a price"
+      ],
+      "source": "CET-6",
+      "family": [
+        "quotation",
+        "quotable",
+        "misquote"
+      ],
+      "contrast": "维修报价可说 a repair quote。quote 作动词还可表示引用原话。"
+    },
+    {
+      "word": "obtain",
+      "phonetic": "/əbˈteɪn/",
+      "meaning": "v. 获得；取得",
+      "example": "We had to obtain a spare part directly from the manufacturer.",
+      "collocations": [
+        "obtain a replacement",
+        "obtain permission",
+        "obtain information"
+      ],
+      "source": "CET-6",
+      "family": [
+        "obtainable",
+        "unobtainable"
+      ],
+      "contrast": "近义对照 obtain / get。比get正式；常用obtain sth from sb或某机构。"
+    },
+    {
+      "word": "refund",
+      "phonetic": "/ˈriːfʌnd/",
+      "meaning": "n. 退款；退还的金额 / v. 退还款项",
+      "example": "The shop gave me a refund for the broken kettle.",
+      "collocations": [
+        "a full refund",
+        "request a refund",
+        "refund the cost"
+      ],
+      "source": "CET-6",
+      "family": [
+        "refundable",
+        "non-refundable"
+      ],
+      "contrast": "近义对照 refund / reimbursement。名词重音在前；动词读/rɪˈfʌnd/，重音在后。"
+    },
+    {
+      "word": "replacement",
+      "phonetic": "/rɪˈpleɪsmənt/",
+      "meaning": "n. 替代者；替换物；替换；更换",
+      "example": "A replacement battery costs far less than a new phone.",
+      "collocations": [
+        "a replacement battery",
+        "a replacement for",
+        "replacement parts"
+      ],
+      "source": "CET-6",
+      "family": [
+        "replace",
+        "replaceable",
+        "irreplaceable"
+      ],
+      "contrast": "近义对照 replacement / substitute。替换物常可数；替换这一过程通常不可数。"
+    },
+    {
+      "word": "budget",
+      "phonetic": "/ˈbʌdʒɪt/",
+      "meaning": "n. 预算；预算额 / v. 编制预算 / adj. 廉价的；经济型的",
+      "example": "The repair would cost twice my monthly budget for household expenses.",
+      "collocations": [
+        "a monthly budget",
+        "on a tight budget",
+        "within budget"
+      ],
+      "source": "CET-6",
+      "family": [
+        "budgeting",
+        "budgetary"
+      ],
+      "contrast": "budget for后接预计开支；on a budget指经费有限。"
+    },
+    {
+      "word": "guarantee",
+      "phonetic": "/ˌɡærənˈtiː/",
+      "meaning": "v. 保证；确保 / n. 保证；担保；保修承诺",
+      "example": "Is the washing machine still under guarantee?",
+      "collocations": [
+        "under guarantee",
+        "guarantee that",
+        "guarantee access"
+      ],
+      "source": "CET-6",
+      "family": [
+        "guaranteed",
+        "guarantor"
+      ],
+      "contrast": "近义对照 guarantee / assure。可接to do或that从句；保修期内用under guarantee。"
+    },
+    {
+      "word": "faulty",
+      "phonetic": "/ˈfɔːlti/",
+      "meaning": "adj. 有故障的；有缺陷的；错误的；有漏洞的",
+      "example": "The electrician replaced the faulty switch in our kitchen.",
+      "collocations": [
+        "faulty equipment",
+        "faulty wiring",
+        "faulty reasoning"
+      ],
+      "source": "IELTS",
+      "family": [
+        "fault",
+        "faultless"
+      ],
+      "contrast": "反义对照 faulty ↔ flawless。既可形容设备故障，也可形容推理有误。"
+    },
+    {
+      "word": "technician",
+      "phonetic": "/tekˈnɪʃən/",
+      "meaning": "n. 技术员；技师",
+      "example": "The technician replaced a broken part in our washing machine.",
+      "collocations": [
+        "laboratory technician",
+        "maintenance technician",
+        "qualified technician"
+      ],
+      "source": "IELTS",
+      "family": [
+        "technical",
+        "technically",
+        "technique"
+      ],
+      "contrast": "technician 侧重设备操作维护，不等同于 engineer。"
+    },
+    {
+      "word": "durable",
+      "phonetic": "/ˈdjʊərəbl/",
+      "meaning": "adj. 耐用的；持久的",
+      "example": "These durable boots have survived years of muddy walks.",
+      "collocations": [
+        "durable materials",
+        "durable goods",
+        "durable solution"
+      ],
+      "source": "IELTS",
+      "family": [
+        "durability",
+        "durably"
+      ],
+      "contrast": "反义对照 durable ↔ fragile。耐用品通常用复数名词durables或durable goods。"
+    },
+    {
+      "word": "damage",
+      "phonetic": "/ˈdæmɪdʒ/",
+      "meaning": "n. 损坏；损害 / v. 损坏；损害",
+      "example": "The technician checked the phone for signs of water damage.",
+      "collocations": [
+        "water damage",
+        "cause damage",
+        "damage to property"
+      ],
+      "source": "IELTS",
+      "family": [
+        "damaged",
+        "damaging"
+      ],
+      "contrast": "近义对照 damage / harm。损害用不可数damage；damages指法律赔偿金。"
+    },
+    {
+      "word": "payment",
+      "phonetic": "/ˈpeɪmənt/",
+      "meaning": "n. 付款；支付；支付的款项",
+      "example": "The shop accepts payment by card or cash.",
+      "collocations": [
+        "make a payment",
+        "payment in advance",
+        "monthly payment"
+      ],
+      "source": "IELTS",
+      "family": [
+        "pay",
+        "payable",
+        "payer"
+      ],
+      "contrast": "支付行为通常不可数；一笔款项可用a payment。"
+    },
+    {
+      "word": "investment",
+      "phonetic": "/ɪnˈvestmənt/",
+      "meaning": "n. 投资；投资款；时间或精力的投入",
+      "example": "A durable case can be a worthwhile investment for a new phone.",
+      "collocations": [
+        "a worthwhile investment",
+        "investment in infrastructure",
+        "foreign investment"
+      ],
+      "source": "IELTS",
+      "family": [
+        "invest",
+        "investor"
+      ],
+      "contrast": "通常搭配in；表示投资行为时常作不可数名词。"
+    }
+  ],
+  "extraPool": {
+    "listening": [
+      {
+        "level": "L1",
+        "text": "Can I make an appointment for Friday morning?",
+        "zh": "我能预约周五上午吗？",
+        "keywords": [
+          "make an appointment"
+        ],
+        "audio": "./data/days/2027-01-01/audio/extra1.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 3.6749999,
+            "text": "Can I make an appointment for Friday morning?"
+          }
+        ]
+      },
+      {
+        "level": "L2",
+        "text": "I always set a reminder to pay the rent.",
+        "zh": "我总会设置一个交房租的提醒。",
+        "keywords": [
+          "set a reminder"
+        ],
+        "audio": "./data/days/2027-01-01/audio/extra2.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 3.3833334,
+            "text": "I always set a reminder to pay the rent."
+          }
+        ]
+      },
+      {
+        "level": "L2",
+        "text": "I keep in touch with my former classmates by email.",
+        "zh": "我通过电子邮件与以前的同学保持联系。",
+        "keywords": [
+          "keep in touch with"
+        ],
+        "audio": "./data/days/2027-01-01/audio/extra3.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 4.0777778,
+            "text": "I keep in touch with my former classmates by email."
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "make an appointment",
+        "meaning": "预约",
+        "example": "Can I make an appointment for Friday morning?",
+        "exampleZh": "我能预约周五上午吗？",
+        "upgrade": {
+          "basic": "book a time to see the dentist",
+          "advanced": "make a dental appointment"
+        },
+        "tip": "约见某人用 with，预约某个时间用 for。",
+        "soundTip": "make 的 /k/ 连到 an，an 再与 appointment 的 /ə/ 相连。",
+        "kind": "搭配"
+      },
+      {
+        "phrase": "set a reminder",
+        "meaning": "设置提醒",
+        "example": "I always set a reminder to pay the rent.",
+        "exampleZh": "我总会设置一个交房租的提醒。",
+        "upgrade": {
+          "basic": "tell my phone to remind me",
+          "advanced": "set a reminder on my phone"
+        },
+        "tip": "提醒要做的事用 to do，提醒的时间用 for 加时刻。",
+        "soundTip": "set a 的 /t/ 会连到 /ə/，美音里这个 /t/ 有时像轻弹的 /d/。",
+        "kind": "搭配"
+      },
+      {
+        "phrase": "keep in touch with",
+        "meaning": "与……保持联系",
+        "example": "I keep in touch with my former classmates by email.",
+        "exampleZh": "我通过电子邮件与以前的同学保持联系。",
+        "upgrade": {
+          "basic": "stay in contact with friends",
+          "advanced": "maintain regular contact with friends"
+        },
+        "tip": "持续联系用 keep in touch，初次或重新联络用 get in touch。",
+        "soundTip": "keep 末尾的 /p/ 和 in 连读，touch 常比两侧的介词更清楚。",
+        "kind": "搭配"
+      },
+      {
+        "phrase": "commute to work",
+        "meaning": "上下班通勤",
+        "example": "Half of my colleagues commute to work by bus.",
+        "exampleZh": "我有一半的同事坐公交通勤。",
+        "upgrade": {
+          "basic": "go to work by bus",
+          "advanced": "commute to work by bus"
+        },
+        "tip": "commute 强调家和工作地点间的定期往返，偶尔出差用 travel for work。",
+        "soundTip": "commute 末尾和 to 起始的两个 /t/ 往往合并，to 读 /tə/。",
+        "kind": "搭配"
+      },
+      {
+        "phrase": "grow up",
+        "meaning": "长大；成长",
+        "example": "Children who grow up near the coast often learn to swim early.",
+        "exampleZh": "在海边长大的孩子常常很早就学会游泳。",
+        "upgrade": {
+          "basic": "spend one's childhood by the sea",
+          "advanced": "grow up in a coastal community"
+        },
+        "tip": "描述成长地点可用 grow up in，表示抚养孩子可用 raise a child。",
+        "soundTip": "grow 与 up 之间有自然的 /w/ 过渡，注意 up 的元音。",
+        "kind": "短语动词"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Word Atlas · 词卡选编，节选例句、同根词及用法对照，调整字段并另行标注考试方向",
+      "url": "https://github.com/designfuchen/word-atlas",
+      "author": "Word Atlas contributors",
+      "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    }
+  ]
+}

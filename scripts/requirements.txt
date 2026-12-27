@@ -1,0 +1,2 @@
+# Optional for online synthesis. The generator works with the standard library alone.
+edge-tts==7.4.2

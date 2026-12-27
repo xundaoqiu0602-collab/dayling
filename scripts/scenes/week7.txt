@@ -1,0 +1,49 @@
+语音转写校对|Checking a Transcript|recording|editing an automatic transcript|校对自动转写稿|a single missing word can reverse the meaning|漏掉一个词就可能颠倒原意
+replay the recording|重放录音|play the audio again|recording 表示录音文件
+double-check proper names|复核专有名称|check names again|专有名称常用 proper names
+correct transcription errors|纠正转写错误|fix mistakes in the text|transcription 是转写，区别于 translation
+
+电动汽车充电|Electric Car Charging|electric|planning a long electric car journey|规划电动汽车长途出行|a busy charging station can add an hour to the journey|繁忙的充电站可能让旅程延长一小时
+estimate the driving range|估算续航里程|check how far I can drive|range 在此表示续航距离
+plan charging stops|规划充电停靠点|choose where to charge|charging 作定语表用途
+allow for waiting time|把等候时间考虑在内|include time to wait|allow for 强调考虑某因素
+
+奖学金申请|Scholarship Applications|scholarship|applying for a scholarship|申请奖学金|a missing reference can delay an application|少一封推荐信可能耽误申请
+review the eligibility criteria|查看资格条件|check who can apply|criteria 是 criterion 的复数
+request a reference|索取推荐信|ask for a recommendation|request 作动词后直接接宾语
+meet the submission deadline|按时提交|send everything on time|满足截止期限用 meet a deadline
+
+创业需求验证|Testing a Business Idea|business|testing a business idea|检验创业想法|enthusiasm does not always translate into sales|热情不一定会转化为销量
+interview potential customers|访谈潜在顾客|talk to possible buyers|potential 表示潜在的
+run a small trial|开展小规模试验|try it on a small scale|trial 是试验，trail 是小路
+gauge market demand|衡量市场需求|see how much people want it|对某物的需求用 demand for
+
+重新开始跑步|Returning to Running|running|returning to running after a break|暂停一段时间后恢复跑步|an ambitious target can make progress seem slow|过高的目标会让进步显得缓慢
+start at a comfortable pace|以舒适的速度起步|start at an easy speed|速度前用 at
+record small improvements|记录细微进步|note little gains|具体的进步可用 improvements
+stay motivated over time|长期保持动力|keep wanting to continue|motivated 表人的状态，motivating 形容事物
+
+公交站点选址|Choosing a Bus Stop|stop|choosing a new bus stop location|选择新的公交站点|a shorter route can leave some residents further from a stop|线路缩短可能让一些居民离车站更远
+map walking distances|标出步行距离|show how far people walk|map 作动词表示绘制
+consider passenger demand|考虑乘客需求|think about how many people need it|consider 后不额外加 about
+improve access to transport|改善交通可达性|make transport easier to reach|access to 中 to 为介词
+
+社区口述史|Oral History Interviews|history|recording a local resident's memories|记录当地居民的回忆|a leading question can influence the answer|诱导性问题可能影响回答
+obtain informed consent|取得知情同意|ask permission after explaining|consent 通常不可数
+ask open-ended questions|提出开放式问题|ask questions with many possible answers|open-ended 作定语需要连字符
+preserve personal accounts|保留亲身叙述|keep people's own stories|account 在此指叙述，区别于账户
+
+相关与因果|Correlation and Causation|cause|explaining a statistical link|解释统计关联|a third factor may affect both variables|第三个因素可能同时影响两个变量
+examine the evidence|审视证据|look at the facts|evidence 为不可数名词
+explore alternative explanations|探讨其他解释|consider other reasons|对现象的解释用 explanation for
+avoid premature conclusions|避免过早下结论|avoid deciding too soon|premature 在此表示时机不成熟
+
+乡村流动图书馆|A Mobile Library|books|planning a mobile library service|规划流动图书馆服务|some villages have no reliable bus connection|一些村庄缺少可靠的公交连接
+identify underserved areas|找出服务不足的地区|find places that lack services|underserved 指获得服务不足的
+coordinate weekly visits|协调每周的到访安排|plan weekly stops together|coordinate with 后接协作对象
+expand access to books|扩大图书获取渠道|help more people get books|access 在此是名词，后接 to
+
+二手交易验货|Buying Second-Hand Goods|camera|buying a second-hand camera|购买二手相机|a clean exterior can hide a damaged lens|干净的外观可能掩盖镜头损坏
+inspect the lens|检查镜头|check the lens closely|lens 单数也以 s 结尾
+test the basic functions|测试基本功能|try the main features|function 在此指设备功能
+negotiate a reasonable price|协商合理价格|agree on a fair price|与某人协商用 negotiate with

@@ -1,0 +1,628 @@
+{
+  "date": "2026-12-26",
+  "title": "The Daily Commute",
+  "theme": "城市通勤",
+  "recommendedLevel": "L2",
+  "vocab": [
+    {
+      "word": "commute",
+      "phonetic": "/kəˈmjuːt/",
+      "meaning": "v. 上下班往返于两地；n. 通勤路程",
+      "example": "I commute by train three days a week.",
+      "collocations": [
+        "a long commute",
+        "commute to work",
+        "commute by train"
+      ],
+      "source": "CET-6",
+      "family": [
+        "commuter",
+        "commuting"
+      ],
+      "contrast": "commute 限于规律通勤；travel 可泛指一般出行。"
+    },
+    {
+      "word": "reliable",
+      "phonetic": "/rɪˈlaɪəbl/",
+      "meaning": "adj. 可靠的，值得信赖的",
+      "example": "The tram is slow but reliable, even in heavy rain.",
+      "collocations": [
+        "a reliable service",
+        "a reliable source"
+      ],
+      "source": "CET-6",
+      "family": [
+        "reliability",
+        "reliably",
+        "unreliable"
+      ],
+      "contrast": "reliable 指可靠的，reliant on 指依赖某人或某物。"
+    },
+    {
+      "word": "congestion",
+      "phonetic": "/kənˈdʒestʃən/",
+      "meaning": "n. 拥堵，阻塞",
+      "example": "An extra bus lane could ease congestion near the hospital.",
+      "collocations": [
+        "traffic congestion",
+        "ease congestion",
+        "a congestion charge"
+      ],
+      "source": "IELTS",
+      "family": [
+        "congest",
+        "congested",
+        "decongest"
+      ],
+      "contrast": "traffic congestion 泛指交通拥堵；a traffic jam 指具体的一次堵车。"
+    },
+    {
+      "word": "route",
+      "phonetic": "/ruːt/",
+      "meaning": "n. 路线，线路",
+      "example": "The new bus route links the campus with the railway station.",
+      "collocations": [
+        "a direct route",
+        "a bus route"
+      ],
+      "source": "CET-6",
+      "family": [
+        "reroute",
+        "routing",
+        "router"
+      ],
+      "contrast": "route 指行进路线，root 指根或起源。"
+    },
+    {
+      "word": "fare",
+      "phonetic": "/feə/",
+      "meaning": "n. 车费，票价",
+      "example": "The single fare is lower if you pay with a travel card.",
+      "collocations": [
+        "a bus fare",
+        "a rise in fares"
+      ],
+      "source": "CET-6",
+      "family": [
+        "airfare",
+        "farepayer",
+        "fare-paying"
+      ],
+      "contrast": "fare 是车船机票价，fee 多指服务费或学费。"
+    },
+    {
+      "word": "departure",
+      "phonetic": "/dɪˈpɑːtʃə/",
+      "meaning": "n. 出发，离开；发车",
+      "example": "I checked the departure time before leaving home.",
+      "collocations": [
+        "a departure board",
+        "a scheduled departure"
+      ],
+      "source": "CET-6",
+      "family": [
+        "depart",
+        "departing",
+        "departed"
+      ],
+      "contrast": "departure 是出发，arrival 是到达。机场里看 departures 和 arrivals。"
+    },
+    {
+      "word": "alternative",
+      "phonetic": "/ɔːlˈtɜːnətɪv/",
+      "meaning": "n. 替代选择；adj. 供选择的",
+      "example": "For short trips, cycling is a cheap alternative to driving.",
+      "collocations": [
+        "a practical alternative",
+        "an alternative route"
+      ],
+      "source": "IELTS",
+      "family": [
+        "alternatively",
+        "alternate",
+        "alternation"
+      ],
+      "contrast": "an alternative to 是替代方案；alternate days 指隔一天。"
+    },
+    {
+      "word": "pedestrian",
+      "phonetic": "/pəˈdestriən/",
+      "meaning": "n. 行人；adj. 供行人使用的",
+      "example": "A new pedestrian crossing makes it easier to reach the tram stop.",
+      "collocations": [
+        "a pedestrian crossing",
+        "pedestrian safety"
+      ],
+      "source": "IELTS",
+      "family": [
+        "pedestrianise",
+        "pedestrianisation",
+        "pedestrianised"
+      ],
+      "contrast": "pedestrian 是行人，passenger 是乘客。"
+    },
+    {
+      "word": "frequent",
+      "phonetic": "/ˈfriːkwənt/",
+      "meaning": "adj. 频繁的，经常发生的",
+      "example": "Buses are less frequent after nine in the evening.",
+      "collocations": [
+        "a frequent service",
+        "frequent delays"
+      ],
+      "source": "CET-6",
+      "family": [
+        "frequency",
+        "frequently",
+        "infrequent"
+      ],
+      "contrast": "frequent 强调频率高；regular 也可以只是有规律。"
+    },
+    {
+      "word": "delay",
+      "phonetic": "/dɪˈleɪ/",
+      "meaning": "n. 延误；v. 推迟",
+      "example": "A ten-minute delay meant I missed the last train home.",
+      "collocations": [
+        "a long delay",
+        "without delay"
+      ],
+      "source": "CET-6",
+      "family": [
+        "delayed",
+        "delaying"
+      ],
+      "contrast": "delay doing 表示推迟做，late 用来描述迟到的状态。"
+    },
+    {
+      "word": "infrastructure",
+      "phonetic": "/ˈɪnfrəstrʌktʃə/",
+      "meaning": "n. 基础设施",
+      "example": "Better cycling infrastructure could encourage more people to ride to work.",
+      "collocations": [
+        "transport infrastructure",
+        "invest in infrastructure"
+      ],
+      "source": "IELTS",
+      "family": [
+        "infrastructural",
+        "structure",
+        "structural"
+      ],
+      "contrast": "infrastructure 指基础设施整体；facility 可指某个具体设施。"
+    },
+    {
+      "word": "emission",
+      "phonetic": "/ɪˈmɪʃən/",
+      "meaning": "n. 排放；排放物",
+      "example": "The city plans to tighten emission standards for diesel buses.",
+      "collocations": [
+        "emission standards",
+        "reduce carbon emissions"
+      ],
+      "source": "IELTS",
+      "family": [
+        "emit",
+        "emitter",
+        "emitted"
+      ],
+      "contrast": "carbon emissions 表示碳排放；mission 是任务或使命。"
+    },
+    {
+      "word": "flexibility",
+      "phonetic": "/ˌfleksəˈbɪləti/",
+      "meaning": "n. 灵活性，弹性",
+      "example": "My new job gives me the flexibility to travel outside peak hours.",
+      "collocations": [
+        "greater flexibility",
+        "offer flexibility"
+      ],
+      "source": "IELTS",
+      "family": [
+        "flexible",
+        "flexibly",
+        "inflexible"
+      ],
+      "contrast": "flexibility 指可调整的余地，flexible 是形容词。"
+    },
+    {
+      "word": "suburb",
+      "phonetic": "/ˈsʌbɜːb/",
+      "meaning": "n. 郊区，城郊住宅区",
+      "example": "I live in a quiet suburb about twenty minutes from the city centre by train.",
+      "collocations": [
+        "a residential suburb",
+        "in the suburbs"
+      ],
+      "source": "CET-6",
+      "family": [
+        "suburban",
+        "suburbanisation",
+        "suburbia"
+      ],
+      "contrast": "suburb 指郊区住宅区；outskirts 指城市边缘，通常用复数。"
+    },
+    {
+      "word": "capacity",
+      "phonetic": "/kəˈpæsəti/",
+      "meaning": "n. 容量；运力；能力",
+      "example": "Adding an extra carriage would increase the capacity of each train.",
+      "collocations": [
+        "passenger capacity",
+        "at full capacity"
+      ],
+      "source": "IELTS",
+      "family": [
+        "capable",
+        "capability",
+        "incapacity"
+      ],
+      "contrast": "capacity 可指容纳量；capability 更强调完成任务的能力。"
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "set off",
+      "meaning": "出发，动身",
+      "example": "We usually set off before seven to get a seat on the train.",
+      "tip": "去往某地用 set off for，如 set off for the station。",
+      "kind": "短语动词",
+      "upgrade": {
+        "basic": "leave",
+        "advanced": "set off on a journey"
+      },
+      "soundTip": "set 末尾 /t/ 与 off 连读，美音中 /t/ 可轻弹。",
+      "exampleZh": "我们一般七点前出发，好在火车上找到座位。"
+    },
+    {
+      "phrase": "avoid rush hour",
+      "meaning": "避开交通高峰",
+      "example": "I start work at ten so I can avoid rush hour.",
+      "tip": "avoid 后接动名词，如 avoid driving during rush hour。",
+      "kind": "搭配",
+      "upgrade": {
+        "basic": "avoid busy times",
+        "advanced": "avoid rush hour"
+      },
+      "soundTip": "rush 的 /ʃ/ 连到 hour 的元音，hour 的 h 不发音。",
+      "exampleZh": "我十点上班，这样就能避开高峰期。"
+    },
+    {
+      "phrase": "get off",
+      "meaning": "下车（公交、地铁或火车等）",
+      "example": "I get off the bus one stop early and walk the rest of the way.",
+      "tip": "下公交说 get off the bus，下出租车说 get out of the taxi。",
+      "kind": "短语动词",
+      "upgrade": {
+        "basic": "leave the bus",
+        "advanced": "get off the bus"
+      },
+      "soundTip": "get 的 /t/ 接 off，注意和 get on 的结尾区分。",
+      "exampleZh": "我会提前一站下公交，然后步行走完剩下的路。"
+    },
+    {
+      "phrase": "change trains",
+      "meaning": "换乘列车",
+      "example": "You need to change trains at Central Station to reach the airport.",
+      "tip": "即使只换乘一次，trains 通常也用复数。换乘公交同理，用 change buses。",
+      "kind": "搭配",
+      "upgrade": {
+        "basic": "get on another train",
+        "advanced": "change trains"
+      },
+      "soundTip": "change 尾部 /dʒ/ 直接过渡到 trains 的 /tr/，注意词尾 /z/。",
+      "exampleZh": "去机场需要在中央车站换车。"
+    },
+    {
+      "phrase": "cut down on",
+      "meaning": "减少，削减（用量或频率）",
+      "example": "Sharing a car helps us cut down on fuel costs.",
+      "tip": "保留 on，后接名词或动名词。cut down a tree 则表示砍倒一棵树。",
+      "kind": "短语动词",
+      "upgrade": {
+        "basic": "use less",
+        "advanced": "cut down on consumption"
+      },
+      "soundTip": "down 的 /n/ 和 on 的元音相连，通常重读 down。",
+      "exampleZh": "拼车有助于我们减少燃油开支。"
+    },
+    {
+      "phrase": "ease traffic congestion",
+      "meaning": "缓解交通拥堵",
+      "example": "More frequent trains could ease traffic congestion on the main road.",
+      "tip": "congestion 在这里不可数。也可用 reduce congestion。",
+      "kind": "搭配",
+      "upgrade": {
+        "basic": "make traffic better",
+        "advanced": "ease traffic congestion"
+      },
+      "soundTip": "ease 的尾音是 /z/，congestion 重音在 ges，首音节较轻。",
+      "exampleZh": "更密集的列车班次可能缓解主干道的交通拥堵。"
+    },
+    {
+      "phrase": "pick up",
+      "meaning": "开车接人",
+      "example": "I usually pick up my sister outside the station after work.",
+      "tip": "代词放在中间，如 pick her up。去某处接人也可用 pick someone up from。",
+      "kind": "短语动词",
+      "upgrade": {
+        "basic": "go and get someone",
+        "advanced": "collect someone from the station"
+      },
+      "soundTip": "pick 的 /k/ 接上 up 的 /ʌ/，注意 /kʌp/ 这一段。",
+      "exampleZh": "下班后我通常会在车站外接妹妹。"
+    },
+    {
+      "phrase": "drop off",
+      "meaning": "顺路送某人到某地",
+      "example": "I drop off my son at school on my way to the office.",
+      "tip": "用 drop someone off at a place，代词宾语不能放在 off 后。",
+      "kind": "短语动词",
+      "upgrade": {
+        "basic": "take someone there by car",
+        "advanced": "drop someone off at the entrance"
+      },
+      "soundTip": "drop 的 /p/ 连到 off，听清两个词共有的相近元音。",
+      "exampleZh": "上班路上我把儿子送到学校。"
+    },
+    {
+      "phrase": "get stuck in traffic",
+      "meaning": "遇上堵车，被堵在路上",
+      "example": "I often get stuck in traffic near the bridge on Friday evenings.",
+      "tip": "描述状态用 be stuck in traffic，表示进入这种状态用 get stuck。",
+      "kind": "搭配",
+      "upgrade": {
+        "basic": "be delayed by cars",
+        "advanced": "get caught in traffic"
+      },
+      "soundTip": "stuck 的 /k/ 和 in 连读，traffic 重音落在首音节。",
+      "exampleZh": "周五晚上我经常在桥附近堵车。"
+    },
+    {
+      "phrase": "catch a train",
+      "meaning": "赶乘火车",
+      "example": "I leave the office a little early on Fridays to catch a train home.",
+      "tip": "赶上特定班次可说 catch the 6:15 train，错过则用 miss。",
+      "kind": "搭配",
+      "upgrade": {
+        "basic": "get a train",
+        "advanced": "catch a train home"
+      },
+      "soundTip": "catch a 连成 /kætʃə/，train 是主要重读词。",
+      "exampleZh": "我周五会早一点离开办公室，赶火车回家。"
+    }
+  ],
+  "listening": [
+    {
+      "level": "L1",
+      "text": "I get off at the next stop.",
+      "zh": "我在下一站下车。",
+      "keywords": [
+        "get off",
+        "next stop"
+      ],
+      "audio": "./data/days/2026-12-26/audio/L1.mp3",
+      "newWords": [],
+      "structure": "简单陈述句"
+    },
+    {
+      "level": "L2",
+      "text": "I usually set off early to avoid rush hour on the subway.",
+      "zh": "我通常会早点出发，避开地铁早高峰。",
+      "keywords": [
+        "set off",
+        "avoid rush hour"
+      ],
+      "audio": "./data/days/2026-12-26/audio/L2.mp3",
+      "newWords": [
+        "subway"
+      ],
+      "structure": "目的状语与介词短语"
+    },
+    {
+      "level": "L3",
+      "text": "Although I have to change trains twice, my commute is still shorter than it was last year.",
+      "zh": "虽然要换乘两次，但我的通勤时间还是比去年短。",
+      "keywords": [
+        "change trains",
+        "commute",
+        "shorter than"
+      ],
+      "audio": "./data/days/2026-12-26/audio/L3.mp3",
+      "newWords": [
+        "although",
+        "commute"
+      ],
+      "structure": "让步状语从句与比较结构"
+    },
+    {
+      "level": "L4",
+      "text": "Since the new bus route connects our estate directly to the station, several of my neighbours have managed to cut down on driving.",
+      "zh": "由于新公交线路从我们小区直达车站，我的好几位邻居都减少了开车出行的次数。",
+      "keywords": [
+        "bus route",
+        "directly",
+        "cut down on"
+      ],
+      "audio": "./data/days/2026-12-26/audio/L4.mp3",
+      "newWords": [
+        "route",
+        "estate",
+        "managed"
+      ],
+      "structure": "原因状语从句与现在完成时"
+    },
+    {
+      "level": "L5",
+      "text": "The proposal to stagger working hours could ease traffic congestion, provided that employers give commuters enough flexibility to choose when they arrive without losing pay or having to work late.",
+      "zh": "错峰上班的提议有望缓解交通拥堵，前提是雇主允许通勤者灵活选择到岗时间，并且不会因此扣薪或要求他们加班到很晚。",
+      "keywords": [
+        "stagger working hours",
+        "ease traffic congestion",
+        "provided that",
+        "flexibility"
+      ],
+      "audio": "./data/days/2026-12-26/audio/L5.mp3",
+      "newWords": [
+        "proposal",
+        "stagger",
+        "congestion",
+        "commuters",
+        "flexibility",
+        "employers"
+      ],
+      "structure": "条件状语从句、宾语从句与并列动名词"
+    }
+  ],
+  "speaking": {
+    "part": 1,
+    "topic": "What do you enjoy most about your journey to work or school?",
+    "points": [
+      "说明日常交通方式",
+      "说出最喜欢的一段路程",
+      "用一个具体细节解释原因"
+    ],
+    "chunks": [
+      "the last leg of my commute",
+      "get off",
+      "a quiet stretch of road",
+      "clear my head"
+    ],
+    "sample": "My favourite bit is the last leg of my commute. I get off the bus by the river and walk along a quiet stretch of road. Those ten minutes in the fresh air really help me clear my head before work."
+  },
+  "writing": {
+    "task": "IELTS Task 2 微段落 · 用 60–120 词说明允许员工灵活选择上班时间能否缓解城市交通压力。写明观点、作用机制和一个具体例子。",
+    "targets": [
+      "ease traffic congestion",
+      "set off",
+      "avoid rush hour"
+    ],
+    "sample": "Flexible working hours could ease traffic congestion by spreading journeys across the morning. For example, if an office allows staff to arrive any time between eight and ten, parents can drop their children off at school before driving to work. Other employees may choose to set off much earlier to avoid rush hour. As a result, fewer cars would be competing for space on the same roads at nine.",
+    "checklist": [
+      "开头直接表明弹性上班时间能否缓解拥堵",
+      "用具体例子和因果衔接解释车流如何分散",
+      "三个目标词块都符合语境，congestion 用作不可数名词",
+      "检查情态动词后的动词原形及条件从句的时态"
+    ]
+  },
+  "category": "transport",
+  "extraPool": {
+    "listening": [
+      {
+        "level": "L2",
+        "text": "I find it easier to focus when I get enough sleep.",
+        "zh": "我睡眠充足时更容易集中注意力。",
+        "keywords": [
+          "get enough sleep"
+        ],
+        "audio": "./data/days/2026-12-26/audio/extra1.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 3.8277778,
+            "text": "I find it easier to focus when I get enough sleep."
+          }
+        ]
+      },
+      {
+        "level": "L2",
+        "text": "Stronger passwords help protect personal data on shared devices.",
+        "zh": "更安全的密码有助于保护共用设备上的个人数据。",
+        "keywords": [
+          "protect personal data"
+        ],
+        "audio": "./data/days/2026-12-26/audio/extra2.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 5.1611112,
+            "text": "Stronger passwords help protect personal data on shared devices."
+          }
+        ]
+      },
+      {
+        "level": "L2",
+        "text": "The company hopes to scale up production next year.",
+        "zh": "公司希望明年扩大生产规模。",
+        "keywords": [
+          "scale up"
+        ],
+        "audio": "./data/days/2026-12-26/audio/extra3.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 3.9250001,
+            "text": "The company hopes to scale up production next year."
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "get enough sleep",
+        "meaning": "获得充足睡眠",
+        "example": "I find it easier to focus when I get enough sleep.",
+        "exampleZh": "我睡眠充足时更容易集中注意力。",
+        "upgrade": {
+          "basic": "sleep enough",
+          "advanced": "get adequate sleep"
+        },
+        "tip": "sleep 在这里一般不可数。",
+        "soundTip": "get 的 /t/ 连入 enough，重读 nough。",
+        "kind": "搭配"
+      },
+      {
+        "phrase": "protect personal data",
+        "meaning": "保护个人数据",
+        "example": "Stronger passwords help protect personal data on shared devices.",
+        "exampleZh": "更安全的密码有助于保护共用设备上的个人数据。",
+        "upgrade": {
+          "basic": "keep information safe",
+          "advanced": "safeguard personal data"
+        },
+        "tip": "data 表示数据总称，不能说 a data。",
+        "soundTip": "protect 的 /t/ 在 personal 前常不完全爆破。",
+        "kind": "搭配"
+      },
+      {
+        "phrase": "scale up",
+        "meaning": "扩大规模",
+        "example": "The company hopes to scale up production next year.",
+        "exampleZh": "公司希望明年扩大生产规模。",
+        "upgrade": {
+          "basic": "make bigger",
+          "advanced": "expand production capacity"
+        },
+        "tip": "与缩减规模 scale down 相对。",
+        "soundTip": "scale 的 /l/ 直接连到 up。",
+        "kind": "短语动词"
+      },
+      {
+        "phrase": "take up",
+        "meaning": "开始从事（爱好、活动）",
+        "example": "I decided to take up swimming when a new pool opened nearby.",
+        "tip": "后接名词或动名词，如 take up painting。另有占用空间或时间之义。",
+        "kind": "短语动词",
+        "exampleZh": "附近新开了一家游泳馆，我决定开始学游泳。",
+        "upgrade": {
+          "basic": "start a hobby",
+          "advanced": "take up a new activity"
+        },
+        "soundTip": "take 的 /k/ 连入 up，注意听两个重读元音。"
+      },
+      {
+        "phrase": "meet demand",
+        "meaning": "满足需求",
+        "example": "The factory hired more staff to meet demand.",
+        "exampleZh": "工厂为满足需求增聘了员工。",
+        "upgrade": {
+          "basic": "supply enough",
+          "advanced": "meet growing demand"
+        },
+        "tip": "需求方是 demand，供应方是 supply。",
+        "soundTip": "meet 的 /t/ 在 demand 开头 /d/ 前常很轻。",
+        "kind": "搭配"
+      }
+    ]
+  }
+}

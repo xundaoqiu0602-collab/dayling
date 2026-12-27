@@ -1,0 +1,49 @@
+应用隐私权限|App Permissions|privacy|installing a new mobile app|安装新的手机应用|a simple game may request access to personal contacts|简单的游戏也可能申请读取私人通讯录
+review the permissions|查看权限|check what is allowed|软件的各项权限常用复数 permissions
+restrict location access|限制位置访问权限|limit location tracking|access 在此为名词，后接 to
+protect personal information|保护个人信息|keep private details safe|information 不可数
+
+旧衣交换会|A Clothes Swap|clothes|organising a clothes swap|组织旧衣交换活动|a pile of unsorted clothes can discourage visitors|一堆未分类的衣物会让来访者望而却步
+sort clothes by size|按尺码整理衣服|put similar sizes together|衣物用 clothes，不用 cloths
+set aside damaged items|把破损衣物单独放好|keep torn things separate|set aside 后接名词，代词用 set them aside
+give clothes a second life|让衣服重获新生|reuse old clothes|a second life 指再次获得使用价值
+
+跨专业选课|An Elective Outside My Major|course|choosing an elective outside my major|选择跨专业选修课|an interesting course may require unfamiliar maths skills|有趣的课程也可能需要不熟悉的数学技能
+check the prerequisites|核对先修要求|check what I need first|某门课的先修条件用 prerequisites for
+assess the workload|评估课业量|see how much work is involved|workload 可数，注意不要写成 work load
+broaden my academic interests|拓宽我的学术兴趣|explore more subjects|broaden 是动词，broad 是形容词
+
+模拟面试|A Mock Interview|interview|preparing for a job interview|准备求职面试|a rehearsed answer can sound unnatural|背过的答案可能听起来不自然
+study the job description|研读职位说明|read about the job|description 指职位描述，区别于 requirement
+practise answering questions|练习回答问题|try some interview questions|practise 后接动名词
+highlight relevant experience|突出相关经验|show useful past work|表示经验时 experience 通常不可数
+
+应对考试焦虑|Exam Nerves|exam|managing stress before an exam|缓解考前压力|worrying about the result can interrupt revision|担心结果会打断复习
+plan short breaks|安排短暂休息|plan brief rests|片刻休息用 a short break
+break tasks into steps|把任务分成若干步骤|split up the work|将整体分成部分用 break ... into ...
+maintain a steady pace|保持稳定节奏|keep going steadily|用 steady 修饰 pace，不用 steadily
+
+夜间公交|Buses After Dark|bus|planning a late bus journey|规划夜间公交出行|the last bus often leaves before the evening shift ends|末班车经常在晚班结束前发车
+consult the timetable|查阅时刻表|look at the bus times|consult 直接接资料，不加 with
+arrange a backup ride|安排备用接送方案|find another way home|backup 作形容词，动词短语写作 back up
+avoid unnecessary delays|避免不必要的延误|avoid wasting time|avoid 可接名词或动名词
+
+博物馆语音导览|Museum Audio Guides|museum|designing a museum audio guide|设计博物馆语音导览|a long recording can distract visitors from the exhibits|过长的录音会分散观众对展品的注意力
+select key exhibits|挑选重点展品|choose important objects|exhibit 指展品，exhibition 指展览
+keep descriptions brief|让描述保持简短|use short descriptions|keep 后接形容词作宾补
+draw attention to details|引导观众关注细节|help people notice details|to 是介词，后接名词
+
+试验对照组|A Fair Comparison|experiment|testing a new plant fertiliser|测试新型植物肥料|uneven sunlight can affect plant growth|光照不均会影响植物生长
+measure soil moisture|测量土壤湿度|check how wet the soil is|moisture 在这里不可数
+set up a control group|设立对照组|create a comparison group|control 作定语，不写 controlled
+isolate the effect|单独确定影响|find the specific effect|isolate the effect of 后接因素
+
+无障碍活动|Accessible Events|event|planning a community event|筹备社区活动|a single step can block access for wheelchair users|一级台阶就可能挡住轮椅使用者
+inspect the venue|检查场地|check the place|inspect 直接接宾语
+provide clear directions|给出清晰的路线说明|tell people where to go|路线说明常用复数 directions
+remove physical barriers|消除通行障碍|clear obstacles|barrier to 后接名词
+
+超市比价|Comparing Prices|price|shopping on a tight budget|在预算紧张时购物|a larger pack is not always better value|大包装并不总是更划算
+compare unit prices|比较单位价格|check the price per item|unit price 指每单位价格
+stick to my shopping list|按购物清单采购|buy only what I listed|stick to 中 to 为介词
+avoid impulse purchases|避免冲动购物|skip unplanned purchases|impulse 在此为名词作定语

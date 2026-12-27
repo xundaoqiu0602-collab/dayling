@@ -1,0 +1,590 @@
+{
+  "theme": "协商弹性工时",
+  "title": "Flexible Work Hours",
+  "recommendedLevel": "L2",
+  "phrases": [
+    {
+      "phrase": "list my priorities",
+      "meaning": "列出我的优先事项",
+      "tip": "priority 变复数时把 y 改成 ies",
+      "soundTip": "非重读的 my 可弱读为 /mə/。慢放时先听清它，再连读整组。",
+      "example": "Every Monday, I list my priorities.",
+      "exampleZh": "每周一我都列出我的优先事项。",
+      "upgrade": {
+        "basic": "write down what matters",
+        "advanced": "list my priorities"
+      },
+      "kind": "搭配"
+    },
+    {
+      "phrase": "agree on core hours",
+      "meaning": "商定共同在岗时段",
+      "tip": "agree on 接议题，agree with 接人",
+      "soundTip": "跟读 agree on core hours 时先抓住 hours 的重读音节，回放确认没有在 agree 后插入额外元音。",
+      "example": "Our team needs to agree on core hours this week.",
+      "exampleZh": "我们团队本周需要商定共同在岗时段。",
+      "upgrade": {
+        "basic": "choose shared work times",
+        "advanced": "agree on core hours"
+      },
+      "kind": "短语动词"
+    },
+    {
+      "phrase": "keep colleagues informed",
+      "meaning": "让同事及时知情",
+      "tip": "keep 后用 informed 表示知情状态",
+      "soundTip": "试把 colleagues 的尾辅音接到 informed 的起始元音上，听辨 colleagues‿informed 的边界。",
+      "example": "A shared calendar helps remote workers keep colleagues informed about changes to their schedules.",
+      "exampleZh": "共享日历帮助远程工作人员让同事及时了解日程变化。",
+      "upgrade": {
+        "basic": "tell coworkers what is happening",
+        "advanced": "keep colleagues informed"
+      },
+      "kind": "搭配"
+    },
+    {
+      "phrase": "take over",
+      "meaning": "接管",
+      "example": "My colleague will take over the project next week.",
+      "exampleZh": "下周我的同事将接手这个项目。",
+      "upgrade": {
+        "basic": "become responsible for",
+        "advanced": "take over responsibility for"
+      },
+      "tip": "从某人手中接管可加 from。",
+      "soundTip": "take 的 /k/ 连到 over。",
+      "kind": "短语动词"
+    },
+    {
+      "phrase": "break even",
+      "meaning": "收支平衡",
+      "example": "The café took six months to break even.",
+      "exampleZh": "这家咖啡馆用了半年才实现收支平衡。",
+      "upgrade": {
+        "basic": "cover all costs",
+        "advanced": "reach the break-even point"
+      },
+      "tip": "break even 不是开始盈利。",
+      "soundTip": "break 的 /k/ 接 even 的 /iː/。",
+      "kind": "搭配"
+    },
+    {
+      "phrase": "take on",
+      "meaning": "承担",
+      "example": "I can take on a few more tasks this week.",
+      "exampleZh": "本周我可以多承担几项任务。",
+      "upgrade": {
+        "basic": "accept more work",
+        "advanced": "take on additional responsibilities"
+      },
+      "tip": "take on a task 表示接下任务。",
+      "soundTip": "take 的 /k/ 连到 on。",
+      "kind": "短语动词"
+    },
+    {
+      "phrase": "follow up on",
+      "meaning": "跟进",
+      "example": "I called to follow up on my job application.",
+      "exampleZh": "我打电话跟进求职申请。",
+      "upgrade": {
+        "basic": "check again",
+        "advanced": "follow up on an application"
+      },
+      "tip": "动词写 follow up，名词常写 follow-up。",
+      "soundTip": "follow 接 up 可出现 /w/ 过渡音。",
+      "kind": "短语动词"
+    },
+    {
+      "phrase": "make a living",
+      "meaning": "谋生",
+      "example": "Many local artists make a living by teaching.",
+      "exampleZh": "许多当地艺术家靠教学谋生。",
+      "upgrade": {
+        "basic": "earn enough money",
+        "advanced": "earn a living"
+      },
+      "tip": "谋生手段常接 by doing。",
+      "soundTip": "make a 连成 /meɪkə/。",
+      "kind": "搭配"
+    }
+  ],
+  "listening": [
+    {
+      "level": "L1",
+      "text": "Every Monday, I list my priorities.",
+      "zh": "每周一我都列出我的优先事项。",
+      "keywords": [
+        "list my priorities"
+      ],
+      "audio": "./data/days/2026-12-28/audio/L1.mp3",
+      "structure": "前置时间状语",
+      "newWords": [],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 4.0343749,
+          "text": "Every Monday, I list my priorities."
+        }
+      ]
+    },
+    {
+      "level": "L2",
+      "text": "Our team needs to agree on core hours this week.",
+      "zh": "我们团队本周需要商定共同在岗时段。",
+      "keywords": [
+        "agree on core hours"
+      ],
+      "audio": "./data/days/2026-12-28/audio/L2.mp3",
+      "structure": "情态意义与不定式",
+      "newWords": [],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 3.9388889,
+          "text": "Our team needs to agree on core hours this week."
+        }
+      ]
+    },
+    {
+      "level": "L3",
+      "text": "A shared calendar helps remote workers keep colleagues informed about changes to their schedules.",
+      "zh": "共享日历帮助远程工作人员让同事及时了解日程变化。",
+      "keywords": [
+        "keep colleagues informed"
+      ],
+      "audio": "./data/days/2026-12-28/audio/L3.mp3",
+      "structure": "使役结构和宾语补足语",
+      "newWords": [
+        "colleagues",
+        "schedules"
+      ],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 5.925,
+          "text": "A shared calendar helps remote workers keep colleagues informed about changes to their schedules."
+        }
+      ]
+    },
+    {
+      "level": "L4",
+      "text": "I find it easier to list my priorities before the morning meeting, when everyone is still deciding which tasks to tackle first.",
+      "zh": "我发现在晨会前列出我的优先事项更容易，那时大家还在决定先处理哪些任务。",
+      "keywords": [
+        "list my priorities"
+      ],
+      "audio": "./data/days/2026-12-28/audio/L4.mp3",
+      "structure": "形式宾语和时间定语从句",
+      "newWords": [
+        "priorities",
+        "everyone",
+        "deciding"
+      ],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 7.5023812,
+          "text": "I find it easier to list my priorities before the morning meeting, when everyone is still deciding which tasks to tackle first."
+        }
+      ]
+    },
+    {
+      "level": "L5",
+      "text": "Provided that all departments agree on core hours, employees who start work earlier than their colleagues should still be able to attend important meetings without having to extend their working day.",
+      "zh": "只要所有部门都商定共同在岗时段，比同事更早上班的员工就仍能参加重要会议，而不必延长工作时间。",
+      "keywords": [
+        "agree on core hours"
+      ],
+      "audio": "./data/days/2026-12-28/audio/L5.mp3",
+      "structure": "条件、定语和比较结构",
+      "newWords": [
+        "departments",
+        "colleagues",
+        "employees",
+        "important"
+      ],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 9.6522725,
+          "text": "Provided that all departments agree on core hours, employees who start work earlier than their colleagues should still be able to attend important meetings without having to extend their working day."
+        }
+      ]
+    }
+  ],
+  "speaking": {
+    "part": 1,
+    "topic": "Would you prefer to choose your own working hours?",
+    "points": [
+      "说清协商弹性工时的背景",
+      "解释为什么要列出我的优先事项并商定共同在岗时段",
+      "举例说明怎样让同事及时知情"
+    ],
+    "chunks": [
+      "list my priorities",
+      "agree on core hours",
+      "keep colleagues informed"
+    ],
+    "sample": "Definitely. I do my best work early in the morning. I'd list my priorities before breakfast, agree on core hours with my team and use a shared calendar to keep colleagues informed. That would give me a quiet hour or two to concentrate."
+  },
+  "writing": {
+    "task": "CET-6 中译英 · 译出「如果能自行安排工作时间，我会先列出我的优先事项。为了让同事及时知情，我还会和团队商定共同在岗时段，并把日程放到网上。」",
+    "targets": [
+      "list my priorities",
+      "agree on core hours",
+      "keep colleagues informed"
+    ],
+    "sample": "If I could choose my working hours, I would list my priorities first. To keep colleagues informed, I would also agree on core hours with my team and share my schedule online.",
+    "checklist": [
+      "完整回应任务并交代具体情境",
+      "用连接词交代步骤、对比或原因",
+      "三个目标词块都自然融入句子",
+      "核对主谓一致、时态与单复数"
+    ]
+  },
+  "date": "2026-12-28",
+  "sceneId": "work01",
+  "category": "work",
+  "vocab": [
+    {
+      "word": "remote",
+      "phonetic": "/rɪˈməʊt/",
+      "meaning": "adj. 偏远的；遥远的；远程的；极小的；不大可能的",
+      "example": "Our company allows remote work on Fridays.",
+      "collocations": [
+        "remote work",
+        "remote village",
+        "remote working"
+      ],
+      "source": "CET-6",
+      "family": [
+        "remotely",
+        "remoteness"
+      ],
+      "contrast": "remote work 指远程工作，remote area 指偏远地区，a remote chance 表示机会很小。"
+    },
+    {
+      "word": "coordination",
+      "phonetic": "/kəʊˌɔːdɪˈneɪʃən/",
+      "meaning": "n. 协调；配合；身体协调能力",
+      "example": "Flexible hours require careful coordination between teams.",
+      "collocations": [
+        "coordination between teams",
+        "close coordination",
+        "coordination between departments"
+      ],
+      "source": "CET-6",
+      "family": [
+        "coordinate",
+        "coordinator",
+        "coordinated"
+      ],
+      "contrast": "通常不可数；between引出需要协调的双方或多方。"
+    },
+    {
+      "word": "collaborate",
+      "phonetic": "/kəˈlæbəreɪt/",
+      "meaning": "v. 合作；协作；与敌方勾结",
+      "example": "We set aside two hours each day to collaborate on shared projects.",
+      "collocations": [
+        "collaborate on a project",
+        "collaborate with colleagues",
+        "collaborate closely"
+      ],
+      "source": "CET-6",
+      "family": [
+        "collaboration",
+        "collaborative",
+        "collaboratively"
+      ],
+      "contrast": "近义对照 collaborate / cooperate。与某人合作用with；合作做某项目用on。"
+    },
+    {
+      "word": "schedule",
+      "phonetic": "/ˈʃedjuːl/",
+      "meaning": "n. 日程表；进度安排 / v. 安排时间；预定",
+      "example": "A flexible schedule would let me collect my daughter after school.",
+      "collocations": [
+        "a flexible schedule",
+        "a busy schedule",
+        "on schedule"
+      ],
+      "source": "CET-6",
+      "family": [
+        "scheduled",
+        "scheduling",
+        "reschedule"
+      ],
+      "contrast": "近义对照 schedule / timetable。英音开头通常为/ʃ/，美音为/sk/；on schedule指准时。"
+    },
+    {
+      "word": "efficiency",
+      "phonetic": "/ɪˈfɪʃnsi/",
+      "meaning": "n. 效率；效能",
+      "example": "We measured the team's efficiency before and after the change in hours.",
+      "collocations": [
+        "improve efficiency",
+        "energy efficiency",
+        "operational efficiency"
+      ],
+      "source": "CET-6",
+      "family": [
+        "efficient",
+        "efficiently",
+        "inefficiency"
+      ],
+      "contrast": "反义对照 efficiency ↔ inefficiency。efficiency强调少浪费；effectiveness强调达到效果。"
+    },
+    {
+      "word": "preference",
+      "phonetic": "/ˈprefrəns/",
+      "meaning": "n. 偏爱；偏好；优先待遇；优先权",
+      "example": "Several colleagues expressed a preference for an earlier start.",
+      "collocations": [
+        "express a preference for",
+        "a preference for",
+        "personal preference"
+      ],
+      "source": "CET-6",
+      "family": [
+        "prefer",
+        "preferable",
+        "preferably"
+      ],
+      "contrast": "近义对照 preference / liking。对某物的偏好用preference for，不用to。"
+    },
+    {
+      "word": "shared",
+      "phonetic": "/ʃeəd/",
+      "meaning": "adj. 共用的；共同的 / v. 分享；共用（过去式）",
+      "example": "We use a shared calendar to show when each person is available.",
+      "collocations": [
+        "a shared calendar",
+        "shared accommodation",
+        "shared responsibility"
+      ],
+      "source": "IELTS",
+      "family": [
+        "share",
+        "sharing"
+      ],
+      "contrast": "shared 指多人共用，private 强调私用或不公开。"
+    },
+    {
+      "word": "staff",
+      "phonetic": "/stɑːf/",
+      "meaning": "n. 全体员工；工作人员 / v. 为…配备员工",
+      "example": "All members of staff can request a change in working hours.",
+      "collocations": [
+        "a member of staff",
+        "staff training",
+        "teaching staff"
+      ],
+      "source": "IELTS",
+      "family": [
+        "staffing",
+        "understaffed"
+      ],
+      "contrast": "近义对照 staff / personnel。单个员工用a member of staff，不说a staff。"
+    },
+    {
+      "word": "inform",
+      "phonetic": "/ɪnˈfɔːm/",
+      "meaning": "v. 通知；告知；影响；为……提供依据",
+      "example": "Please inform your manager of any changes to your schedule.",
+      "collocations": [
+        "inform someone of a change",
+        "inform someone of something",
+        "inform policy"
+      ],
+      "source": "IELTS",
+      "family": [
+        "information",
+        "informative",
+        "informed"
+      ],
+      "contrast": "近义对照 inform / notify。告知某人某事用inform sb of/about sth。"
+    },
+    {
+      "word": "employer",
+      "phonetic": "/ɪmˈplɔɪə/",
+      "meaning": "n. 雇主；用人单位",
+      "example": "My employer lets me work from home on Fridays.",
+      "collocations": [
+        "a major employer",
+        "a prospective employer",
+        "current employer"
+      ],
+      "source": "IELTS",
+      "family": [
+        "employ",
+        "employee",
+        "employment"
+      ],
+      "contrast": "employer是雇主；employee是雇员。"
+    },
+    {
+      "word": "agreement",
+      "phonetic": "/əˈɡriːmənt/",
+      "meaning": "n. 协议；协定；同意；意见一致；语法上的一致关系",
+      "example": "After a short trial, we reached an agreement on flexible hours.",
+      "collocations": [
+        "reach an agreement",
+        "sign an agreement",
+        "be in agreement"
+      ],
+      "source": "IELTS",
+      "family": [
+        "agree",
+        "disagree",
+        "disagreement"
+      ],
+      "contrast": "“达成协议”常用 reach an agreement。on 后接协商的事项，with 后接协商对象。"
+    },
+    {
+      "word": "balance",
+      "phonetic": "/ˈbæləns/",
+      "meaning": "n. 平衡；均衡；账户余额；结欠款 / v. 保持平衡；兼顾",
+      "example": "A later start helps me balance work with family commitments.",
+      "collocations": [
+        "balance work with family life",
+        "strike a balance between work and rest",
+        "keep your balance"
+      ],
+      "source": "IELTS",
+      "family": [
+        "balanced",
+        "unbalanced",
+        "imbalance"
+      ],
+      "contrast": "“在两者之间取得平衡”可将 keep a balance 换为 strike a balance between A and B。"
+    }
+  ],
+  "extraPool": {
+    "listening": [
+      {
+        "level": "L1",
+        "text": "I walk to work to stay in shape.",
+        "zh": "我步行上班来保持体形。",
+        "keywords": [
+          "stay in shape"
+        ],
+        "audio": "./data/days/2026-12-28/audio/extra1.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 3.2531249,
+            "text": "I walk to work to stay in shape."
+          }
+        ]
+      },
+      {
+        "level": "L1",
+        "text": "Drivers need to make way for emergency vehicles.",
+        "zh": "司机需要为应急车辆让路。",
+        "keywords": [
+          "make way for"
+        ],
+        "audio": "./data/days/2026-12-28/audio/extra2.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 4.3312499,
+            "text": "Drivers need to make way for emergency vehicles."
+          }
+        ]
+      },
+      {
+        "level": "L1",
+        "text": "Later buses would improve access to evening classes.",
+        "zh": "晚班公交能让更多人方便地去上夜课。",
+        "keywords": [
+          "improve access to"
+        ],
+        "audio": "./data/days/2026-12-28/audio/extra3.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 4.9249999,
+            "text": "Later buses would improve access to evening classes."
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "stay in shape",
+        "meaning": "保持良好体形",
+        "example": "I walk to work to stay in shape.",
+        "exampleZh": "我步行上班来保持体形。",
+        "upgrade": {
+          "basic": "keep fit",
+          "advanced": "maintain physical fitness"
+        },
+        "tip": "不能把 shape 换成 shapes。",
+        "soundTip": "stay 和 in 之间可出现轻微的 /j/。",
+        "kind": "搭配"
+      },
+      {
+        "phrase": "make way for",
+        "meaning": "让路给；为……腾出空间",
+        "example": "Drivers need to make way for emergency vehicles.",
+        "exampleZh": "司机需要为应急车辆让路。",
+        "upgrade": {
+          "basic": "let an ambulance pass",
+          "advanced": "make way for an ambulance"
+        },
+        "tip": "此处 way 前不加 a；make one's way to 表示前往。",
+        "soundTip": "way 后的 for 常弱读，后接元音时可能听到 /r/。",
+        "kind": "搭配"
+      },
+      {
+        "phrase": "improve access to",
+        "meaning": "改善前往或获得……的条件",
+        "example": "Later buses would improve access to evening classes.",
+        "exampleZh": "晚班公交能让更多人方便地去上夜课。",
+        "upgrade": {
+          "basic": "make classes easier to reach",
+          "advanced": "improve access to evening classes"
+        },
+        "tip": "access 作名词接 to，作动词则直接接对象。",
+        "soundTip": "improve 的 /v/ 连到 access 的首元音，to 常弱读 /tə/。",
+        "kind": "搭配"
+      },
+      {
+        "phrase": "spread the word",
+        "meaning": "把消息传开",
+        "example": "Please help us spread the word about the book fair.",
+        "exampleZh": "请帮我们宣传这次书展。",
+        "upgrade": {
+          "basic": "tell others about the fair",
+          "advanced": "spread the word about the fair"
+        },
+        "tip": "这里的 word 表示消息，用单数并保留 the。",
+        "soundTip": "spread 的 /d/ 遇到 the 的 /ð/ 可能不完全爆破。",
+        "kind": "搭配"
+      },
+      {
+        "phrase": "stick to",
+        "meaning": "坚持遵守",
+        "example": "I find it easier to stick to a budget when I pay in cash.",
+        "exampleZh": "我发现付现金时更容易遵守预算。",
+        "upgrade": {
+          "basic": "follow my spending plan",
+          "advanced": "stick to a monthly budget"
+        },
+        "tip": "to 是介词，后接动名词，如 stick to cooking at home。",
+        "soundTip": "stick 末尾的 /k/ 在 /t/ 前常不完全爆破，to 在 a 前常读 /tu/。",
+        "kind": "短语动词"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Word Atlas · 词卡选编，节选例句、同根词及用法对照，调整字段并另行标注考试方向",
+      "url": "https://github.com/designfuchen/word-atlas",
+      "author": "Word Atlas contributors",
+      "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    }
+  ]
+}

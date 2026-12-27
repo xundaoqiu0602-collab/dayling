@@ -1,0 +1,630 @@
+{
+  "date": "2026-12-25",
+  "title": "Cutting Food Waste",
+  "theme": "减少食物浪费",
+  "recommendedLevel": "L3",
+  "vocab": [
+    {
+      "word": "portion",
+      "phonetic": "/ˈpɔːʃən/",
+      "meaning": "n. 一份食物；一部分",
+      "example": "One portion of soup was enough for lunch.",
+      "collocations": [
+        "a generous portion",
+        "portion size",
+        "a portion of rice"
+      ],
+      "source": "CET-6",
+      "family": [
+        "apportion",
+        "apportionment",
+        "portioned"
+      ],
+      "contrast": "portion 可指一人份食物；proportion 表示所占比例。"
+    },
+    {
+      "word": "surplus",
+      "phonetic": "/ˈsɜːpləs/",
+      "meaning": "adj. 过剩的；n. 剩余，过剩",
+      "example": "The bakery donates surplus bread to a local charity.",
+      "collocations": [
+        "surplus food",
+        "a surplus of vegetables"
+      ],
+      "source": "IELTS",
+      "family": [
+        "surpluses",
+        "budget surplus",
+        "trade surplus"
+      ],
+      "contrast": "surplus 表示超过实际需求的部分；shortage 表示短缺。"
+    },
+    {
+      "word": "consumption",
+      "phonetic": "/kənˈsʌmpʃən/",
+      "meaning": "n. 消耗，消费；食用",
+      "example": "Our class tracked household food consumption for a week.",
+      "collocations": [
+        "food consumption",
+        "patterns of consumption",
+        "fit for human consumption"
+      ],
+      "source": "CET-6",
+      "family": [
+        "consume",
+        "consumer",
+        "consumable"
+      ],
+      "contrast": "consumption 是消耗或消费，consumer 是消费者。"
+    },
+    {
+      "word": "discard",
+      "phonetic": "/dɪˈskɑːd/",
+      "meaning": "v. 丢弃，抛弃",
+      "example": "Some shoppers discard fruit as soon as the skin develops a brown spot.",
+      "collocations": [
+        "discard unwanted items",
+        "discard packaging"
+      ],
+      "source": "IELTS",
+      "family": [
+        "discarded",
+        "discarding"
+      ],
+      "contrast": "discard 是主动丢弃；disregard 常指不理会建议或规则。"
+    },
+    {
+      "word": "preserve",
+      "phonetic": "/prɪˈzɜːv/",
+      "meaning": "v. 保存，保鲜；保护",
+      "example": "My grandparents used salt to preserve vegetables through the winter.",
+      "collocations": [
+        "preserve food",
+        "preserve the flavour"
+      ],
+      "source": "CET-6",
+      "family": [
+        "preservation",
+        "preservative",
+        "preserved"
+      ],
+      "contrast": "preserve food 是保存食物，reserve a table 是预订餐桌。"
+    },
+    {
+      "word": "ingredient",
+      "phonetic": "/ɪnˈɡriːdiənt/",
+      "meaning": "n. 食材；成分",
+      "example": "The main ingredient in this soup is yesterday's roast pumpkin.",
+      "collocations": [
+        "a key ingredient",
+        "a list of ingredients"
+      ],
+      "source": "CET-6",
+      "family": [
+        "ingredients",
+        "active ingredient",
+        "key ingredient"
+      ],
+      "contrast": "ingredient 指构成原料；nutrient 指食物中的营养成分。"
+    },
+    {
+      "word": "household",
+      "phonetic": "/ˈhaʊshəʊld/",
+      "meaning": "n. 家庭，一户人家；adj. 家庭的",
+      "example": "Our household spends less on groceries now that we share a shopping list.",
+      "collocations": [
+        "household spending",
+        "a single-person household"
+      ],
+      "source": "IELTS",
+      "family": [
+        "householder",
+        "household goods",
+        "household income"
+      ],
+      "contrast": "household 指同住的一户人，不一定是有亲属关系的 family。"
+    },
+    {
+      "word": "storage",
+      "phonetic": "/ˈstɔːrɪdʒ/",
+      "meaning": "n. 储存；储藏空间",
+      "example": "The kitchen has plenty of storage space but only one small fridge.",
+      "collocations": [
+        "food storage",
+        "cold storage"
+      ],
+      "source": "CET-6",
+      "family": [
+        "store",
+        "stored",
+        "storable"
+      ],
+      "contrast": "storage 表示储存或储存空间，store 可指商店。"
+    },
+    {
+      "word": "donate",
+      "phonetic": "/dəʊˈneɪt/",
+      "meaning": "v. 捐赠，捐献",
+      "example": "Several shops donate unsold loaves to the community kitchen.",
+      "collocations": [
+        "donate food to a charity",
+        "donate money"
+      ],
+      "source": "CET-6",
+      "family": [
+        "donation",
+        "donor",
+        "donated"
+      ],
+      "contrast": "donate something to someone，不能把受赠人直接放在 donate 后作双宾语。"
+    },
+    {
+      "word": "edible",
+      "phonetic": "/ˈedəbl/",
+      "meaning": "adj. 可食用的",
+      "example": "The leaves of a radish are edible, so we add them to soup.",
+      "collocations": [
+        "edible plants",
+        "perfectly edible"
+      ],
+      "source": "IELTS",
+      "family": [
+        "edibility",
+        "inedible"
+      ],
+      "contrast": "edible 表示可食用，delicious 表示美味。"
+    },
+    {
+      "word": "discount",
+      "phonetic": "/ˈdɪskaʊnt/",
+      "meaning": "n. 折扣，减价",
+      "example": "The bakery offers a discount on bread in the last hour before closing.",
+      "collocations": [
+        "offer a discount",
+        "at a discount"
+      ],
+      "source": "CET-6",
+      "family": [
+        "discounted",
+        "discounting",
+        "discounter"
+      ],
+      "contrast": "a discount of 20% 表示减价两成，即付原价的八成。"
+    },
+    {
+      "word": "quantity",
+      "phonetic": "/ˈkwɒntəti/",
+      "meaning": "n. 数量，量",
+      "example": "Adjust the quantity of rice to suit the number of guests.",
+      "collocations": [
+        "a large quantity of",
+        "in small quantities"
+      ],
+      "source": "CET-6",
+      "family": [
+        "quantify",
+        "quantitative",
+        "quantitatively"
+      ],
+      "contrast": "quantity 指数量，quality 指质量。"
+    },
+    {
+      "word": "distribution",
+      "phonetic": "/ˌdɪstrɪˈbjuːʃən/",
+      "meaning": "n. 分配；配送",
+      "example": "The charity uses a refrigerated van for the distribution of fresh produce.",
+      "collocations": [
+        "food distribution",
+        "a distribution centre"
+      ],
+      "source": "IELTS",
+      "family": [
+        "distribute",
+        "distributor",
+        "redistribution"
+      ],
+      "contrast": "distribution 可以指分配或分布，delivery 侧重运送到目的地。"
+    },
+    {
+      "word": "packaging",
+      "phonetic": "/ˈpækɪdʒɪŋ/",
+      "meaning": "n. 包装材料；包装",
+      "example": "Buying loose carrots helps us avoid unnecessary plastic packaging.",
+      "collocations": [
+        "excessive packaging",
+        "recyclable packaging"
+      ],
+      "source": "IELTS",
+      "family": [
+        "package",
+        "pack",
+        "packaged"
+      ],
+      "contrast": "packaging 指包装材料；a package 可指一个包裹。"
+    },
+    {
+      "word": "sustainable",
+      "phonetic": "/səˈsteɪnəbl/",
+      "meaning": "adj. 可持续的，能长期维持的",
+      "example": "The canteen is looking for a sustainable way to deal with kitchen waste.",
+      "collocations": [
+        "sustainable agriculture",
+        "a sustainable approach"
+      ],
+      "source": "IELTS",
+      "family": [
+        "sustain",
+        "sustainability",
+        "sustainably"
+      ],
+      "contrast": "sustainable 强调长期可持续；renewable 强调能再生。"
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "use up",
+      "meaning": "把……用完，耗尽",
+      "example": "We make soup on Fridays to use up the vegetables in the fridge.",
+      "tip": "强调一点不剩。宾语是代词时说 use them up。",
+      "kind": "短语动词",
+      "upgrade": {
+        "basic": "use all of",
+        "advanced": "use up the remaining supply of"
+      },
+      "soundTip": "动词 use 末尾是 /z/，与 up 连成 /juːzʌp/。",
+      "exampleZh": "我们周五做汤，把冰箱里的蔬菜用完。"
+    },
+    {
+      "phrase": "throw away",
+      "meaning": "扔掉，丢弃",
+      "example": "The café used to throw away unsold sandwiches at closing time.",
+      "tip": "正式写作中可以用 discard 代替，如 discard unsold food。",
+      "kind": "短语动词",
+      "upgrade": {
+        "basic": "throw away",
+        "advanced": "discard"
+      },
+      "soundTip": "throw 和 away 之间常有短促的 /w/，away 首音节轻读。",
+      "exampleZh": "这家咖啡店以前在打烊时会扔掉没卖完的三明治。"
+    },
+    {
+      "phrase": "go off",
+      "meaning": "（食物）变质，坏掉",
+      "example": "Fresh berries can go off quickly in warm weather.",
+      "tip": "英式英语中常见，主语是食物。美式英语常用 go bad。",
+      "kind": "短语动词",
+      "upgrade": {
+        "basic": "go bad",
+        "advanced": "spoil"
+      },
+      "soundTip": "go 接 off 常有 /w/ 过渡音，注意 off 末尾的 /f/。",
+      "exampleZh": "新鲜浆果在温暖天气里很快就会坏。"
+    },
+    {
+      "phrase": "plan meals in advance",
+      "meaning": "提前规划膳食",
+      "example": "If we plan meals in advance, we can buy just enough for the week.",
+      "tip": "表示提前用 in advance，也可以说 plan meals ahead。",
+      "kind": "搭配",
+      "upgrade": {
+        "basic": "plan meals early",
+        "advanced": "plan meals in advance"
+      },
+      "soundTip": "meals 末尾 /z/ 接 in，in 又与 advance 的 /ə/ 连读。",
+      "exampleZh": "如果提前安排餐食，就能只买够一周的食物。"
+    },
+    {
+      "phrase": "buy in bulk",
+      "meaning": "大批量购买",
+      "example": "We buy in bulk only when we have enough storage space.",
+      "tip": "可在 buy 和 in bulk 之间加商品名，如 buy rice in bulk。",
+      "kind": "搭配",
+      "upgrade": {
+        "basic": "buy large amounts",
+        "advanced": "buy in bulk"
+      },
+      "soundTip": "buy 接 in 可以听到短促的 /j/，bulk 重读。",
+      "exampleZh": "只有在储物空间充足时我们才会批量采购。"
+    },
+    {
+      "phrase": "reduce food waste",
+      "meaning": "减少食物浪费",
+      "example": "Smaller portions could help our canteen reduce food waste.",
+      "tip": "waste 在这里指浪费现象，一般用单数形式。也可说 cut food waste。",
+      "kind": "搭配",
+      "upgrade": {
+        "basic": "waste less food",
+        "advanced": "reduce food waste"
+      },
+      "soundTip": "food 在 waste 前的 /d/ 可能很轻；waste 的 /st/ 别漏听。",
+      "exampleZh": "份量小一些可以帮助食堂减少食物浪费。"
+    },
+    {
+      "phrase": "stock up on",
+      "meaning": "大量采购，备足（某物）",
+      "example": "We stock up on rice before the shops close for the holidays.",
+      "tip": "on 后接需要储备的物品。只强调囤货时可以说 stock up。",
+      "kind": "短语动词",
+      "upgrade": {
+        "basic": "buy extra supplies of",
+        "advanced": "stock up on"
+      },
+      "soundTip": "stock 的 /k/ 连到 up，再将 /p/ 连到 on。",
+      "exampleZh": "节假日商店关门前，我们会囤些米。"
+    },
+    {
+      "phrase": "cut back on",
+      "meaning": "减少（消费量、开支等）",
+      "example": "We decided to cut back on takeaway meals and cook together more often.",
+      "tip": "削减开支可说 cut back on spending，on 后接名词或动名词。",
+      "kind": "短语动词",
+      "upgrade": {
+        "basic": "use less",
+        "advanced": "reduce our reliance on"
+      },
+      "soundTip": "back 末尾 /k/ 与 on 自然相连。",
+      "exampleZh": "我们决定少叫些外卖，多在家一起做饭。"
+    },
+    {
+      "phrase": "keep track of",
+      "meaning": "持续记录，掌握动态",
+      "example": "I keep a list on the fridge to keep track of what needs eating first.",
+      "tip": "反义表达为 lose track of，表示没有留意变化。",
+      "kind": "搭配",
+      "upgrade": {
+        "basic": "watch closely",
+        "advanced": "keep track of"
+      },
+      "soundTip": "track 的 /k/ 连入 of，of 常弱读 /əv/。",
+      "exampleZh": "我在冰箱上贴张清单，记录哪些食物需要先吃。"
+    },
+    {
+      "phrase": "extend the shelf life of",
+      "meaning": "延长……的货架期",
+      "example": "A local farm uses chilled containers to extend the shelf life of fresh berries.",
+      "tip": "shelf life 指产品可以存放并维持品质的时间，of 后接产品。",
+      "kind": "搭配",
+      "upgrade": {
+        "basic": "make food last longer",
+        "advanced": "extend the shelf life of food"
+      },
+      "soundTip": "shelf life 两个词都可重读，life 的 /f/ 连到 of 的 /ə/。",
+      "exampleZh": "当地一家农场用冷藏容器延长新鲜浆果的保质期。"
+    }
+  ],
+  "listening": [
+    {
+      "level": "L1",
+      "text": "Let's use up the bread first.",
+      "zh": "我们先把这些面包吃完吧。",
+      "keywords": [
+        "use up",
+        "bread"
+      ],
+      "audio": "./data/days/2026-12-25/audio/L1.mp3",
+      "newWords": [],
+      "structure": "祈使句"
+    },
+    {
+      "level": "L2",
+      "text": "These peaches will go off if we leave them in the sun.",
+      "zh": "要是把这些桃子放在太阳底下，它们就会坏掉。",
+      "keywords": [
+        "go off",
+        "in the sun"
+      ],
+      "audio": "./data/days/2026-12-25/audio/L2.mp3",
+      "newWords": [
+        "peaches"
+      ],
+      "structure": "条件状语从句"
+    },
+    {
+      "level": "L3",
+      "text": "When we plan meals in advance, we spend less on groceries and throw away less food.",
+      "zh": "提前规划好膳食后，我们买菜花的钱少了，扔掉的食物也少了。",
+      "keywords": [
+        "plan meals in advance",
+        "groceries",
+        "throw away"
+      ],
+      "audio": "./data/days/2026-12-25/audio/L3.mp3",
+      "newWords": [
+        "advance",
+        "groceries"
+      ],
+      "structure": "时间状语从句与并列谓语"
+    },
+    {
+      "level": "L4",
+      "text": "Our local bakery now sells surplus bread at half price to customers who are willing to collect it just before closing time.",
+      "zh": "附近的面包店现在会以半价把多余的面包卖给愿意在打烊前来取货的顾客。",
+      "keywords": [
+        "surplus bread",
+        "at half price",
+        "closing time"
+      ],
+      "audio": "./data/days/2026-12-25/audio/L4.mp3",
+      "newWords": [
+        "bakery",
+        "surplus",
+        "willing"
+      ],
+      "structure": "定语从句与不定式"
+    },
+    {
+      "level": "L5",
+      "text": "Although discounts encourage shoppers to buy in bulk, the apparent savings can quickly disappear if households overestimate how much fresh produce they can consume before it begins to spoil.",
+      "zh": "虽然折扣会鼓励人们大批量购买，但如果一家人高估了在新鲜果蔬变质前能吃掉的量，看似省下的钱很快就会白白浪费。",
+      "keywords": [
+        "buy in bulk",
+        "apparent savings",
+        "overestimate",
+        "fresh produce"
+      ],
+      "audio": "./data/days/2026-12-25/audio/L5.mp3",
+      "newWords": [
+        "discounts",
+        "apparent",
+        "overestimate",
+        "produce",
+        "consume",
+        "spoil"
+      ],
+      "structure": "让步、条件及时间状语从句"
+    }
+  ],
+  "speaking": {
+    "part": 2,
+    "topic": "Describe a small change you made at home to waste less food.",
+    "points": [
+      "描述原来经常浪费的食物",
+      "解释为什么决定改变",
+      "讲述新做法和一次具体经历",
+      "说明效果以及自己的感受"
+    ],
+    "chunks": [
+      "at the back of the fridge",
+      "go off",
+      "in plain sight",
+      "use up",
+      "make a real difference"
+    ],
+    "sample": "Last autumn, I started keeping a small box on the top shelf of our fridge. I used to forget about things at the back of the fridge, and by the time I found them, they were about to go off. One Sunday I had to throw out almost a whole bag of spinach. That felt like such a waste. Now I put anything that needs eating soon in the box, right in plain sight. Before I go shopping, I check what we need to use up. Last week, for instance, I turned two tomatoes and some leftover cheese into a quick pasta sauce. I was surprised that something as simple as moving food from one shelf to another could make a real difference."
+  },
+  "writing": {
+    "task": "CET-6 议论文微段落 · 用 60–120 词提出一种适合大学生合租生活的节约食物方法。用一个具体场景说明它为什么有效。",
+    "targets": [
+      "reduce food waste",
+      "plan meals in advance",
+      "use up"
+    ],
+    "sample": "Students who share a kitchen can reduce food waste by keeping a joint shopping list. Once a week, they can check the fridge together and plan meals in advance. For instance, if one student needs half a cabbage for a stir-fry, a flatmate could use up the other half in a soup the following day. This simple arrangement also saves money because nobody buys a second cabbage by mistake.",
+    "checklist": [
+      "提出一种适用于合租学生的做法并解释效果",
+      "用例子连接购物计划和减少浪费的结果",
+      "三个目标短语均已用上，注意 use up 后的宾语",
+      "检查 who 引导的定语从句、主谓一致和冠词"
+    ]
+  },
+  "category": "environment",
+  "extraPool": {
+    "listening": [
+      {
+        "level": "L2",
+        "text": "New windows can bring down heating costs in winter.",
+        "zh": "新窗户可以降低冬季取暖费。",
+        "keywords": [
+          "bring down"
+        ],
+        "audio": "./data/days/2026-12-25/audio/extra1.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 3.9388889,
+            "text": "New windows can bring down heating costs in winter."
+          }
+        ]
+      },
+      {
+        "level": "L1",
+        "text": "Timers can save energy in empty classrooms.",
+        "zh": "定时开关能节省空教室里的能源。",
+        "keywords": [
+          "save energy"
+        ],
+        "audio": "./data/days/2026-12-25/audio/extra2.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 4.4718749,
+            "text": "Timers can save energy in empty classrooms."
+          }
+        ]
+      },
+      {
+        "level": "L1",
+        "text": "Rising temperatures pose a threat to local wildlife.",
+        "zh": "气温上升对本地野生动物构成威胁。",
+        "keywords": [
+          "pose a threat to"
+        ],
+        "audio": "./data/days/2026-12-25/audio/extra3.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 4.8937499,
+            "text": "Rising temperatures pose a threat to local wildlife."
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "bring down",
+        "meaning": "降低",
+        "example": "New windows can bring down heating costs in winter.",
+        "exampleZh": "新窗户可以降低冬季取暖费。",
+        "upgrade": {
+          "basic": "make lower",
+          "advanced": "bring down costs"
+        },
+        "tip": "代词放中间，如 bring them down。",
+        "soundTip": "bring 的鼻音 /ŋ/ 直接过渡到 /d/。",
+        "kind": "短语动词"
+      },
+      {
+        "phrase": "save energy",
+        "meaning": "节约能源",
+        "example": "Timers can save energy in empty classrooms.",
+        "exampleZh": "定时开关能节省空教室里的能源。",
+        "upgrade": {
+          "basic": "use less energy",
+          "advanced": "conserve energy"
+        },
+        "tip": "energy 不可数，不加复数。",
+        "soundTip": "save 的 /v/ 连到 energy。",
+        "kind": "搭配"
+      },
+      {
+        "phrase": "pose a threat to",
+        "meaning": "对…构成威胁",
+        "example": "Rising temperatures pose a threat to local wildlife.",
+        "exampleZh": "气温上升对本地野生动物构成威胁。",
+        "upgrade": {
+          "basic": "be dangerous to",
+          "advanced": "pose a threat to"
+        },
+        "tip": "对谁构成威胁用 to，不用 for。",
+        "soundTip": "pose a 的 /z/ 接 /ə/，to 常轻读。",
+        "kind": "搭配"
+      },
+      {
+        "phrase": "figure out",
+        "meaning": "弄明白，想出",
+        "example": "It took me a week to figure out why the heating kept switching off.",
+        "tip": "可接疑问词引导的从句。代词放中间，如 figure it out。",
+        "kind": "短语动词",
+        "exampleZh": "我花了一周才弄明白暖气为什么总是自动关闭。",
+        "upgrade": {
+          "basic": "find out why",
+          "advanced": "determine the cause"
+        },
+        "soundTip": "figure 与 out 相接时常听到 /r/ 连音。"
+      },
+      {
+        "phrase": "point out",
+        "meaning": "指出，提醒注意",
+        "example": "Several parents were quick to point out that the new gate was too narrow.",
+        "tip": "指出某事给某人听用 point something out to someone。",
+        "kind": "短语动词",
+        "exampleZh": "几位家长马上指出新大门太窄。",
+        "upgrade": {
+          "basic": "say that",
+          "advanced": "point out that"
+        },
+        "soundTip": "point 末尾的 /t/ 直接连入 out。"
+      }
+    ]
+  }
+}

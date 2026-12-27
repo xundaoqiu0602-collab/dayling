@@ -1,0 +1,3 @@
+1
+00:00:00,100 --> 00:00:04,472
+Timers can save energy in empty classrooms.

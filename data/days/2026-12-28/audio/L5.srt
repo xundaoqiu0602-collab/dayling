@@ -1,0 +1,3 @@
+1
+00:00:00,100 --> 00:00:09,652
+Provided that all departments agree on core hours, employees who start work earlier than their colleagues should still be able to attend important meetings without having to extend their working day.

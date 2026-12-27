@@ -1,0 +1,49 @@
+生成图像标注|Labelling AI Images|image|publishing an AI-generated image|发布人工智能生成的图像|a realistic picture can be mistaken for a photograph|逼真的图片可能被误认为真实照片
+add a visible label|添加醒目标识|put on a clear tag|给某物加标签用 add a label to
+disclose the tools used|说明使用的工具|say what tools I used|used 是过去分词，后置修饰 tools
+prevent misunderstandings|避免误解|stop confusion|prevent 后接动名词时不用 to do
+
+雨水回收|Harvesting Rainwater|rain|collecting rainwater for a garden|收集雨水浇灌花园|a sudden downpour can fill a small tank in minutes|一场暴雨几分钟就能灌满小水箱
+clear the gutters|清理屋檐排水槽|clean the roof channels|gutter 指檐沟，不等同于屋顶
+calculate storage capacity|计算储水容量|work out how much fits|容量用 capacity，区别于 ability
+make use of excess water|利用多余的水|use leftover water|excess 作形容词表示多余的
+
+导师答疑时间|Office Hours|professor|visiting a lecturer during office hours|在答疑时间拜访老师|a busy lecturer may have only a few minutes to spare|忙碌的老师可能只有几分钟空闲
+prepare specific questions|准备具体问题|write down clear questions|specific 强调具体，不是 special
+bring a rough draft|带上一份初稿|bring an early version|rough 在此表示初步的
+clarify my doubts|弄清我的疑问|clear up my questions|clarify 直接接宾语
+
+自由职业报价|Pricing Freelance Work|client|quoting a fee for freelance work|为自由职业项目报价|a small change can add hours to a project|小改动也可能让项目多花数小时
+define the scope|界定工作范围|say what is included|通常说 the scope of the project
+estimate the hours required|估算所需工时|guess how long it takes|required 后置修饰 hours
+agree on payment terms|商定付款条件|decide how to get paid|terms 表示协议条款时用复数
+
+运动伙伴|A Workout Partner|exercise|choosing a workout partner|选择锻炼伙伴|different schedules can make regular exercise difficult|不同的作息会让规律锻炼变得困难
+compare our schedules|比较双方日程|check when we are free|比较两方用 compare A with B
+set realistic goals|制定切实可行的目标|choose goals we can reach|realistic 指合乎实际，real 指真实的
+build a consistent habit|养成稳定的习惯|form a regular habit|consistent 强调前后一致
+
+校门口过街|Safer School Crossings|school|designing a crossing near a school|设计学校附近的过街设施|parked cars can hide small children from drivers|停放的车辆可能遮挡司机观察儿童的视线
+observe traffic patterns|观察交通规律|watch the traffic|traffic 为不可数名词
+identify blind spots|找出视线盲区|find places drivers cannot see|blind spot 可指视野死角
+improve pedestrian safety|提高行人安全性|make walking safer|pedestrian 作定语常用单数
+
+播客倍速播放|Podcast Playback Speed|podcast|listening to a fast podcast|收听语速很快的播客|an unfamiliar accent can make key points hard to follow|不熟悉的口音会让关键观点难以听懂
+adjust the playback speed|调整播放速度|change how fast it plays|playback 是名词，play back 是动词
+replay difficult sections|重放难懂的片段|listen to hard parts again|replay 自带再次的含义
+pick up subtle differences|听出细微差别|notice small differences|subtle 中 b 不发音
+
+实验结果复现|Repeating a Study|study|trying to reproduce a published result|尝试复现已发表的研究结果|a missing detail can change the outcome|缺失的细节可能改变结果
+document each step|记录每个步骤|write down every step|each 后接单数名词
+follow the original procedure|遵循原有实验步骤|use the same method|follow 后直接接 procedure
+account for discrepancies|解释结果差异|explain differences|account for 表示解释时保留 for
+
+社区托育互助|Sharing Childcare|children|organising childcare with neighbours|和邻居组织互助托育|a last-minute cancellation can disrupt several families|临时取消安排会打乱多个家庭的计划
+confirm everyone's availability|确认大家的空闲时间|check who is free|everyone 所有格用 everyone's
+draw up a rota|拟定轮值表|make a duty list|rota 是英式英语中的轮值表
+share responsibility fairly|公平分担责任|divide the work fairly|对某事负责用 responsibility for
+
+旅行轻装|Packing Light|luggage|packing for a short trip|为短途旅行收拾行李|extra luggage can cost more than the ticket itself|额外行李费可能比机票本身更贵
+check the baggage allowance|核对行李限额|check my bag limit|baggage 不可数
+leave out bulky items|不带笨重物品|skip large things|代词用 leave them out
+minimise extra charges|尽量减少额外费用|pay as little extra as possible|charge 表示具体一笔收费时可数

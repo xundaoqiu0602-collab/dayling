@@ -1,0 +1,587 @@
+{
+  "date": "2026-12-21",
+  "title": "Learning Online",
+  "theme": "线上课程",
+  "recommendedLevel": "L2",
+  "vocab": [
+    {
+      "word": "enrol",
+      "phonetic": "/ɪnˈrəʊl/",
+      "meaning": "v. 报名，注册入学",
+      "example": "I plan to enrol in an online course on data analysis.",
+      "collocations": [
+        "enrol in a course",
+        "enrol as a student"
+      ],
+      "source": "IELTS",
+      "family": [
+        "enrolment",
+        "enrolled",
+        "enrollee"
+      ],
+      "contrast": "enrol 是正式注册入学，apply 只是提出申请。美式写作 enroll。"
+    },
+    {
+      "word": "flexible",
+      "phonetic": "/ˈfleksəbl/",
+      "meaning": "adj. 灵活的，可调整的",
+      "example": "The flexible schedule lets me watch lectures after my shift.",
+      "collocations": [
+        "flexible hours",
+        "a flexible approach"
+      ],
+      "source": "CET-6",
+      "family": [
+        "flexibility",
+        "flexibly",
+        "inflexible"
+      ],
+      "contrast": "flexible hours 时间可调整，irregular hours 时间不规律。"
+    },
+    {
+      "word": "assignment",
+      "phonetic": "/əˈsaɪnmənt/",
+      "meaning": "n. 作业，任务",
+      "example": "Our first assignment was to record a two-minute introduction.",
+      "collocations": [
+        "submit an assignment",
+        "a written assignment"
+      ],
+      "source": "CET-6",
+      "family": [
+        "assign",
+        "assigned",
+        "reassign"
+      ],
+      "contrast": "一份作业是 an assignment；homework 不可数。"
+    },
+    {
+      "word": "feedback",
+      "phonetic": "/ˈfiːdbæk/",
+      "meaning": "n. 反馈意见",
+      "example": "My tutor gave me detailed feedback on the first draft.",
+      "collocations": [
+        "constructive feedback",
+        "give feedback on"
+      ],
+      "source": "IELTS",
+      "family": [
+        "feed back",
+        "feedback loop",
+        "feedback mechanism"
+      ],
+      "contrast": "feedback 是反馈，不一定是批评 criticism。说 some feedback。"
+    },
+    {
+      "word": "participate",
+      "phonetic": "/pɑːˈtɪsɪpeɪt/",
+      "meaning": "v. 参加，参与",
+      "example": "More students participate in discussions when they can type their answers.",
+      "collocations": [
+        "participate in a discussion",
+        "participate actively"
+      ],
+      "source": "CET-6",
+      "family": [
+        "participant",
+        "participation",
+        "participatory"
+      ],
+      "contrast": "participate in 表示参与；attend 表示出席，直接接活动名。"
+    },
+    {
+      "word": "interaction",
+      "phonetic": "/ˌɪntərˈækʃən/",
+      "meaning": "n. 交流，互动",
+      "example": "Small online groups allow more interaction between students.",
+      "collocations": [
+        "social interaction",
+        "face-to-face interaction"
+      ],
+      "source": "IELTS",
+      "family": [
+        "interact",
+        "interactive",
+        "interactively"
+      ],
+      "contrast": "interaction 强调双向交流；reaction 是对某事的反应。"
+    },
+    {
+      "word": "platform",
+      "phonetic": "/ˈplætfɔːm/",
+      "meaning": "n. 平台；站台",
+      "example": "The learning platform sends me a reminder before each live class.",
+      "collocations": [
+        "a digital platform",
+        "an online learning platform"
+      ],
+      "source": "CET-6",
+      "family": [
+        "cross-platform",
+        "multiplatform"
+      ],
+      "contrast": "学习平台用 learning platform；一个具体应用可称 an app。"
+    },
+    {
+      "word": "technical",
+      "phonetic": "/ˈteknɪkəl/",
+      "meaning": "adj. 技术的，专业的",
+      "example": "A technical problem stopped us from sharing our screens.",
+      "collocations": [
+        "technical support",
+        "a technical issue"
+      ],
+      "source": "CET-6",
+      "family": [
+        "technically",
+        "technician",
+        "technique"
+      ],
+      "contrast": "technical 指技术层面的；technological 常与进步、变革等搭配。"
+    },
+    {
+      "word": "assessment",
+      "phonetic": "/əˈsesmənt/",
+      "meaning": "n. 评估，考核",
+      "example": "The final assessment includes a presentation and a short report.",
+      "collocations": [
+        "continuous assessment",
+        "assessment criteria"
+      ],
+      "source": "IELTS",
+      "family": [
+        "assess",
+        "assessor",
+        "reassess"
+      ],
+      "contrast": "assessment 可指综合评估，exam 仅指考试。"
+    },
+    {
+      "word": "independent",
+      "phonetic": "/ˌɪndɪˈpendənt/",
+      "meaning": "adj. 独立的，自主的",
+      "example": "The course includes two hours of independent study each week.",
+      "collocations": [
+        "independent learning",
+        "be independent of"
+      ],
+      "source": "CET-6",
+      "family": [
+        "independence",
+        "independently",
+        "dependent"
+      ],
+      "contrast": "independent of 意为不依靠；dependent on 意为依赖。"
+    },
+    {
+      "word": "access",
+      "phonetic": "/ˈækses/",
+      "meaning": "n. 获取的机会；使用权；v. 访问，获取",
+      "example": "Enrolled students have access to a digital library.",
+      "collocations": [
+        "have access to",
+        "access online materials"
+      ],
+      "source": "IELTS",
+      "family": [
+        "accessible",
+        "accessibility",
+        "inaccessible"
+      ],
+      "contrast": "名词说 access to the site；动词说 access the site。"
+    },
+    {
+      "word": "resource",
+      "phonetic": "/rɪˈzɔːs/",
+      "meaning": "n. 资源，资料",
+      "example": "The archive of past lectures is a useful resource for revision.",
+      "collocations": [
+        "learning resources",
+        "a valuable resource"
+      ],
+      "source": "IELTS",
+      "family": [
+        "resourceful",
+        "resourcefulness",
+        "resourcing"
+      ],
+      "contrast": "resource 泛指可利用的资源；source 强调来源。"
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "log in",
+      "meaning": "登录",
+      "example": "I log in five minutes before the lesson starts.",
+      "tip": "登录某个平台用 log in to the platform。名词 login 可指登录名。",
+      "kind": "短语动词",
+      "upgrade": {
+        "basic": "enter my account details",
+        "advanced": "log in to my account"
+      },
+      "soundTip": "log 的 /ɡ/ 连到 in 的 /ɪ/，注意不要漏听 /ɡ/。",
+      "exampleZh": "我在开课前五分钟登录。"
+    },
+    {
+      "phrase": "sign up for",
+      "meaning": "报名参加",
+      "example": "I want to sign up for a short course in public speaking.",
+      "tip": "for 后接课程或活动，报名做某事用 sign up to do something。",
+      "kind": "短语动词",
+      "upgrade": {
+        "basic": "join a course",
+        "advanced": "enrol in a course"
+      },
+      "soundTip": "sign 的 g 不发音，/n/ 与 up 的元音相连，for 常弱读。",
+      "exampleZh": "我想报名参加一门短期公众演讲课。"
+    },
+    {
+      "phrase": "catch up on",
+      "meaning": "补上落下的内容",
+      "example": "I use Saturday mornings to catch up on lectures I missed during the week.",
+      "tip": "接积压的任务用 on，追上某个人用 with。",
+      "kind": "短语动词",
+      "upgrade": {
+        "basic": "finish the work I missed",
+        "advanced": "catch up on missed work"
+      },
+      "soundTip": "catch 的 /tʃ/ 连到 up，再将 /p/ 连到 on。",
+      "exampleZh": "我用周六上午补听这周错过的课。"
+    },
+    {
+      "phrase": "fall behind",
+      "meaning": "落后，跟不上",
+      "example": "If I miss two live classes, I quickly fall behind with my coursework.",
+      "tip": "可说 fall behind with my work，也可说 fall behind the rest of the class。",
+      "kind": "短语动词",
+      "upgrade": {
+        "basic": "make slower progress",
+        "advanced": "fall behind with coursework"
+      },
+      "soundTip": "behind 的首音节常轻读 /bɪ/，重音落在 hind。",
+      "exampleZh": "如果错过两节直播课，我的课业进度很快就会落后。"
+    },
+    {
+      "phrase": "at my own pace",
+      "meaning": "按我自己的节奏",
+      "example": "Recorded lessons allow me to study at my own pace.",
+      "tip": "物主代词跟随主语变化，学生们按自己的节奏用 at their own pace。",
+      "kind": "搭配",
+      "upgrade": {
+        "basic": "as fast as I want",
+        "advanced": "at my own pace"
+      },
+      "soundTip": "at 常读 /ət/，my own 之间可听到轻微的 /j/ 过渡音。",
+      "exampleZh": "录播课让我可以按自己的节奏学习。"
+    },
+    {
+      "phrase": "submit an assignment",
+      "meaning": "提交一份作业",
+      "example": "I always check the file name before I submit an assignment.",
+      "tip": "submit 后直接接作业，可加 to the tutor 表示提交给谁。",
+      "kind": "搭配",
+      "upgrade": {
+        "basic": "hand in homework",
+        "advanced": "submit an assignment"
+      },
+      "soundTip": "submit 尾音 /t/ 连到 an，an 弱读 /ən/ 后又连入 assignment。",
+      "exampleZh": "提交作业前，我总会检查文件名。"
+    },
+    {
+      "phrase": "ask for feedback",
+      "meaning": "征求反馈意见",
+      "example": "I ask for feedback on my pronunciation after each presentation.",
+      "tip": "feedback 不可数，具体反馈对象用 on 引出。",
+      "kind": "搭配",
+      "upgrade": {
+        "basic": "ask for comments",
+        "advanced": "seek constructive feedback"
+      },
+      "soundTip": "for 常弱读 /fə/ 或 /fər/，留意前后相邻的两个 /f/ 起音。",
+      "exampleZh": "每次展示后，我都会请别人评价我的发音。"
+    },
+    {
+      "phrase": "take part in",
+      "meaning": "参加，参与",
+      "example": "Several students use their phones to take part in live discussions.",
+      "tip": "in 是介词，后接名词或动名词，可替换为 participate in。",
+      "kind": "搭配",
+      "upgrade": {
+        "basic": "join in",
+        "advanced": "participate in"
+      },
+      "soundTip": "part 结尾的 /t/ 与 in 的 /ɪ/ 自然相连。",
+      "exampleZh": "几名学生用手机参与实时讨论。"
+    }
+  ],
+  "listening": [
+    {
+      "level": "L1",
+      "text": "I usually log in before breakfast.",
+      "zh": "我通常在早饭前登录。",
+      "keywords": [
+        "log in",
+        "breakfast"
+      ],
+      "audio": "./data/days/2026-12-21/audio/L1.mp3",
+      "newWords": [],
+      "structure": "简单陈述句",
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 3.7999999,
+          "text": "I usually log in before breakfast."
+        }
+      ]
+    },
+    {
+      "level": "L2",
+      "text": "I can watch recorded lessons at my own pace after dinner.",
+      "zh": "晚饭后，我可以按自己的节奏看录播课。",
+      "keywords": [
+        "recorded lessons",
+        "at my own pace"
+      ],
+      "audio": "./data/days/2026-12-21/audio/L2.mp3",
+      "newWords": [
+        "recorded"
+      ],
+      "structure": "情态动词与方式状语",
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 4.3972223,
+          "text": "I can watch recorded lessons at my own pace after dinner."
+        }
+      ]
+    },
+    {
+      "level": "L3",
+      "text": "Whenever I miss a class, I catch up on the required reading before I submit an assignment.",
+      "zh": "每次缺课后，我都会赶在交作业之前补读指定的材料。",
+      "keywords": [
+        "miss a class",
+        "catch up on",
+        "submit an assignment"
+      ],
+      "audio": "./data/days/2026-12-21/audio/L3.mp3",
+      "newWords": [
+        "required",
+        "assignment"
+      ],
+      "structure": "两个时间状语从句",
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 5.725,
+          "text": "Whenever I miss a class, I catch up on the required reading before I submit an assignment."
+        }
+      ]
+    },
+    {
+      "level": "L4",
+      "text": "Students who rarely speak in a crowded classroom may find it easier to take part in discussions when they can type their questions.",
+      "zh": "平时在坐满人的教室里很少发言的学生，如果可以打字提问，参与讨论可能会更容易。",
+      "keywords": [
+        "rarely speak",
+        "find it easier",
+        "take part in",
+        "type their questions"
+      ],
+      "audio": "./data/days/2026-12-21/audio/L4.mp3",
+      "newWords": [
+        "rarely",
+        "crowded",
+        "discussions"
+      ],
+      "structure": "定语从句、形式宾语与时间状语从句",
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 7.1690479,
+          "text": "Students who rarely speak in a crowded classroom may find it easier to take part in discussions when they can type their questions."
+        }
+      ]
+    },
+    {
+      "level": "L5",
+      "text": "While a flexible schedule can make online courses more accessible to people who work irregular hours, learners may still fall behind unless they receive regular feedback and practical guidance from tutors.",
+      "zh": "虽然灵活的时间安排让工作时间不固定的人更容易参加网课，但如果没有老师定期反馈并提供实用指导，学习者仍有可能跟不上进度。",
+      "keywords": [
+        "flexible schedule",
+        "irregular hours",
+        "fall behind",
+        "practical guidance"
+      ],
+      "audio": "./data/days/2026-12-21/audio/L5.mp3",
+      "newWords": [
+        "flexible",
+        "accessible",
+        "irregular",
+        "feedback",
+        "guidance",
+        "tutors"
+      ],
+      "structure": "让步状语从句、定语从句与 unless 引导的条件从句",
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 10.6068179,
+          "text": "While a flexible schedule can make online courses more accessible to people who work irregular hours, learners may still fall behind unless they receive regular feedback and practical guidance from tutors."
+        }
+      ]
+    }
+  ],
+  "speaking": {
+    "part": 2,
+    "topic": "Describe an online course that taught you a useful skill.",
+    "points": [
+      "介绍课程主题和报名原因",
+      "描述一次具体困难",
+      "说说你如何通过录播或反馈解决问题",
+      "举例说明现在怎样用这项技能"
+    ],
+    "chunks": [
+      "sign up for",
+      "at my own pace",
+      "ask for feedback",
+      "put it into practice"
+    ],
+    "sample": "Last spring I decided to sign up for a short course in video editing. My classmates and I were making a film about our neighbourhood, and none of us knew how to cut a long interview down to a few minutes. The best part was that I could study at my own pace. I replayed one lesson three times before I understood how to move the sound without moving the picture. Then I uploaded a rough cut so I could ask for feedback. The tutor suggested keeping a few natural pauses in the interview. I had a chance to put it into practice that weekend, and the conversation sounded much more like two friends talking."
+  },
+  "writing": {
+    "task": "CET-6 中译英 · 用一到两句英文表达「为了不错过课堂讨论，我每周都补看落下的课，并在交作业之前向老师征求反馈。」使用目的状语和时间状语。",
+    "targets": [
+      "catch up on",
+      "ask for feedback",
+      "submit an assignment"
+    ],
+    "sample": "To avoid missing out on class discussions, I catch up on missed lectures every week and ask for feedback from my tutor before I submit an assignment.",
+    "checklist": [
+      "交代目的、每周补课和提交作业前征求反馈",
+      "通过 and 并列两个学习动作，用 before 说明时间关系",
+      "三个词块都已使用，feedback 前不加 a",
+      "检查 avoid 后的动名词、一般现在时和冠词"
+    ]
+  },
+  "category": "education",
+  "extraPool": {
+    "listening": [
+      {
+        "level": "L2",
+        "text": "The poem is short enough to learn by heart.",
+        "zh": "这首诗很短，完全可以背下来。",
+        "keywords": [
+          "learn by heart"
+        ],
+        "audio": "./data/days/2026-12-21/audio/extra1.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 3.3972223,
+            "text": "The poem is short enough to learn by heart."
+          }
+        ]
+      },
+      {
+        "level": "L2",
+        "text": "There was too much information to take in at once.",
+        "zh": "信息太多，没法一下子全部吸收。",
+        "keywords": [
+          "take in"
+        ],
+        "audio": "./data/days/2026-12-21/audio/extra2.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 3.8138889,
+            "text": "There was too much information to take in at once."
+          }
+        ]
+      },
+      {
+        "level": "L2",
+        "text": "I need to brush up on my French before the trip.",
+        "zh": "旅行前我得温习一下法语。",
+        "keywords": [
+          "brush up on"
+        ],
+        "audio": "./data/days/2026-12-21/audio/extra3.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 3.6888889,
+            "text": "I need to brush up on my French before the trip."
+          }
+        ]
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "learn by heart",
+        "meaning": "熟记",
+        "example": "The poem is short enough to learn by heart.",
+        "exampleZh": "这首诗很短，完全可以背下来。",
+        "upgrade": {
+          "basic": "memorise",
+          "advanced": "commit to memory"
+        },
+        "tip": "learn something by heart 表示背熟，不是理解。",
+        "soundTip": "by 常比 heart 轻，注意 heart 的 /h/。",
+        "kind": "搭配"
+      },
+      {
+        "phrase": "take in",
+        "meaning": "理解并吸收",
+        "example": "There was too much information to take in at once.",
+        "exampleZh": "信息太多，没法一下子全部吸收。",
+        "upgrade": {
+          "basic": "understand",
+          "advanced": "absorb information"
+        },
+        "tip": "代词置中，如 take it in。",
+        "soundTip": "take 尾音 /k/ 与 in 连读。",
+        "kind": "短语动词"
+      },
+      {
+        "phrase": "brush up on",
+        "meaning": "温习久未使用的技能",
+        "example": "I need to brush up on my French before the trip.",
+        "exampleZh": "旅行前我得温习一下法语。",
+        "upgrade": {
+          "basic": "practise again",
+          "advanced": "brush up on"
+        },
+        "tip": "接技能或语言，不用于初次接触新内容。",
+        "soundTip": "brush 的 /ʃ/ 连到 up，再把 /p/ 连到 on。",
+        "kind": "短语动词"
+      },
+      {
+        "phrase": "look up",
+        "meaning": "查阅",
+        "example": "I look up new words after each lesson.",
+        "exampleZh": "每节课后我都会查生词。",
+        "upgrade": {
+          "basic": "find the meaning of",
+          "advanced": "look up a term in a dictionary"
+        },
+        "tip": "代词置中，如 look it up。",
+        "soundTip": "look 的 /k/ 连到 up。",
+        "kind": "短语动词"
+      },
+      {
+        "phrase": "sit an exam",
+        "meaning": "参加考试",
+        "example": "I have to sit an exam next Monday.",
+        "exampleZh": "下周一我得参加一场考试。",
+        "upgrade": {
+          "basic": "take a test",
+          "advanced": "sit an examination"
+        },
+        "tip": "英式说 sit an exam，美式常说 take an exam。",
+        "soundTip": "sit 的 /t/ 接 an，an 又接 exam。",
+        "kind": "搭配"
+      }
+    ]
+  }
+}

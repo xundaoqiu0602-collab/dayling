@@ -1,0 +1,3 @@
+1
+00:00:00,100 --> 00:00:06,650
+Simple instructions can encourage independent use of a smartphone, especially among first-time users.
