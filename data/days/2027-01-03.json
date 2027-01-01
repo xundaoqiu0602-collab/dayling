@@ -1,0 +1,638 @@
+{
+  "theme": "论文互评",
+  "title": "Peer Feedback",
+  "recommendedLevel": "L3",
+  "phrases": [
+    {
+      "phrase": "identify the main argument",
+      "meaning": "找出核心论点",
+      "tip": "argument 在此指论点",
+      "soundTip": "非重读的 the 可弱读为 /ðə/。慢放时先听清它，再连读整组。",
+      "example": "Can you identify the main argument?",
+      "exampleZh": "你能找出核心论点吗？",
+      "upgrade": {
+        "basic": "find the main idea",
+        "advanced": "identify the main argument"
+      },
+      "kind": "搭配"
+    },
+    {
+      "phrase": "point out a logical gap",
+      "meaning": "指出逻辑漏洞",
+      "tip": "代词置于中间，如 point it out",
+      "soundTip": "非重读的 a 可弱读为 /ə/。慢放时先听清它，再连读整组。",
+      "example": "My partner was quick to point out a logical gap.",
+      "exampleZh": "我的搭档很快指出了一处逻辑漏洞。",
+      "upgrade": {
+        "basic": "show a missing step",
+        "advanced": "point out a logical gap"
+      },
+      "kind": "短语动词"
+    },
+    {
+      "phrase": "suggest a concrete revision",
+      "meaning": "提出具体修改建议",
+      "tip": "suggest 后可接名词，不接 to do",
+      "soundTip": "非重读的 a 可弱读为 /ə/。慢放时先听清它，再连读整组。",
+      "example": "Rather than simply crossing out a sentence, try to suggest a concrete revision in the margin.",
+      "exampleZh": "与其直接划掉一句话，不如试着在页边提出具体修改建议。",
+      "upgrade": {
+        "basic": "give an idea for a change",
+        "advanced": "suggest a concrete revision"
+      },
+      "kind": "搭配"
+    },
+    {
+      "phrase": "phase out",
+      "meaning": "逐步淘汰",
+      "example": "The shop will phase out plastic bags over six months.",
+      "exampleZh": "这家商店将在半年内逐步淘汰塑料袋。",
+      "upgrade": {
+        "basic": "stop using gradually",
+        "advanced": "phase out"
+      },
+      "tip": "不是立即禁止，常与 over several years 搭配。",
+      "soundTip": "phase 尾音是 /z/，与 out 连在一起。",
+      "kind": "短语动词"
+    },
+    {
+      "phrase": "turn into",
+      "meaning": "变成，转变为",
+      "example": "An empty square can turn into a lively meeting place on a sunny day.",
+      "tip": "主语发生变化用 A turns into B，主动改造用 turn A into B。",
+      "kind": "短语动词",
+      "exampleZh": "天气晴朗时，一处空广场就能变成热闹的聚会场所。",
+      "upgrade": {
+        "basic": "become",
+        "advanced": "develop into"
+      },
+      "soundTip": "turn 的 /n/ 接上 into 的元音，听起来像一个词。"
+    },
+    {
+      "phrase": "wind down",
+      "meaning": "放松下来",
+      "example": "A few minutes on a park bench help me wind down after work.",
+      "tip": "表示放松时可单独使用。这里的 wind 读作 /waɪnd/。",
+      "kind": "短语动词",
+      "exampleZh": "下班后在公园长椅上坐几分钟能让我放松下来。",
+      "upgrade": {
+        "basic": "relax",
+        "advanced": "unwind after work"
+      },
+      "soundTip": "wind 在这里读 /waɪnd/，与 down 相邻的两个 /d/ 常只释放一次。"
+    },
+    {
+      "phrase": "within walking distance",
+      "meaning": "在步行可达的范围内",
+      "example": "We are lucky to have a playground within walking distance of our flat.",
+      "tip": "接参照地点时用 of，例如 within walking distance of the station。",
+      "kind": "搭配",
+      "exampleZh": "我们很幸运，从公寓步行就能到一处游乐场。",
+      "upgrade": {
+        "basic": "close enough to walk to",
+        "advanced": "within walking distance"
+      },
+      "soundTip": "within 重音在第二音节，walking 的 l 不发音。"
+    },
+    {
+      "phrase": "improve air quality",
+      "meaning": "改善空气质量",
+      "example": "The council wants to improve air quality near the park by limiting through traffic.",
+      "tip": "quality 前用 air 作定语，具体地点常接 in 或 near。",
+      "kind": "搭配",
+      "exampleZh": "市政会希望通过限制过境车辆来改善公园附近的空气质量。",
+      "upgrade": {
+        "basic": "make the air cleaner",
+        "advanced": "improve air quality"
+      },
+      "soundTip": "improve 末尾的 /v/ 向后连到 air，quality 的重音在首音节。"
+    }
+  ],
+  "listening": [
+    {
+      "level": "L1",
+      "text": "Can you identify the main argument?",
+      "zh": "你能找出核心论点吗？",
+      "keywords": [
+        "identify the main argument"
+      ],
+      "audio": "./data/days/2027-01-03/audio/L1.mp3",
+      "structure": "疑问句重音",
+      "newWords": [],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 3.5031249,
+          "text": "Can you identify the main argument?"
+        }
+      ]
+    },
+    {
+      "level": "L2",
+      "text": "My partner was quick to point out a logical gap.",
+      "zh": "我的搭档很快指出了一处逻辑漏洞。",
+      "keywords": [
+        "point out a logical gap"
+      ],
+      "audio": "./data/days/2027-01-03/audio/L2.mp3",
+      "structure": "形容词后接不定式",
+      "newWords": [
+        "partner"
+      ],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 3.8694445,
+          "text": "My partner was quick to point out a logical gap."
+        }
+      ]
+    },
+    {
+      "level": "L3",
+      "text": "Rather than simply crossing out a sentence, try to suggest a concrete revision in the margin.",
+      "zh": "与其直接划掉一句话，不如试着在页边提出具体修改建议。",
+      "keywords": [
+        "suggest a concrete revision"
+      ],
+      "audio": "./data/days/2027-01-03/audio/L3.mp3",
+      "structure": "对比和祈使句",
+      "newWords": [
+        "crossing",
+        "sentence"
+      ],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 5.925,
+          "text": "Rather than simply crossing out a sentence, try to suggest a concrete revision in the margin."
+        }
+      ]
+    },
+    {
+      "level": "L4",
+      "text": "If readers cannot identify the main argument by the end of the introduction, the writer may need a clearer opening paragraph.",
+      "zh": "如果读者读完引言还找不出核心论点，作者可能需要一个更清晰的开篇段落。",
+      "keywords": [
+        "identify the main argument"
+      ],
+      "audio": "./data/days/2027-01-03/audio/L4.mp3",
+      "structure": "条件状语和时间界限",
+      "newWords": [
+        "introduction",
+        "paragraph",
+        "identify"
+      ],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 7.2166669,
+          "text": "If readers cannot identify the main argument by the end of the introduction, the writer may need a clearer opening paragraph."
+        }
+      ]
+    },
+    {
+      "level": "L5",
+      "text": "What I found particularly useful about the workshop was the chance to point out a logical gap in a classmate's draft and hear how she intended to address it.",
+      "zh": "我觉得研讨课特别有用的一点是，有机会指出同学初稿中的逻辑漏洞，并听她说明打算如何解决。",
+      "keywords": [
+        "point out a logical gap"
+      ],
+      "audio": "./data/days/2027-01-03/audio/L5.mp3",
+      "structure": "主语从句和并列不定式",
+      "newWords": [
+        "particularly",
+        "classmate",
+        "workshop",
+        "intended"
+      ],
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 8.0840907,
+          "text": "What I found particularly useful about the workshop was the chance to point out a logical gap in a classmate's draft and hear how she intended to address it."
+        }
+      ]
+    }
+  ],
+  "speaking": {
+    "part": 2,
+    "topic": "Describe a time when you gave a classmate useful feedback.",
+    "sample": "Last term, a friend asked me to read her essay on school uniforms. At first, I couldn't identify the main argument because the introduction covered too many issues. When we sat down together, I was able to point out a logical gap between her survey results and her conclusion. She asked me to suggest a concrete revision, so I showed her where she could add a sentence explaining what the figures meant. She kept her own voice, and the whole piece became much easier to follow.",
+    "chunks": [
+      "identify the main argument",
+      "point out a logical gap",
+      "suggest a concrete revision"
+    ],
+    "points": [
+      "说清评阅同学的论文的背景",
+      "解释为什么要找出核心论点并指出逻辑漏洞",
+      "举例说明怎样提出具体修改建议"
+    ]
+  },
+  "writing": {
+    "task": "IELTS Task 2 微段落 · 用 60–120 词解释同伴互评为何也能帮助提供建议的人改善写作，并举一个例子。",
+    "sample": "Peer review teaches students to read critically, a skill they can apply to their own work. A reviewer must first identify the main argument before judging whether the evidence supports it. To point out a logical gap, the reviewer has to explain exactly where the reasoning breaks down. Finally, having to suggest a concrete revision gives the reviewer practice in turning a general criticism into a practical editing decision.",
+    "targets": [
+      "identify the main argument",
+      "point out a logical gap",
+      "suggest a concrete revision"
+    ],
+    "checklist": [
+      "完整回应任务并交代具体情境",
+      "用连接词交代步骤、对比或原因",
+      "三个目标词块都自然融入句子",
+      "核对主谓一致、时态与单复数"
+    ]
+  },
+  "date": "2027-01-03",
+  "sceneId": "education01",
+  "category": "education",
+  "vocab": [
+    {
+      "word": "identify",
+      "phonetic": "/aɪˈdentɪfaɪ/",
+      "meaning": "v. 识别；辨认；找出；确定；产生共鸣；认同",
+      "example": "Can you identify the bird sitting on our fence?",
+      "collocations": [
+        "identify a problem",
+        "identify the cause",
+        "identify someone as"
+      ],
+      "source": "CET-6",
+      "family": [
+        "identification",
+        "identifiable",
+        "identity"
+      ],
+      "contrast": "近义对照 identify / recognize。identify with某人指产生共鸣，不是辨认对方。"
+    },
+    {
+      "word": "logical",
+      "phonetic": "/ˈlɒdʒɪkəl/",
+      "meaning": "adj. 合乎逻辑的；合理的；逻辑学的",
+      "example": "Taking the bus seemed logical because parking was expensive.",
+      "collocations": [
+        "logical conclusion",
+        "logical reasoning",
+        "logical sequence"
+      ],
+      "source": "CET-6",
+      "family": [
+        "logic",
+        "logically",
+        "illogical"
+      ],
+      "contrast": "反义对照 logical ↔ illogical。logical强调推理合理，不表示事实一定正确。"
+    },
+    {
+      "word": "draft",
+      "phonetic": "/drɑːft/",
+      "meaning": "n. 草稿；草案 / v. 起草；草拟",
+      "example": "I saved the first draft of my letter.",
+      "collocations": [
+        "first draft",
+        "final draft",
+        "draft a proposal"
+      ],
+      "source": "CET-6",
+      "family": [
+        "redraft",
+        "drafter"
+      ],
+      "contrast": "表“草稿”英美均用draft；穿堂风英式用draught。"
+    },
+    {
+      "word": "illustrate",
+      "phonetic": "/ˈɪləstreɪt/",
+      "meaning": "v. 说明；举例阐明；为……配插图",
+      "example": "She used two jars to illustrate the difference.",
+      "collocations": [
+        "illustrate a point",
+        "illustrate the importance of",
+        "illustrate a book"
+      ],
+      "source": "CET-6",
+      "family": [
+        "illustration",
+        "illustrator",
+        "illustrative"
+      ],
+      "contrast": "近义对照 illustrate / demonstrate。illustrate可用例子说明，不一定涉及图片。"
+    },
+    {
+      "word": "academic",
+      "phonetic": "/ˌækəˈdemɪk/",
+      "meaning": "adj. 学业的；学术的；纯理论的；无实际意义的 / n. 大学教师；学者",
+      "example": "The school praised her academic progress this year.",
+      "collocations": [
+        "academic achievement",
+        "academic research",
+        "academic year"
+      ],
+      "source": "CET-6",
+      "family": [
+        "academically",
+        "academia"
+      ],
+      "contrast": "近义对照 academic / scholarly。作名词指大学教师或研究者，通常不指大学生。"
+    },
+    {
+      "word": "submit",
+      "phonetic": "/səbˈmɪt/",
+      "meaning": "v. 提交；呈递；屈服；服从",
+      "example": "Please submit your application before the end of Friday.",
+      "collocations": [
+        "submit an application",
+        "submit a report",
+        "submit something to"
+      ],
+      "source": "CET-6",
+      "family": [
+        "submission",
+        "submissive"
+      ],
+      "contrast": "过去式 submitted；submit sth to sb 表示向某人提交。"
+    },
+    {
+      "word": "argument",
+      "phonetic": "/ˈɑːɡjəmənt/",
+      "meaning": "n. 争论；争吵；论点；论据",
+      "example": "We had an argument about whose turn it was.",
+      "collocations": [
+        "have an argument",
+        "a convincing argument",
+        "an argument for"
+      ],
+      "source": "IELTS",
+      "family": [
+        "argue",
+        "argumentative"
+      ],
+      "contrast": "争吵常接with或about；支持某观点用argument for。"
+    },
+    {
+      "word": "introduction",
+      "phonetic": "/ˌɪntrəˈdʌkʃən/",
+      "meaning": "n. 介绍；引言；入门；引进；首次采用",
+      "example": "After a brief introduction, we started cooking together.",
+      "collocations": [
+        "a brief introduction",
+        "an introduction to",
+        "the introduction of"
+      ],
+      "source": "IELTS",
+      "family": [
+        "introduce",
+        "introductory"
+      ],
+      "contrast": "入门介绍常用introduction to；引进某物用of。"
+    },
+    {
+      "word": "revise",
+      "phonetic": "/rɪˈvaɪz/",
+      "meaning": "v. 复习；修订；修改",
+      "example": "I need to revise for my biology exam tonight.",
+      "collocations": [
+        "revise for an exam",
+        "revise a draft",
+        "revise an estimate"
+      ],
+      "source": "IELTS",
+      "family": [
+        "revision",
+        "revised"
+      ],
+      "contrast": "复习义主要用于英式英语；美式常用review。"
+    },
+    {
+      "word": "structure",
+      "phonetic": "/ˈstrʌktʃə/",
+      "meaning": "n. 结构；构造；建筑物；构筑物 / v. 组织；安排",
+      "example": "The model shows the structure of a wooden bridge.",
+      "collocations": [
+        "social structure",
+        "sentence structure",
+        "structure an essay"
+      ],
+      "source": "IELTS",
+      "family": [
+        "structural",
+        "structurally",
+        "restructure"
+      ],
+      "contrast": "搭配拓展 structure → social structure。structure既可作名词，也可作动词表示组织、安排。"
+    },
+    {
+      "word": "conclusion",
+      "phonetic": "/kənˈkluːʒən/",
+      "meaning": "n. 结论；推断；结尾；结束",
+      "example": "We reached the same conclusion after checking the receipts.",
+      "collocations": [
+        "reach a conclusion",
+        "draw a conclusion",
+        "in conclusion"
+      ],
+      "source": "IELTS",
+      "family": [
+        "conclude",
+        "conclusive",
+        "conclusively"
+      ],
+      "contrast": "搭配拓展 conclusion → reach a conclusion。“得出结论”用reach或draw a conclusion，不用make。"
+    },
+    {
+      "word": "comment",
+      "phonetic": "/ˈkɒment/",
+      "meaning": "n. 评论；意见 / v. 评论；发表意见",
+      "example": "Her kind comment about my painting made me smile.",
+      "collocations": [
+        "make a comment",
+        "comment on something",
+        "no comment"
+      ],
+      "source": "IELTS",
+      "family": [
+        "commentary",
+        "commentator"
+      ],
+      "contrast": "近义对照 comment / remark。动词comment后接on再接评论对象，不直接接宾语。"
+    }
+  ],
+  "sources": [
+    {
+      "name": "短语动词词形核对",
+      "author": "little-brother",
+      "url": "https://github.com/little-brother/english-phrasal-verbs",
+      "license": "仅比对词形，释义与例句由 Dayling 编写"
+    },
+    {
+      "name": "Tatoeba 原文 #13277857",
+      "author": "Drwhooooo",
+      "url": "https://tatoeba.org/en/sentences/show/13277857",
+      "license": "CC BY 2.0 FR https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    {
+      "name": "Tatoeba 译文 #2555289",
+      "author": "fenfang557",
+      "url": "https://tatoeba.org/en/sentences/show/2555289",
+      "license": "CC BY 2.0 FR https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    {
+      "name": "Tatoeba 原文 #5313637",
+      "author": "csmjj",
+      "url": "https://tatoeba.org/en/sentences/show/5313637",
+      "license": "CC BY 2.0 FR https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    {
+      "name": "Tatoeba 译文 #4813384",
+      "author": "sadhen",
+      "url": "https://tatoeba.org/en/sentences/show/4813384",
+      "license": "CC BY 2.0 FR https://creativecommons.org/licenses/by/2.0/fr/"
+    },
+    {
+      "name": "Word Atlas · 词卡选编，节选例句、同根词及用法对照，调整字段并另行标注考试方向",
+      "url": "https://github.com/designfuchen/word-atlas",
+      "author": "Word Atlas contributors",
+      "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "extraPool": {
+    "listening": [
+      {
+        "level": "L2",
+        "text": "The planners moved a fence to make room for a wider footpath.",
+        "zh": "规划人员挪动了围栏，为更宽的人行道腾出空间。",
+        "keywords": [
+          "make room for"
+        ],
+        "audio": "./data/days/2027-01-03/audio/extra1.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 4.5916667,
+            "text": "The planners moved a fence to make room for a wider footpath."
+          }
+        ]
+      },
+      {
+        "level": "L2",
+        "text": "I ask for feedback on my pronunciation after each presentation.",
+        "zh": "每次展示后，我都会请别人评价我的发音。",
+        "keywords": [
+          "ask for feedback"
+        ],
+        "audio": "./data/days/2027-01-03/audio/extra2.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 4.9944445,
+            "text": "I ask for feedback on my pronunciation after each presentation."
+          }
+        ]
+      },
+      {
+        "level": "L1",
+        "text": "I look up new words after each lesson.",
+        "zh": "每节课后我都会查生词。",
+        "keywords": [
+          "look up"
+        ],
+        "audio": "./data/days/2027-01-03/audio/extra3.mp3",
+        "subtitles": [
+          {
+            "start": 0.1,
+            "end": 3.7062499,
+            "text": "I look up new words after each lesson."
+          }
+        ]
+      },
+      {
+        "level": "L2",
+        "text": "She will only go to bed after she finishes reading this short essay.",
+        "zh": "她看完这篇短文后才会去睡觉。",
+        "keywords": [
+          "only",
+          "after"
+        ],
+        "audio": null
+      },
+      {
+        "level": "L4",
+        "text": "The difference between a standalone sentence and a sentence in the middle of an essay is that the latter has context.",
+        "zh": "独立的句子和文章中的句子的区别在于后者具备上下文。",
+        "keywords": [
+          "difference",
+          "between"
+        ],
+        "audio": null
+      }
+    ],
+    "phrases": [
+      {
+        "phrase": "make room for",
+        "meaning": "给……腾出空间",
+        "example": "The planners moved a fence to make room for a wider footpath.",
+        "tip": "room 表示空间时不可数，不说 make a room for。",
+        "kind": "搭配",
+        "exampleZh": "规划人员挪动了围栏，为更宽的人行道腾出空间。",
+        "upgrade": {
+          "basic": "leave space for",
+          "advanced": "make room for"
+        },
+        "soundTip": "room 重读，for 在辅音前可弱读成 /fə/ 或 /fər/。"
+      },
+      {
+        "phrase": "ask for feedback",
+        "meaning": "征求反馈意见",
+        "example": "I ask for feedback on my pronunciation after each presentation.",
+        "tip": "feedback 不可数，具体反馈对象用 on 引出。",
+        "kind": "搭配",
+        "exampleZh": "每次展示后，我都会请别人评价我的发音。",
+        "upgrade": {
+          "basic": "ask for comments",
+          "advanced": "seek constructive feedback"
+        },
+        "soundTip": "for 常弱读 /fə/ 或 /fər/，留意前后相邻的两个 /f/ 起音。"
+      },
+      {
+        "phrase": "look up",
+        "meaning": "查阅",
+        "example": "I look up new words after each lesson.",
+        "exampleZh": "每节课后我都会查生词。",
+        "upgrade": {
+          "basic": "find the meaning of",
+          "advanced": "look up a term in a dictionary"
+        },
+        "tip": "代词置中，如 look it up。",
+        "soundTip": "look 的 /k/ 连到 up。",
+        "kind": "短语动词"
+      },
+      {
+        "phrase": "fall behind",
+        "meaning": "落后，跟不上",
+        "example": "If I miss two live classes, I quickly fall behind with my coursework.",
+        "tip": "可说 fall behind with my work，也可说 fall behind the rest of the class。",
+        "kind": "短语动词",
+        "exampleZh": "如果错过两节直播课，我的课业进度很快就会落后。",
+        "upgrade": {
+          "basic": "make slower progress",
+          "advanced": "fall behind with coursework"
+        },
+        "soundTip": "behind 的首音节常轻读 /bɪ/，重音落在 hind。"
+      },
+      {
+        "phrase": "make use of",
+        "meaning": "利用",
+        "example": "Our school can make use of rainwater in the garden.",
+        "exampleZh": "我们学校可以利用雨水浇花园。",
+        "upgrade": {
+          "basic": "use",
+          "advanced": "make effective use of"
+        },
+        "tip": "use 是名词，不要写成 make used of。",
+        "soundTip": "名词 use 读 /juːs/，/s/ 接 of。",
+        "kind": "搭配"
+      }
+    ]
+  }
+}

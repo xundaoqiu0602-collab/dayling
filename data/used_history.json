@@ -632,6 +632,56 @@
         "8120846125bcdd94bb43",
         "af21709796e0ace00eff"
       ]
+    },
+    "2027-01-03": {
+      "theme": "论文互评",
+      "sceneId": "education01",
+      "category": "education",
+      "words": [
+        "identify",
+        "logical",
+        "draft",
+        "illustrate",
+        "academic",
+        "submit",
+        "argument",
+        "introduction",
+        "revise",
+        "structure",
+        "conclusion",
+        "comment"
+      ],
+      "phrases": [
+        "identify the main argument",
+        "point out a logical gap",
+        "suggest a concrete revision",
+        "phase out",
+        "turn into",
+        "wind down",
+        "within walking distance",
+        "improve air quality",
+        "make room for",
+        "ask for feedback",
+        "look up",
+        "fall behind",
+        "make use of"
+      ],
+      "sentenceIds": [
+        "808fb80932dfa6df6dfe",
+        "eda1da7322768ba8e3de",
+        "c8ae17086e8d440de0b3",
+        "a662fcd51685bead8f0b",
+        "d4f19230676389502465",
+        "9f4aad4388073ea394be",
+        "8602ed70f58604610ecb",
+        "714dc4ed165e86695f17",
+        "31566d0088466ac8dc09",
+        "0d984430d09792d6a21c",
+        "tatoeba:13277857",
+        "tatoeba:2555289",
+        "tatoeba:5313637",
+        "tatoeba:4813384"
+      ]
     }
   }
 }

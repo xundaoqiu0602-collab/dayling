@@ -82,5 +82,11 @@
     "title": "Digital Help for Seniors",
     "theme": "数字适老服务",
     "recommendedLevel": "L3"
+  },
+  {
+    "date": "2027-01-03",
+    "title": "Peer Feedback",
+    "theme": "论文互评",
+    "recommendedLevel": "L3"
   }
 ]
